@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T01:27:47+00:00",
- "sources_reached": 12,
+ "updated": "2026-11-30T11:40:07+00:00",
+ "sources_reached": 11,
  "sources": [
   {
    "name": "The Guardian",
@@ -18,7 +18,7 @@
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 0
+   "ai_stories": 1
   },
   {
    "name": "DW",
@@ -30,13 +30,13 @@
    "name": "ABC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 0
+   "ai_stories": 1
   },
   {
    "name": "South China Morning Post",
    "set": "General",
    "ok": true,
-   "ai_stories": 24
+   "ai_stories": 25
   },
   {
    "name": "The New York Times",
@@ -48,7 +48,7 @@
    "name": "NPR",
    "set": "General",
    "ok": true,
-   "ai_stories": 3
+   "ai_stories": 5
   },
   {
    "name": "MIT Technology Review",
@@ -71,8 +71,8 @@
   {
    "name": "Google News (world)",
    "set": "General",
-   "ok": true,
-   "ai_stories": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The New Humanitarian",
@@ -83,50 +83,50 @@
   {
    "name": "Specialist sites (1)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 65
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 61
+   "ai_stories": 55
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 83
+   "ai_stories": 51
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 86
   },
   {
    "name": "Google News: health",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 84
   },
   {
    "name": "Google News: water",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 26
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 29
+   "ai_stories": 30
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 82
+   "ai_stories": 26
   },
   {
    "name": "Dezeen: data centres",
@@ -174,52 +174,136 @@
    "name": "Google News: architecture",
    "set": "Data centres",
    "ok": true,
-   "stories": 93
+   "stories": 92
   },
   {
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 11
+   "stories": 12
   },
   {
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 43
+   "stories": 44
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
    "ok": true,
-   "stories": 80
+   "stories": 86
   },
   {
    "name": "Google News: Asia",
    "set": "Data centres",
    "ok": true,
-   "stories": 91
+   "stories": 63
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 20
+   "stories": 43
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 58
+   "stories": 28
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 97
+   "stories": 98
   }
  ],
  "items": [
+  {
+   "title": "Are US AI chip curbs backfiring? Banks expect China’s self-reliance push to speed up",
+   "url": "https://www.scmp.com/tech/tech-war/article/3376282/are-us-ai-chip-curbs-backfiring-banks-expect-chinas-self-reliance-push-speed",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-11-30T11:30:09+00:00"
+  },
+  {
+   "title": "Will AI make us stupid? Some studies already point to declining cognition",
+   "url": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "Qatar",
+   "published": "2026-11-30T11:05:40+00:00"
+  },
+  {
+   "title": "Why monetisation remains the missing piece in AI growth story",
+   "url": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-11-30T10:30:19+00:00"
+  },
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "region": "UK",
+   "published": "2026-11-30T10:17:10+00:00"
+  },
+  {
+   "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+   "source": "NPR",
+   "region": "US",
+   "published": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Technology Review",
+   "region": "US",
+   "published": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "title": "Why mixed-asset funds are Hong Kong investors’ answer to AI, geopolitical risks",
+   "url": "https://www.scmp.com/business/markets/article/3376290/why-mixed-asset-funds-are-hong-kong-investors-answer-ai-geopolitical-risks",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-11-30T09:30:06+00:00"
+  },
+  {
+   "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-11-30T08:00:33+00:00"
+  },
+  {
+   "title": "Baidu weighs first cash dividend as China’s tech giants face pressure on AI returns",
+   "url": "https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-11-30T06:30:29+00:00"
+  },
+  {
+   "title": "Telemarketers using AI bots to target super, ASIC warns",
+   "url": "https://www.abc.net.au/news/2026-11-30/asic-warns-ai-cold-calls-target-superannuation-funds/107442534",
+   "source": "ABC News",
+   "region": "Australia",
+   "published": "2026-11-30T06:18:52+00:00"
+  },
+  {
+   "title": "Hear the eerily human AI bots cold calling Australians about their super",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-11-30T06:00:30+00:00"
+  },
+  {
+   "title": "A.I. Is His Wingman",
+   "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+   "source": "The New York Times",
+   "region": "US",
+   "published": "2026-11-30T02:41:43+00:00"
+  },
   {
    "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmpEWWxEYnpGbnYzaEcyZHhUbVlmSlpVX21rLUtUYVV0Q0dzUG9RUE02d0h2OFJpaVV0WmNZZzAzMml6RzlHMDlJcUx0ZVdwMl9qNFpPb1Nac09lUFlIQTRRajRNcFVFOFdKQlBnZzExSURRUzNnZ0RyNHlpTUlJNkRFMEhQU2hqMFZLdmpkMTJYWGhjU1kycGQyaW9KbGxFSWNlSHJBQm1kSzBlckZTelpxeUFZaWNtQ0sydmhvR3E1ZVBIR0VR?oc=5",
@@ -583,13 +667,6 @@
    "source": "South China Morning Post",
    "region": "Hong Kong",
    "published": "2026-11-29T12:58:29+00:00"
-  },
-  {
-   "title": "A.I. Is His Wingman",
-   "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-   "source": "The New York Times",
-   "region": "US",
-   "published": "2026-11-29T12:16:33+00:00"
   },
   {
    "title": "Fumbling Away Our Future",
@@ -1360,6 +1437,13 @@
    "source": "Bioengineer.org",
    "region": "International",
    "published": "2026-11-27T23:02:20+00:00"
+  },
+  {
+   "title": "AI-generated political ads didn't sway voters but they're probably not going anywhere",
+   "url": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
+   "source": "NPR",
+   "region": "US",
+   "published": "2026-11-27T21:58:19+00:00"
   },
   {
    "title": "Structured Prompts Improve Artificial Intelligence Utility Across Integrative Medicine Commentary Finds",
@@ -2935,90 +3019,6 @@
    "source": "TechCrunch",
    "region": "US",
    "published": "2026-11-25T19:44:24+00:00"
-  },
-  {
-   "title": "Feeding The Machines: Who Pays For The Age Of Artificial Intelligence? – OpEd",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHkweUktZHFKYkhZTGozeExkU1JfN1ZUVTJNOHZmcHNjOXVvWW9CMnVnVTRmNmNRRFNGUElvZDh6UWc5ajZ2OUF0MDNUVGZWUTl2aU83cFNLU25jdlFxdW5oaklIMGsteEwzano0cWxNX251Ny01dlFJTWl5azZyTXg3cW5RYk5tcUgtM2tMNERPWVo3Nm5FYkRfSXNVX01BeGgyTkM4X19Lbnc3UDFUMm9WUQ?oc=5",
-   "source": "Eurasia Review",
-   "region": "International",
-   "published": "2026-11-25T19:42:09+00:00"
-  },
-  {
-   "title": "Artificial Intelligence: the challenge lies in the quality of organizational decisions",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEZISzZhWVdoYlVRbjBULU5RVG9vT0dvdnFPeUF6WDdPby1rTzlUZ1p2bXhNdlpFeVFLaE5HVEJWTndGWVhOSG9uSV9uRGJDQWMtNUFEa3dRem1QTm5KMFRvSnF2ZEl3aUpkY25XSmRkT0RaanBOMTlmdEZjNG9MQWI0QzhXeEU?oc=5",
-   "source": "ISI Markets",
-   "region": "International",
-   "published": "2026-11-25T19:33:20+00:00"
-  },
-  {
-   "title": "Multispectral Imaging and Artificial Intelligence Uncover Heritable Architectural Traits in Human Facial Skin",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYUlqRTROQ2E2eFFiMWsxRU1fMmh1RzRFdU4zT1Z6N3phVnNDYXFiZzBETnVQWnN6QzBoUUg5Rmgza281aW1mcmhoSUpvS085MVE5dV9SZU16ODNoZ1JnTWluQmFaaW1ldTZ5TWFua0hGdkY1RXVRcHlYYUNBeEpUVk80cEV2c1pkWlhHbTRzbTNlV3hCa1lua3g1VFJXTm9pZF9KYml2WTgwNThBTjgwMEVlWHVDeEpFQ0Y4YUE2VmVMVWhrbWlvN3pFUGFvaWc?oc=5",
-   "source": "Bioengineer.org",
-   "region": "International",
-   "published": "2026-11-25T19:31:55+00:00"
-  },
-  {
-   "title": "‘Data centers in space’: FCC clears SpaceX for 1M satellites to ‘extend America’s lead in superintelligence’",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmZkZUFTbFRIOEppN295QUhMRTYwRTZ5V3luelIta05YWjI3cVI1UVpuZGs2LTNGNlFPMlF6SzViVHJDRFdkOHUtRGdlNHhxVkl6RGpVWWNXaDV1WWM3WkFPMTA4YzZYVFVJLTZMdnFoYkhUZ0tmYjgyc0s2S3FCMzF3U2xlZEN4dExTaWRGeDVtbDZNaXIybnJfbzA1b3c3NmNCTjZvdUd5YWtwRWtoeFIyWlk0N3ZObk4ycmhxdnBES1Yz0gHKAUFVX3lxTE1yZEw3aHpXNlgzd0dCRF9mLXNlNUNTZXNxRVF0bDZ2aFVyVEJDZ3M2b0V2dU0tVW1tSmotdDhWLWE4eENDcTJnV0dZMVFBbHVnQnRzTDJoSjk5TVN3TXdpR0syWDN2WTJGbS03Z1lGX3ZGYmdqX1FBNFZOT3AyZzN1ZktNai0taWJHVUpjWVdCTTBEeW1DVmFwU0RMc3E3aUNCV2ZuQ2JvRmN1MUc3RDVDRUQ4eWxzb2ZmT2J6ZHVmUWh0TjVIT1ZBSXc?oc=5",
-   "source": "Fox Business",
-   "region": "International",
-   "published": "2026-11-25T19:13:00+00:00"
-  },
-  {
-   "title": "Best Black Friday, Cyber Monday deals at Central Florida attractions",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZXllZWs3TjZNYUJ5UGd5NWgzNV81Vlp1b1hWQjFZblhjYnhFRUc4Z0hIa20ySGVzT1ZoeHJxZnk2ZDladUwtNUgxOFhJUnJaaXFMU21JemZzQXF6Tk9pRUJQcXlESlRqSmJfdF8zbzhiNDNDOW5xVFlwYXFEbjRyYXhnd0huY2tCOHJGQjBiSWdjUVA2R0Y2ZmJxUEJ4eFpOd2RNenhCSVV3bUNyN3lXOVFQWDFma3NsNkhtVg?oc=5",
-   "source": "WKMG",
-   "region": "International",
-   "published": "2026-11-25T18:47:14+00:00"
-  },
-  {
-   "title": "Does Artificial Intelligence Need a Thank You? The Answer May Surprise You",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnVka05ROWtGbENYaE5TQnZXV0FLYTdXXzI5Wl9hSUtrbF93el9Uc3dubkg4WlRMS08tRmJ1bzZINzl6aHlKT1RkNzliSE9JemFEWXRCQWs0MjBmbXlyaERwd0lILS01SDBxZjctY21JdEdwck1KRDFBSC1nb0xjem0ya3lpdmp5eVN4TlA1R0pTRXlYZG5YMXBGSldDLXdMTnc?oc=5",
-   "source": "Royal Examiner",
-   "region": "International",
-   "published": "2026-11-25T18:46:04+00:00"
-  },
-  {
-   "title": "Stocks slide as inflation, Nvidia losses fuel Wall Street sell-off",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdU1VRDVQSll3cXpUM183NEVfa0VMbmJydjdFemVmS0RFOFRBUmNCUWJwUE1fWVVwbS00eF85M0tyTlNxdFFMWl95LVJ6Mkw4NW5CMXJyX2Z6cXJrVFhRTzZlN2VlbzVxckllZi1yNlRtM0xQc2ZNSG4yb2dDamgzM1RLVlNaVDTSAYwBQVVfeXFMTWJfTkloZ0JaTkR4VXNkYzNBWUpneVVKaTZvZjNzM19xUk4yQkV2QU5nOFNTTnRxSjJVd0g1Qkdwd2o3Y3YtQkVOMzNISy04VXliOG9KcTE0U2U5V1lxV1FGZUNVWDA0ZnlxVTVSaGNQMTZ4cEVCdjdkY19QTGk1NUVNRnhWdlVuV1Jfb2g?oc=5",
-   "source": "upi",
-   "region": "International",
-   "published": "2026-11-25T18:18:56+00:00"
-  },
-  {
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-11-25T18:11:46+00:00"
-  },
-  {
-   "title": "West Virginia students turn to skilled trades as artificial intelligence changes the workforce",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZXF0eFh5LWxCZXhKeXVvOWVnNTNQS1FMMThPQVRYOTM4TllpMjRZWGFVT1hCODQ1TkxpUWEzbjdQVFBjcFoweHA0YS1wWDR4d0RNV0pJUm1welFRNGNvVmxHQWtOSmFNRjg0Tmc4Tm1nWWpjdjJCcmlTZS1BelJyQU93VlQzdUUyQlE1U01sLWlQNjJJbEgteVJFdzlIRVFvNERXNHVxY2UwTFdkdk9QZXp3S01iOGtOR0ZCcm56dDU0SEFNM2pfbkdRZlI1N05QNGpJSmVjVDlVSVlaOEFBVEtnVFJLQ3VPM0gyY0Znc2xiQ3BvOEp4Wm1oWm5BTVVjaFplN0I0Sk9iWElnVk9kTld5QjRsZw?oc=5",
-   "source": "Times West Virginian",
-   "region": "International",
-   "published": "2026-11-25T18:00:00+00:00"
-  },
-  {
-   "title": "AI Becomes an Annoying Friend Who Won’t Go Away",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOXFpOHJUTUlPdENsc2d1TU5UQjZrZm54Z0UzU0R4Z2xkOV9tYnZWOTR3emU2Q09MeEcwNnZEU3NUNHJZdHoxbW56bGJtQUJEX29QU29xbFBLRXFKdUdnT2JUY3RySWFUaVVaaTFvUDNCUV9lcGlQQVNmSDh5UXQ4RkZHcFBFaU1DdlY5Vk5GMVN6dWRROEJNSWRlZXdIWFJ1NFFZN1hURHBBcXpVaDRIUkxWTTFtQkNJ?oc=5",
-   "source": "Bloomberg.com",
-   "region": "International",
-   "published": "2026-11-25T17:49:05+00:00"
-  },
-  {
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-11-25T17:44:57+00:00"
-  },
-  {
-   "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-   "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-11-25T17:35:58+00:00"
   }
  ]
 }
