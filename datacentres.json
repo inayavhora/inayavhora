@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T09:40:30+00:00",
- "sources_reached": 15,
+ "updated": "2026-12-18T16:16:24+00:00",
+ "sources_reached": 14,
  "sources": [
   {
    "name": "The Guardian",
@@ -12,13 +12,13 @@
    "name": "BBC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 10
+   "ai_stories": 8
   },
   {
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 2
+   "ai_stories": 0
   },
   {
    "name": "DW",
@@ -36,25 +36,25 @@
    "name": "South China Morning Post",
    "set": "General",
    "ok": true,
-   "ai_stories": 31
+   "ai_stories": 30
   },
   {
    "name": "The New York Times",
    "set": "General",
    "ok": true,
-   "ai_stories": 7
+   "ai_stories": 8
   },
   {
    "name": "NPR",
    "set": "General",
    "ok": true,
-   "ai_stories": 3
+   "ai_stories": 4
   },
   {
    "name": "MIT Technology Review",
    "set": "General",
    "ok": true,
-   "ai_stories": 8
+   "ai_stories": 6
   },
   {
    "name": "TechCrunch",
@@ -72,7 +72,7 @@
    "name": "Google News (world)",
    "set": "General",
    "ok": true,
-   "ai_stories": 104
+   "ai_stories": 100
   },
   {
    "name": "The New Humanitarian",
@@ -84,37 +84,37 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 94
+   "ai_stories": 92
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 55
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 78
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 87
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: health",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 85
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 70
+   "ai_stories": 69
   },
   {
    "name": "Google News: education",
@@ -125,8 +125,8 @@
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 85
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -168,7 +168,7 @@
    "name": "Google News: design press",
    "set": "Data centres",
    "ok": true,
-   "stories": 95
+   "stories": 94
   },
   {
    "name": "Google News: architecture",
@@ -180,13 +180,13 @@
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 9
+   "stories": 15
   },
   {
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 55
+   "stories": 54
   },
   {
    "name": "Google News: Africa",
@@ -198,28 +198,406 @@
    "name": "Google News: Asia",
    "set": "Data centres",
    "ok": true,
-   "stories": 96
+   "stories": 95
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
-   "ok": true,
-   "stories": 64
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 50
+   "stories": 42
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 97
+   "stories": 95
   }
  ],
  "items": [
+  {
+   "title": "DCD podcast out now: Rich Miller, the OG data center journalist",
+   "url": "https://www.datacenterdynamics.com/en/news/dcd-podcast-out-now-rich-miller-the-og-data-center-journalist/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Hot_Topics_Masthead.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-18T16:10:12+00:00",
+   "places": []
+  },
+  {
+   "title": "Unified telemetry strategy for data centers",
+   "url": "https://www.datacenterdynamics.com/en/whitepapers/unified-telemetry-strategy-for-data-centers/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Screenshot_2026-12-18_154037.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T16:04:09+00:00",
+   "places": []
+  },
+  {
+   "title": "Sponsored: Is your data center site network Ready?",
+   "url": "https://www.datacenterdynamics.com/en/opinions/is-your-data-center-site-network-ready/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Joda_Schaumberg_Zayo__Headshot.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-18T16:00:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Carrier Connect leases data center in Toronto, Canada",
+   "url": "https://www.datacenterdynamics.com/en/news/carrier-connect-leases-data-center-in-toronto-canada/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/150_Ferrand_Drive_toronto_carrier_.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T15:58:38+00:00",
+   "places": [
+    {
+     "name": "Toronto, Canada",
+     "lon": -79.4163,
+     "lat": 43.7001,
+     "precision": "town"
+    }
+   ]
+  },
+  {
+   "title": "Locals warn about lack of impact assessment on planned Lombardy data center",
+   "url": "https://www.datacenterdynamics.com/en/news/locals-warn-about-lack-of-impact-assessment-on-planned-lombardy-data-center/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-1370317067.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-18T15:51:30+00:00",
+   "places": []
+  },
+  {
+   "title": "Oracle stock: FERC clears power route for OpenAI data center",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWM0dHNFS0s2X19Bdnk2X2ZldVJEamZSWTZMemxta2hyb0tLZTN2em9sVTYyUGxfZm9WZ2o5T0ZpR3hZXzRlTXRWU3Qyd1dYMExMNnRtNXZPUFVQOXl0bllNdm9uc1BnUkl0QjNPdW9yUlhTLXJYUlhqakxXUjA4QnJkT2xfYlBQRVl3eWJ5VkNEaXFFbnBZNWVSdS1SanZMbWZvb0JBUWhQcFlJaVgzZUJQWkVuYjBUYzF0WEdGYw?oc=5",
+   "source": "AD HOC NEWS",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T15:44:02+00:00",
+   "places": []
+  },
+  {
+   "title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+   "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-2240129918.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-18T15:06:38+00:00",
+   "places": [
+    {
+     "name": "Texas, US",
+     "lon": -99.3,
+     "lat": 31.5,
+     "precision": "region"
+    }
+   ]
+  },
+  {
+   "title": "Flatpack data centers can be built quickly, but running them well is harder",
+   "url": "https://www.datacenterdynamics.com/en/opinions/flatpack-data-centers-can-be-built-quickly-but-running-them-well-is-harder/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Chris_Carreiro.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-18T14:59:42+00:00",
+   "places": []
+  },
+  {
+   "title": "Google launches $850m data center in Uruguay",
+   "url": "https://www.datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/centro_datos_google_uruguay.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T14:51:14+00:00",
+   "places": []
+  },
+  {
+   "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+   "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-1445213382.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-18T14:38:59+00:00",
+   "places": []
+  },
+  {
+   "title": "Town council in Memmingen, Germany, advances planning process for three new data centers",
+   "url": "https://www.datacenterdynamics.com/en/news/town-council-in-memmingen-germany-advances-planning-process-for-three-new-data-centers/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/memmingen.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T14:35:25+00:00",
+   "places": [
+    {
+     "name": "Memmingen, Germany",
+     "lon": 10.1853,
+     "lat": 47.9837,
+     "precision": "town"
+    }
+   ]
+  },
+  {
+   "title": "Apple files to build second data center in Waukee, Iowa",
+   "url": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Apple_waukee.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T14:24:14+00:00",
+   "places": [
+    {
+     "name": "Waukee, IA",
+     "lon": -93.8852,
+     "lat": 41.6117,
+     "precision": "town"
+    }
+   ]
+  },
+  {
+   "title": "Maharashtra data centres plan green infrastructure expansion",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hMXZVWG9CcHNMdkxnZzdqRklzUWlxc1djUlRxVWFzTmtNWGxuY1RyOW1seklyZWp2R2hoMDA5RGNYQU5RdGtXQnlLWXlIT2lhdXQ2Z0FhWDBRUTNnc3ZDN1o0MGZvY2JyUkFsZEc0bFRXRjZVWnVmNkxR?oc=5",
+   "source": "urbanacres.in",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T14:10:41+00:00",
+   "places": []
+  },
+  {
+   "title": "IT distributor Serial Achieva signs MoU for data center in Japan",
+   "url": "https://www.datacenterdynamics.com/en/news/it-distributor-serial-achieva-signs-mou-for-data-center-in-japan/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Serial_Achieva.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T14:06:03+00:00",
+   "places": []
+  },
+  {
+   "title": "Amazon files new plans for Mississippi data center. What's changing?",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX3Vfem1sSHEzLU5tQTJVbzVEbmFjOEJEaDBXdHFIbWNKZVBSNG9tZjd3c045SnJqdGMybU50dTZ4ZXJuVjZpS0N0UUctWjdXRGJraGRPUHBqczVTV1VXYVlUbVpqNUZoNXAtZHY2S3dkTkRKazVibTE2cmZIdWhrUzZLbWJnemFWVnFFY3g0V0luVmZ1R1E4N0c3X21LOXI5cTFVa3RzQ3E0aXFzZWNaQlJPSzB6VzlobGpNV2pOU1BoUDlLNEZCNXRzdmRiRGtaRV9R?oc=5",
+   "source": "The Clarion-Ledger",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T14:06:00+00:00",
+   "places": [
+    {
+     "name": "Mississippi, US",
+     "lon": -89.7,
+     "lat": 32.7,
+     "precision": "region"
+    }
+   ]
+  },
+  {
+   "title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+   "url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/overwatch_capital_plano.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T14:00:28+00:00",
+   "places": []
+  },
+  {
+   "title": "Khazna closes $1.3bn financing for UAE data center build out",
+   "url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Khazna_Data_Centers_-_AUH6.2e16d0ba.fill-750x500.png",
+   "published": "2026-12-18T13:58:46+00:00",
+   "places": []
+  },
+  {
+   "title": "Core Scientific Starts Work on Texas AI Data Center Campus for AMD",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYU1mYWhtTGFHWFVYZ1lLQWxvQzBVNEk4c092U0NrYVZLWEU5RllWVXRPSkQtV2NsLS1MdFUtVGxlZ1NTOEtSd0FhZFdOMnBua0RqaGVpRVJZY1lTaUxFcWR3aWJabFBTaHZfM1M4ZEVvRnhZS0w4cWcyTVZfWUZxSEN1NXZQSHJKSzNmbnZvNDVJX3pUOTdCR3RXUkJlTFduTlBVcFI0cS1wOHlpSkNOOFpmZ3pHVENidW9aampQaWdGRzMycUtOd216T2VRdFU2?oc=5",
+   "source": "Data Center Frontier",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T13:46:21+00:00",
+   "places": [
+    {
+     "name": "Texas, US",
+     "lon": -99.3,
+     "lat": 31.5,
+     "precision": "region"
+    }
+   ]
+  },
+  {
+   "title": "Bain's Bridge Data Centres drops Malaysia data center tenant over U.S. chip curbs",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpeGU4ZExkNUNlSjcyVlRJcGxNc0xBQzNZdmFVdVBJSDM0VVBEb2VwZUM5LWpBOVhJcWhCOG9fejRSZGJWQlhHb3JJUWlnSmxKbWJzY3BMbHh0NGR1a25rXzQzREVMcHQ5S3lsbmtDT1RNaFhHbUxnSzln?oc=5",
+   "source": "Quartz",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T13:33:45+00:00",
+   "places": []
+  },
+  {
+   "title": "Here’s how a Utah couple are fighting back against a new data center planned next door — on LDS Church-owned land",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WX1JPNFhBalI4cDhoYVp0ZThZcng1QWsxUElWRWNnS21IZFVfWTVHaDlrSWxDZ0NzN21kWGxubUdzT0V0WEJSTmhKdU4xajhYMm42cVoxWnQzdFB5ZG5naU1tb2cyZ3hKMVQ5NnR6ZmJheUw4NEZoSGxyejRsNW8?oc=5",
+   "source": "The Salt Lake Tribune",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T13:01:41+00:00",
+   "places": [
+    {
+     "name": "Utah, US",
+     "lon": -111.7,
+     "lat": 39.3,
+     "precision": "region"
+    }
+   ]
+  },
+  {
+   "title": "Construction industry could get relief beyond data center investments",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWMtUEhZQVJySE1MNkh0UUFHMFpNSXlKSTBNWVotdGhJVkZ1eWpqemtndlhQUEl5b1QzeWE2X3FkMWxRemRRNGxGYjBPMWQ0eDZodlVDbFZiYkdITXJnLWtRVUZpZWtWQTBncHgzWklDR085SzdHNUhYeVdXWFhpWXQ4X2NsbGtINzJNR0daUjNQaTdoekYxdEg3Sy1Hamc?oc=5",
+   "source": "Construction & Demolition Recycling",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T13:00:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal",
+   "url": "https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/Meta_new_data_center.a7a24ba9.fill-750x500.jpg",
+   "published": "2026-12-18T12:55:30+00:00",
+   "places": []
+  },
+  {
+   "title": "Cologix gains approval for data center outside Minneapolis, Minnesota",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGphUkZGQ3ozaFJFTmtoQUY1M3Nyb1Zic0dvSXk3MlVVX3A0UGU0VXBqOXFRdzQtMmlnY3V0RkJONVUyRkstOVRoLVRWV1YtQUUwWXJ3ZlBSaHhxY05wMWZzNngyLU1BVDJQVkptOExfSW9nYUVzZ0JhWVg4YnlKNEY3MmNzbGh4RWRsOURJR1VOUGk2bkdqUU5xd1pqTXhPTksyYkl0RXlZYzd6bURpRWRn?oc=5",
+   "source": "Data Center Dynamics",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T12:49:37+00:00",
+   "places": [
+    {
+     "name": "Minneapolis, MN",
+     "lon": -93.2638,
+     "lat": 44.98,
+     "precision": "town"
+    }
+   ]
+  },
+  {
+   "title": "Singapore banks suffer US$44bil rout as data centre loan fears grow",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUDFVYWI4a3hNdzFMQUFTbEV6V0Q0cE0zOFNMQXlxSHJjMDZvRGowU1dxc0F2QjFRbE94WlRmdU93bTdpTl9Zb2I4dnRrYlJMOFhLczNxRjAtc1VCWWRpbHN0WnF1dWZ4STZiZm9MbHM0QmFwZUNpM19Qczd2a2ZTRWhIMkxzYUE5ZnNQTXp6X0ZRWkx6ZG0wNG9FSGZDN3dpcG5BLXpiZWJVS0lzd0NwVkRLbldsbDY2OU80NGxyb3ZReXdqYmRPVnpB?oc=5",
+   "source": "Free Malaysia Today",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T12:42:13+00:00",
+   "places": []
+  },
+  {
+   "title": "Diamond Power Infrastructure Bags ₹570.55 Crore Order, Navi Mumbai Data Centre Projects To Get 2,200 Km Of",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX0hsVWZuOTB5N1dlUHV0M3R6NHhCVzU3YWNmckE2ODFWcFR2WmZtZFlucWZpenhxTUZNaWNQUmNKam9XUm43em52bkxHOXZZZkhoNzJzbF9hRFFibEFUcFFiUGwyZjRkWk9yUGFSb0I4NjQtLTdud2I4SEp5aElNR0ExSEpHSG5OTVdrdFJ6MTdyaW9ZTmRqY2w5VlVjTzlfeXNMdUxycy1qQ1FMTF9HeEFwdi1jQ3BsQ09FMkV0Q2FmZzNERzk4c2JhdDR5Vzl2cGdhN3BfTWhROGRWSW53aVEybExtVlZBRHhaSNIB8gFBVV95cUxOQkJqWDFaRGhBMW16S1kxREdpdXRYRllURUFseGJndDZhcUtGSGk3UUxhUnlHc2h1UmgzeTJuaTdFcXFzMnMzWE5RZDRQM0RpZ0dKSlNaN0J0OE5WNHM5a0xmNnlJSlVaNmQ0cXl6YmVxTjNfUGtETlZURjRDdDFPdXBwZkNnWWh3TFBjd2pIODRoazFPTS1YSEo3Ty0zUVVBdDR0V3g1d3ZYMGJKcU9tTFJMQ1hqZE5PTXk5eGFMR1MxWWtlMnhwTk13a2lQLWt1TjY4YmZyQXlfYVk2N0VnN0NPQl9PSGg3YWpmTExzOVc0Zw?oc=5",
+   "source": "Free Press Journal",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T12:19:42+00:00",
+   "places": [
+    {
+     "name": "Navi Mumbai, India",
+     "lon": 73.0158,
+     "lat": 19.0368,
+     "precision": "town"
+    }
+   ]
+  },
+  {
+   "title": "Bain-owned data centre to end Malaysia deal with Zenlayer amid U.S. chip curbs: report",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeEJjZnROTXkxXzBlNjAzZDdKUFVIRldtSmtmZkxtTGlCRjRQMmFvbURFRkNieTlZclRoOWZ4bko1SkFsVDd3eXpYRlVBZUJKV1U1NldvWjB2SWZPTDlZUE14MGxqMlVhVXhMYThTbHhBTGRmTXdVdi1OY3NuN243UUFnUl9iQmtxTUIzRnphVnk5V0JlelFuWmYzWF9MN19vNWY2dGlROFFxOTdBbzk5YnB4dVdScHAydTJ4Y1BCLU5ZX20yd2VSSDNNelByWlVhRUs1dU9rQkg3SWxtb0duRQ?oc=5",
+   "source": "TradingView",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T12:09:19+00:00",
+   "places": []
+  },
+  {
+   "title": "Diamond Power Infrastructure bags ₹571 crore order to supply cables for data centre projects",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUjhaeW1PQm1sTFMyLUVLUDBxN3Rkei1xZ3FmbTFyNHZXQXVXOTJkVUQ3QTdBb0M2SlF0VE5tdEVBVzg1MTlvNU12NGdfZmNtdy1ZbFpzVUQwZ2VXa2pfRjZKTE9Nb3NVaENxRUZVbWhNemVQSEVTZU9vNVlHWlpramhoZ1lRbGlLa01PdU84NEItNDkzcjM3TmloSzRvZ0ZTbWJraWRpOTN5SFlyZXhwWWp5SWQ5UjM1eUsteXhpVTVYOXA5SmtCYnZHWlNVNUxpNk9DeXE0V3F4V3ZxNzJwWWxrRXI3YnFFczFSaTFtZ9IB9AFBVV95cUxQTjVPVEtRYjc2dFBjanJNQXladGJXdzRhUXFSR0JSeXRKZ3dOY2hBZzg4ZXkteTFTUXFSbVM0VmYwZ2lWam1WQ2FRTEo4dzM2TFlWdGVYYk5yQWduTEFycEVwN2RNMTBJbG9ZT1V1VWwwREZUZWdrX2xfdFF2X09tUEJZOEVscjZWWE9Wdkpud1N4UGVwM2RBdGZTeWszV1NpNEIzei01cWlIZWUxYjdSN243eVEzaHNHcTItOF8yWHQ4UG5WMWN6R3NSR1Q4UllvSFlPdkhIRGttanlmdG9KWXRLa0l4ZVJROERzVUFEQ0JwV29r?oc=5",
+   "source": "CNBC TV18",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T11:59:27+00:00",
+   "places": []
+  },
+  {
+   "title": "After dropping Megaspeed, data centre in Malaysia cuts another tenant",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVTZBSkJJV3phY0NDU2ItbzJib1Y4SkVEZVVGVE1oUTl3Q0dLZTU4S013cWdISkNXVS1Qc1g2clVxd05ZRjRPMHZSd21QUEdxX0hrV1NnSlZzay1EYUplTVhPcnVEQ2pPVUJFd3RjODJFQi1UdHN0em1XeENNZGhuVEo2UllET2ZyYTRkbV82Qk9acFZVM3g0cVFQYUNsMlhKbnp4TlVMaUJtb1BrRTR2TVNPMDJBd25aRnc?oc=5",
+   "source": "The Star",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T11:45:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTFiYVItRmk1TkptN3RsbnUxNGVqRXV3Q1Z2T2RGaGp4OTZJbXhKdXJvMDZ4bExCLTdmd3ZHelZoZW4tbkdtRjJKMkxDVHl4aGJISktMOXduVS1USlI0R0QzWFAxVThIY00zdVcyWXhVYndOTG1ZdDBqaXFBNXZXdVkyWWhnN3MzOUVMTmxZcjZvbTg?oc=5",
+   "source": "MPR News",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T11:13:00+00:00",
+   "places": []
+  },
+  {
+   "title": "After Dropping Megaspeed, Bain-Owned Data Center Cuts Another Tenant",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUURwZ2p3bXNBZjZkZGRBWmJ3WFJQLWYzT3NoLVdUMEluZTVMcllDeWJNX3pDZzZ0NDc4VmZGVXhtU1lydGw4dGRoZ2FXNEZHM2ZkLXltMzBySWo0ZF9pQmRmcTlpZ1Fob1RVTk5zNGgtZkhFT00tVlhjQXFiUm12SUhYSlRPb19RSGJRUXNnWDZZWFBNRzVoaE5ua1N4ZC1SNXJwTmRSQnVPN2FhME1YVEptVVdoMkl1dVE?oc=5",
+   "source": "Bloomberg.com",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T10:42:26+00:00",
+   "places": []
+  },
+  {
+   "title": "GGGI Assesses Philippine Data Center Facilities for Energy-Efficient AI Accelerator Pilot",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWdfSWNwWkozS0JVWEc2Qm5tbHpaUFFfUnNrWDhXN1lPZkVwT2xDcjRkWWZqaThaZnZSMXZWc1FJd3hwREs2UGFHaVV0enVoa2xZQ0ZWNXZPNy1mbkVkRWUtMHJwSEFrRWR6aEMwRlZFcjJFOXVEbTJuMjJpM3VBY3NNS0ZLdTVrbzM5US1kU3lISVdaQmpFaDd2OGJTeXdRcy0wNW8yWU0wVm5vNlY0RndZbUhRWGZ0VDU4aEFn?oc=5",
+   "source": "Global Green Growth Institute",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T10:15:53+00:00",
+   "places": []
+  },
+  {
+   "title": "Maharashtra’s data centre committee to frame draft guidelines by Q2 2027; AWS, Yotta on the panel",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWUU4SlNxVHNueDZwNkZkVnBLaUZWYkdubE4yVXRqZEtSNVUwN2V2XzFjQlJmOGJNRF9YSFNWZTNpdmQyT0o5M2dEaDdYY2hZOXRfNmNQeTdYSmxFRFp5UHlkdXFZQTd5LXl2TzczQThiMVVsNkdIODBOQnpKQTVsNDk1U2I1aEp6Z1RsVTBETmJoRm4ySjZOaV92RUtwZzJKOWFlOF9jT3c2aHhWZ3hIczI2Z0p2WThQWkNEMlZlWmh6SGZLOHZUby1ISDE3M0M4Znh3VER6dWxHQVdUVkltWUczZnY0V3U0emY3RjNBOGlfQ0pJOE1qV3VwbkpQOFh1eUpyM3VB0gGLAkFVX3lxTE4wN2Q2dE0tUk9OcnR3VzBUNXFYZG0tQy16QUZrM2JfX2gxVUNxWWRQNHA3Z18xXzFzeFk4NjZNajBOb01OTWR0eHNXWWZSRzdYZWE4d0xIWkNad2VDaDdoTF9HLWZXUUNyRXBNNWprUjBiRjg5TmkybXQzUi03X1lyM0tzSWI0cXA4c0syZlpTb3VpWEhpM21DdmtTdERKWFMxUjVGdW1QZnh5dk1PcXplWkpzOHl5TDNqcWtfWHFNS2V2SzdpdHYtbWRLNFpzbUdia05kRmtlN210UmxaVS10NldNeFhIOU43ZmFxOUNFdUxKZjUzdjU0ejBRSjlVSGFfSkd5ekh4c01HZw?oc=5",
+   "source": "Moneycontrol.com",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T10:03:14+00:00",
+   "places": []
+  },
+  {
+   "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
+   "source": "NPR",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T10:00:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Gas plants planned for US data centers could rival Canada’s emissions",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkswQzNTLXNVc3NiY2lyZU0wUGFZUUNzTHd3SDc4NC03ZVluclN3VklMM0xsZjV4aFVBSlRlZmg2NzFScG5fV1BQLW4zaVRwNkFkUkhfcVYtbWFlMVRBQVBiNXRzb3lKOUpPOThsMkVhZEFTeVEyamI3REt3cGl1OC1VX3J3a2FQR0NnbElDUm5iX3Y4MkR4MFRfVFM?oc=5",
+   "source": "Grist",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T09:45:22+00:00",
+   "places": []
+  },
+  {
+   "title": "Japan unveils data centre action plan, activists stress follow-through",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYy1KektzQjEwSklFWVlCczE1dTNySDU4VVd0cEw0czhreU41eFlkLUhYZmwtOGlOSTJjYk9pNFlTMFRZSGk2S1JWd0RlTk11dTlWVXNnZnprMUh5TFFEYjlaNjh0V1VyZHFvckFPUDZwQWFDOTgwMEpEX3g3NWowOVMxT2kyOEl6ZDB2RGYtUU1TajBlNUYtZDlYNnBtelhnbFlSV0NtV2VoQjUzNFhTVWpGTHFIUjg?oc=5",
+   "source": "Reuters",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T09:40:52+00:00",
+   "places": []
+  },
   {
    "title": "Viettel opens two AI data centres in Vietnam with combined capacity of 60 MW",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVZscDVzSHFCSm5yTVN2Y0p0bHZYSmZnejFlT2JFbnFkVjlzalBOeGtpcFF5V2o1eUZGSlJKX2tZTE5PZmJuTVVVNURrdUE0amNUSFZWQXlUaFJCVVM2aVE5cFVSc250Zmx3QXMzSHZDWmZ5SG43UHdYdUJySTNzLXQ0X0NoUDFIRXlhMDRHMkNCSFRaOFlxcTNBS19CWjQ2eGtFMDJmVGFSM0V2TFZwbFAzSjNSY0JfbmxV?oc=5",
@@ -230,12 +608,39 @@
    "places": []
   },
   {
+   "title": "NGO Monitoring Sustainability of Globalisation cautions against rapid data centre expansion",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYVR4ZDQzTmNrWUdNN19GQUhYZWtOV05HeGQxcld5SDRtQ0sxYmpaanB5b1lxa0pFa0RvZjZxb2diSGluUktfX1R4Rkg4M1NnN1JTU0VkQkRPUmNlLUw1NmdCblc0c0l6YnVnd3lPMDVQcHFyUFByUlV3Z0phVlRFdllhbm9JRndwRWNoN0VSX1pwc3d0YUJXcEtLT19LQVBXN0JSeHptRGN6TlVZRmprZGdnd2xQUQ?oc=5",
+   "source": "Newswav",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T08:14:02+00:00",
+   "places": []
+  },
+  {
    "title": "Eskom data centre demand: surplus, sales fall, 2035 outlook",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRU5ZNGVvN2p4ZDEwS3B4NmltYi1wT1V3UEFpY09jQ2YzMzhrS2tXenUzWjlIa2tLSTV6VU9zbWE2U0JkNWJRQWxIX2FvZENReG5ZbnlqR3VRWU8tMEZZUXZJbmNydGRqMEtkby1PU1ZLSnBjdEdyb2xMRjVMMlBrV0doeGRZX2lYSE9IRGVHZkxwWllRZUl3S3dadkt2SVVFSUFzd25OTE9YTHJfRU5uRnZRUjhaUQ?oc=5",
    "source": "businessnewssouthafrica.co.za",
    "kind": "industry",
    "image": "",
    "published": "2026-12-18T07:30:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Freeze new data centre approvals, set up independent regulator, government urged",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzlyWmFHMkd5c0ppQ19wTWFpdTZRYmZlSkhEUmozejNEd3NvRTZEUjlmU0RmM2NIclV2MFpzOTYyMjVmdzBMaVVwX29YMmxURVM2R25OWVh0LXkwU1FQQnVZMmdVNFdVemMwRldETmk2RWQ4ODFUOEdpVTZKY1g0OHZmNTRYQV9ScnB2eTM1alhHdjNFdWxUN19NUFBPZk5lb1c2eFk0ZmV3VXpEVjNOcFdYODR4UW8?oc=5",
+   "source": "Newswav",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T07:20:16+00:00",
+   "places": []
+  },
+  {
+   "title": "Goochland planning commission OKs tweaked data center regulations at marathon meeting",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFZMLUdxYmNGMTRwZ1Vyc0dLZlp1dTNQS3o1N19lSllyUnlKUVNwT2hmeDBNeW1kNUJ3WnZZdFU5NlJjT0JDOTZJaF9lWkhQcTd5TUlLd0ViNTRWR0gweHVISUdUZDFHLXFKekVPTUhLVm40dWVtQ3JtQ195dWxpaGFXSkQ4VEZDdGQ1VFNTcW41NjVlaS05Ymc0TjR5dXg1V3NSa1FSWWVCMmpBMkdwQ0E3eGJZTjE1cEpMQTZKYmxfQQ?oc=5",
+   "source": "Richmond BizSense",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-18T07:01:18+00:00",
    "places": []
   },
   {
@@ -510,20 +915,13 @@
    "places": []
   },
   {
-   "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval",
+   "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjZ1QjQxOUs2NkowaXY3b3VGR3IxZ2FYRGlzTVhzeHR4ZGRhQ09PV0tyTndDTEV4N190NFlxM2Nuc1V2ek1DZVVxVFJweXF1SkNBOTFXZ21EUzJXMEpKV3dmRzdwQ25EVVZ2MmVMbHVIMlE5RmV6RFN2RTB6TWJVLTFJTUtrU2RyYVFzUG5KRXluZ01JWnNmUUhBZ2RSTHFPQjlSUkw3ZDRpWUJBX0dSUTN3M2M?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "kind": "industry",
    "image": "",
    "published": "2026-12-17T16:31:40+00:00",
-   "places": [
-    {
-     "name": "New Mexico, US",
-     "lon": -106.1,
-     "lat": 34.4,
-     "precision": "region"
-    }
-   ]
+   "places": []
   },
   {
    "title": "Eaton launches NeoCore medium-voltage solid state transformer system",
@@ -542,6 +940,22 @@
    "image": "",
    "published": "2026-12-17T16:03:23+00:00",
    "places": []
+  },
+  {
+   "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDlrck1fbGU0cjFCcURpMGtReUUyVjdrZmlpdGNWaDNyR3RTTUtnaUlFVmJEV0FTa01IUENJWEs3NUNwY3JnMDh1Y0tKN050bHVYMTJQeVF3RVlidE83SUNlSDZBd2hEQ0dZVFZ6aEJnR2xJWHRnV1J4WjRGVUszVmFKNHRMdGp3WkMwRFdrcw?oc=5",
+   "source": "Yahoo Finance",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-17T15:58:12+00:00",
+   "places": [
+    {
+     "name": "New Mexico, US",
+     "lon": -106.1,
+     "lat": 34.4,
+     "precision": "region"
+    }
+   ]
   },
   {
    "title": "From the parking lot to the server rack",
@@ -588,11 +1002,11 @@
   },
   {
    "title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
-   "url": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
-   "source": "DatacenterDynamics",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbVVPSmFBUEI4UmJFamlDRERtbGkyR2o1NnAwRHQ2c1lmUXVVVEpQM1FmejZMT085emZCU2VZLWFxWjJEM3pmS3BqcU42b0UteFVLZzcwdGZWNWRZZW9PN3hWWTJhcHZfdVFhcE1BWFdfcndoLW5sWEdGZDNBbjhnNHRoOUp0UHkyaENpRXlfYVp5aU55c0p1Mi1ETGNqWEJWQlFXazBjekFyV1BNdkJkRS1IR2RSdUNZbUZEamZHSjBDWVFvNGhGX0JIeFVMWDlPTU8zcEdTNWNKUQ?oc=5",
+   "source": "Data Center Dynamics",
    "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-2205412411.2e16d0ba.fill-750x500.jpg",
-   "published": "2026-12-17T14:46:45+00:00",
+   "image": "",
+   "published": "2026-12-17T14:53:58+00:00",
    "places": [
     {
      "name": "Virginia, US",
@@ -604,11 +1018,11 @@
   },
   {
    "title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
-   "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
-   "source": "DatacenterDynamics",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdEhqaXc0MXFHSGlsaHZVei1WZlh5Q3l6WmU5SjZlS3RMNWUxSjduMHpUSGo3WUJxSDZoZXYzNmNHWThmSG4wS2p1RjVJOG5fR0pueUpFZ2RHdFk3cDg0QVFNak00NjMxOUQzZmUyLWhIaWd0VHQzZTV2U0N4dFZrblJ0QkdNRXJhUDFYdjFUU1pPa0N5WHEwYTU3OFZISzRmZS14SC10aXRwVXZxLWc3ZEpJWF9Lc2hrUVdQZEMxYW1QVXJlYmJyMFRjeFg3ZmVacTduWTQ1T3UzRm9kS2hGRU5DaGFsVE5tcVVBY0ZkbHRsXzdrOHFyUHlYSmJYLXFEekI0?oc=5",
+   "source": "Data Center Dynamics",
    "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/MetaGroundbreaking_002.2e16d0ba.fill-750x500.jpg",
-   "published": "2026-12-17T14:43:48+00:00",
+   "image": "",
+   "published": "2026-12-17T14:48:58+00:00",
    "places": [
     {
      "name": "Louisiana, US",
@@ -638,11 +1052,11 @@
   },
   {
    "title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
-   "url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
-   "source": "DatacenterDynamics",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZWJkYjhhYTdRRWN4ZEU5TWllcDBZc1NMczA0OXIyQzlkS1NIZHNHMmhFbVlITmJyMkdoWWdkbG50WV9QUFlHQ1RPUVptNXpsQWE4WUlPNTB4RE9hZmJ3enZHVlVSMzFaZ2taZVJic1VKTTgtc2Nsb3lWVjNYQWdWaUdMTndDYmtqLUlaVktqaTZmaFNhLUpPREdLZThOaUpLOHkwdVFDOElXZGF1eDZ1UktySGRHWEJ2Zm5rWTdlOGJtOElVZ1VWTXFCaldZUTFZNHJGRzBrNXNtNzYtNS15WDRHdEpTQ2Y5RE5aQkxfZw?oc=5",
+   "source": "Data Center Dynamics",
    "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/xe-100-reactor-highres-2908x2181.2e16d0ba.fill-750x500.png",
-   "published": "2026-12-17T14:21:02+00:00",
+   "image": "",
+   "published": "2026-12-17T14:23:57+00:00",
    "places": []
   },
   {
@@ -656,11 +1070,11 @@
   },
   {
    "title": "TeraWulf completes 168MW data center building at New York campus",
-   "url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
-   "source": "DatacenterDynamics",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGtfQmhwd3RUUkp1TFE0RHpxN093SDh4bDR2bEdmTHdLdElab0M1UjBRQmZSSmFpeW4zM1hMSnlCVEw0ZGtNRDM2cF9ReGsydHg2aDVqRGYxSHlWTXdVWHQteE9BSUwwR0JPeUtvc085Wm1OUjR4TkdCdDBkeG92Sm1CZ1d6bE5nODg0QWp0a1B5UWpBM0pnTzljdjNuMmh3cC1VRnFLTzZGVFFY?oc=5",
+   "source": "Data Center Dynamics",
    "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/terafulw_cb-4_cb-5_lake_mariner.2e16d0ba.fill-750x500.png",
-   "published": "2026-12-17T13:58:46+00:00",
+   "image": "",
+   "published": "2026-12-17T14:03:57+00:00",
    "places": [
     {
      "name": "New York, US",
@@ -945,7 +1359,7 @@
   {
    "title": "How the Data Center Boom Is Transforming Southeast Asia",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFlWXzZnRy1BdldhUy00SWJmODA1S053ZDRzR3IyOTk2RWlHM291OWYzdzJhOUdFOHJtRG9wTUg3MXh0bW1OZTAwT2lad0pSSlRHR2FfUkV2REJiR0ZnalJ0b29Dbm1NOW5vYjRTTjBkWE9fUXBvZFpRWDMyTU1zWVZDalFueXJXTjJMaWUtZXZVWjJCSGhFRi00TVh4ZUxRQVJlZlFncUpTQVFHSks4?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "kind": "industry",
    "image": "",
    "published": "2026-12-17T05:01:00+00:00",
@@ -1034,18 +1448,18 @@
    ]
   },
   {
-   "title": "Bernstein family proposes data center campus on 145 acres in Strasburg",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVHVDWlpRYS1sYVVPWGpPNWlDZHpoUnpTMHhqcXA3X1dEOHlabktUWVpqUDdTbm9LRy1DTmdaMi01VzBVbTl1c0tGQW9yRjNQQ0tSSmVFdjdRYmZ5MGU5cHMwYWtCRzRtUFpabWFkYWY2Yi00NTBrNUVwNUJzcUI5WXpzMTRucGh0Y1MyTWFDUXNjS0V3ajRFNmVOeC0tVVlWTDQxZV81UVlTSER5NUI0RnhxTHl4XzNFcEVSSW0xNlFwaHBjWEdtTzNrZnF4V3lVQnpfYzVtdk5Hb0k4NVhIWkRHLXlVOGc?oc=5",
-   "source": "The Northern Virginia Daily",
+   "title": "Bernstein family proposes data center campus in Strasburg",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTN6M2dCdGNWb0N5RGZ0VUxtUVkwN0s2U2RIeVZXZUhwbWtpOFUtNkFRSXpfMENZbWwtTTZCLVJPZFNYUVQ5d3lUdFZTYVZ2MUxLRzRyNW5ILWZLUXBnUExydGlaVGFxLWZJdjR5NWdHOFkyeXdyUTJHb1RvZXF1dGMxTmcxS201Ym9VQW9GRnV5djdTWHNyZGNhM3o4UFhQaDdIQjlNLXRrLWNldkwtQ3FhNmt3SUMtNGNoOWs2c0JaSWs2U2VlLVItUDNuR0hGd29NNXhfZGNUVlNBMGoyWVl3UUpRVmtYUkE?oc=5",
+   "source": "The Winchester Star",
    "kind": "industry",
    "image": "",
    "published": "2026-12-16T23:00:00+00:00",
    "places": []
   },
   {
-   "title": "Bernstein family proposes data center campus in Strasburg",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTN6M2dCdGNWb0N5RGZ0VUxtUVkwN0s2U2RIeVZXZUhwbWtpOFUtNkFRSXpfMENZbWwtTTZCLVJPZFNYUVQ5d3lUdFZTYVZ2MUxLRzRyNW5ILWZLUXBnUExydGlaVGFxLWZJdjR5NWdHOFkyeXdyUTJHb1RvZXF1dGMxTmcxS201Ym9VQW9GRnV5djdTWHNyZGNhM3o4UFhQaDdIQjlNLXRrLWNldkwtQ3FhNmt3SUMtNGNoOWs2c0JaSWs2U2VlLVItUDNuR0hGd29NNXhfZGNUVlNBMGoyWVl3UUpRVmtYUkE?oc=5",
-   "source": "The Winchester Star",
+   "title": "Bernstein family proposes data center campus on 145 acres in Strasburg",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVHVDWlpRYS1sYVVPWGpPNWlDZHpoUnpTMHhqcXA3X1dEOHlabktUWVpqUDdTbm9LRy1DTmdaMi01VzBVbTl1c0tGQW9yRjNQQ0tSSmVFdjdRYmZ5MGU5cHMwYWtCRzRtUFpabWFkYWY2Yi00NTBrNUVwNUJzcUI5WXpzMTRucGh0Y1MyTWFDUXNjS0V3ajRFNmVOeC0tVVlWTDQxZV81UVlTSER5NUI0RnhxTHl4XzNFcEVSSW0xNlFwaHBjWEdtTzNrZnF4V3lVQnpfYzVtdk5Hb0k4NVhIWkRHLXlVOGc?oc=5",
+   "source": "The Northern Virginia Daily",
    "kind": "industry",
    "image": "",
    "published": "2026-12-16T23:00:00+00:00",
@@ -1169,6 +1583,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-16T20:04:11+00:00",
+   "places": []
+  },
+  {
+   "title": "Whitehouse, Waterville data center bans move toward ballot",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVFlSk5GQllqcXZHQ0YwVjE4a0xJVEtzT19US3V0ajc4REVFQ2duVjZ2ZEFaYTdRdllIZ3NFSXJHejMyb3c3cE0zWlN6cGYyTmM0czRib1Vld3hBTE5uTThPeGMzQXAxbm1oZmU5MGNqY1Fqem5TVmZFVVU5NTdRTjhLT1JGWUhhOUotazYxWVRZQW9DOW1UcUJ1UFRpeGowMGI4OUIyZnVyS2xpYUdVQmQ3eHBLcUhmb0dxVXo4aUQ1OVdtVTRqM2tR?oc=5",
+   "source": "Toledo Blade",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-16T19:57:16+00:00",
    "places": []
   },
   {
@@ -1554,6 +1977,22 @@
    "image": "",
    "published": "2026-12-16T08:00:00+00:00",
    "places": []
+  },
+  {
+   "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1RPT3MyRGxOTkdUc2pmajRNVXVKaDgyTUIybktVSE44Y0JBRWhXd0kwQ0VuY08tSFU1RGVXZFVEcGxybnFva1J1b2d3a3BYc1hjQXRPdXBBckpjS3VfbFhxeHZscnkzcFNNSG8yaWxlMEpKU1Z5alhraXZGdEZ6cVgwOFpuTVl1eVFDWmpDMWlRc2tsRmZmd0g0WWFDd2pIQjAzNXlaWndXNnlkMWI2T2JuYUxZbnNwSEF2akF0bTRRd2ZOdEE?oc=5",
+   "source": "American Nuclear Society",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-16T08:00:00+00:00",
+   "places": [
+    {
+     "name": "Texas, US",
+     "lon": -99.3,
+     "lat": 31.5,
+     "precision": "region"
+    }
+   ]
   },
   {
    "title": "Oman’s Omantel leads $1.5bn consortium for Salalah AI data centre",
@@ -2309,6 +2748,22 @@
    ]
   },
   {
+   "title": "AIIM acquires 16-megawatt JNB11 data centre in Johannesburg",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDdsNHBYUmtsT01pdXZMR0tqNjV3REJ0cnpkcXBoeG1WcU1OYmtyNUJOVk9wa1BMTXVBaXI2WGQ4T1JOckFkcGI2SE83Yk84LTBEUXUwMGotc25mVmduUUNiUTM0SUtqOS1ldy1xblE2T1JqV1FPYUZoTThvRER0NFFkaXFTUWEwcHRmLXdhMk5VeURfcWY4RHE2Ylk1ZElkemc?oc=5",
+   "source": "IOL",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-15T11:58:59+00:00",
+   "places": [
+    {
+     "name": "Johannesburg, South Africa",
+     "lon": 28.0436,
+     "lat": -26.2023,
+     "precision": "town"
+    }
+   ]
+  },
+  {
    "title": "A massive data center is rising in their backyard. Neighbors fear what comes next",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmxvNHU4WXFkQjMyQUZyZGZDOW1RbnBUNHIwVFY4SkxvUXIxUDNEckZsWDdQdkVuempvRjU5UGxyZWk1LXdiRTRPWmJkMWxwSnlLelN4U1V1Qy1CMm1oc0k3Y1lzbzljb1hOekZ5LW5kOEJ1LWVWeUJEVjhrY2QzOGJrYTFXOGdMMHVodk4zaFVoQWMycHdDWTFhWU1ZSkM0WVIxbnZIRHNIZVkwUjJJVkYzQQ?oc=5",
    "source": "WITF",
@@ -2854,6 +3309,15 @@
    ]
   },
   {
+   "title": "Japan data centre demand projected to double by 2030",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTlFIems5U2UwY1JQZEQ2TzB5alRLdW1qS1cwUGRxRy1jR0oxUlpUVFlZbXloTGF2QnZMYXFKSERXangyejJ3M1B2bGhkaGtaeS0xVi01Z2U2bmo4d3k0WGtneS0yUFZxYmhVRHNrQlJfNGEyS1hydVM2WFQzR1RuU09LM3FGZW1DWmNHR085aUZwWl9iRDdBd3k3anlCbk1pUE9iUkxGWk5YTVFLVDZia0JzZ1ZFVzJSdGVlYmJVRm1nQWF3azB4Z2NoeWw1ZXY3WHZBeE9ZSGV6aHRhUUx3TVVkWE5Pc3EyNzlmVktIcG1aM2pnUG5aSVR1ZGZLQnhXTXZaZl85UW9BYXM4WEFtYW8wUjfSAd4BQVVfeXFMTUFtQWFPQnJfWjF0Q0h0bDI3VjBjXzcwT3FFZGR5OXdvM2kwQi1wa3FMd1hIOEZOUV9vMTVaWWhBVTljLUhkNWpTQjBHeGNna3VmcHBHVU1XRnQ0WmhMWTlTUU5EYnUyVEV5d3BwTUFmLUlDWUhaV19Tc0UzNWhnN0FjUUVPaHNzRlAxeHhLQzJGLW1KSEMzemQ4UFV6ZGlnSGU5YmV6ZkJQMkIteG93MGlHVUVySWFrakx2eDZRX3hoTDI2b2pFSFE4WDdmaHg5UzRHdnkzUzNUcEJXRkxR?oc=5",
+   "source": "ET Datacenters",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-14T16:30:41+00:00",
+   "places": []
+  },
+  {
    "title": "Leaders take data center questions on the road",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMndGSVh3RWhhbzVkeWEyWUpZTXJKS2pSeGVzM1c5cWRRQzJqVHVOSDZTa0F6M1RfUTNUSFFEYUZxVXZvN0VwczlPS2l0V0d0U0pBeEN6Yy1BR0VqV2NpYWsxMHFtb3VfQjVVVGV3Umhpa21UVEV1WTgzOWFmYTNlNUxkeGlaUQ?oc=5",
    "source": "Tri-Cities Area Journal of Business",
@@ -2931,15 +3395,6 @@
      "precision": "region"
     }
    ]
-  },
-  {
-   "title": "Japan data centre demand projected to double by 2030",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUTFOd24wVTQyaWlLdDdweWo1aHgtNTdvQnUtd2xqRU5JVEdKU3A4Y3dYUmZuek9HNk9ySW4xY1AyVG5ETEtmSzMxcnhuMjdYSEc2TVI4NnZkM1UzYWVHTHFiaE5uQTFscGJMOWlScmgyM1QwbUNiRmxzM1QydDJ4dldLSXpEeHRYSjVQSl9rQWxfdkZvV2ozQWhROU9OVncweklHMGNYZ011NEFzOHFEUlJ5WG9MdTJfRzcwYlNyaDRhWUd0eDJCXzVtYzV4ZUc1UVZOU0J6aHTSAd4BQVVfeXFMTUFtQWFPQnJfWjF0Q0h0bDI3VjBjXzcwT3FFZGR5OXdvM2kwQi1wa3FMd1hIOEZOUV9vMTVaWWhBVTljLUhkNWpTQjBHeGNna3VmcHBHVU1XRnQ0WmhMWTlTUU5EYnUyVEV5d3BwTUFmLUlDWUhaV19Tc0UzNWhnN0FjUUVPaHNzRlAxeHhLQzJGLW1KSEMzemQ4UFV6ZGlnSGU5YmV6ZkJQMkIteG93MGlHVUVySWFrakx2eDZRX3hoTDI2b2pFSFE4WDdmaHg5UzRHdnkzUzNUcEJXRkxR?oc=5",
-   "source": "ET Datacenters",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-14T15:42:31+00:00",
-   "places": []
   },
   {
    "title": "PLN faces 30GW data centre demand beyond planned power expansion",
@@ -3367,22 +3822,6 @@
    "places": []
   },
   {
-   "title": "AIIM acquires 16-megawatt JNB11 data centre in Johannesburg",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDdsNHBYUmtsT01pdXZMR0tqNjV3REJ0cnpkcXBoeG1WcU1OYmtyNUJOVk9wa1BMTXVBaXI2WGQ4T1JOckFkcGI2SE83Yk84LTBEUXUwMGotc25mVmduUUNiUTM0SUtqOS1ldy1xblE2T1JqV1FPYUZoTThvRER0NFFkaXFTUWEwcHRmLXdhMk5VeURfcWY4RHE2Ylk1ZElkemc?oc=5",
-   "source": "IOL",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-14T08:27:46+00:00",
-   "places": [
-    {
-     "name": "Johannesburg, South Africa",
-     "lon": 28.0436,
-     "lat": -26.2023,
-     "precision": "town"
-    }
-   ]
-  },
-  {
    "title": "Malaysia scrutinizes data center “phantom demand” as planned capacity approaches 23 GW",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGkwaExkdHZkZUFFc0dkVkpFTFRpVTBxYk5ZZ3ZNaGtNdV9qcGNJWTJXQXlaeVRkbWNnNV9fTGp4RTNkMWVpeVpZR3o1Mlc2MEtVeFd0LUp4SHhvZEhQUVRiWG1RWnFZcmswcTZ3RE9GSlRVTWlnNGtzTFh4b2Y4TjdEaWVZSWpOSUtvcktmd05CbWQxRkpCWEtzSmJ2VWJiYy04?oc=5",
    "source": "W.Media",
@@ -3429,7 +3868,7 @@
   },
   {
    "title": "Greening data centres is a must for Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00c3FUMjZJZUtNMHVhYThMT2tPMkVDWEhrWWdwU1NCbVFNX3BaTTZOVlg5djhQUVlqRWJqNDNSSll2WTB6MTNOUzNiTWJNclUwX2h4OWJoUUd4enpqOVFhY2N3RkxIbUZnaHdERmZOckxhV3FJRWZaM090V3VFZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLVpGN2s0aWMySGl4aXplT2V2emw2UnFsTFR3d2hNbVVTYk1ER1QyMTlqUEJkWndfcFdnOFZzXzR2Nk52cDA3QTVjemRONnBGaXNKallkaTBfVGROV0VEZU9yWjZoV1k0cVFJcVI0ZHVrWHlIQXk4RmFaQldaZUtWZnZwUUEzQXlMUWNhTUFMVQ?oc=5",
    "source": "ThinkChina",
    "kind": "industry",
    "image": "",
@@ -3545,7 +3984,7 @@
   {
    "title": "India’s Black Box Announces $500 Million US Data Center Deal",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczZhS3Zua1U2STZUT1hzTmlOQXptRV90dzI4TUVCWmFld3EyRWJzVjhnNkNpUkZyajllSWRocW9DVm8zaXNZamJlRkdVaVZjVEExemNTU0ZQVk5oU1ZRN0NjR0NzQlBTTjl3WVVqV1k1X1ctNkJLWXBxWHFRS2pBTE5lSVZYcXpYN3dzdzJrV3lwY3FNR3B4NjNVMG5YNGIxQ1JSWHZialBaUTRYaHZF?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "kind": "industry",
    "image": "",
    "published": "2026-12-14T04:15:00+00:00",
@@ -4034,438 +4473,6 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-12T12:30:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Why global data centre giants are making big bets on clean energy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS1FSY1d6ME14eEltU19STzVyVHJNblRQdk1SdlltR2Nyb1RmTHdLVWYtcDEwNHJQUWZrcEJyMTlZdWowamRtYkxqd2J6NmxlUjdzRERQVlVDc1RuX2kwNVBhaVhBcHNpNE45RmUwYzVqa2M1NlFGUi15ZmJyQXVIcU05UVUxTHcyc3p5SmFSTWUzdzVfd0I4a3JPSGRxYkRlaVJCaERyM2lnNVpxamtGNGVFZ0x3X01nX2s1UlEwWkxvenNSa3RrYXV30gHKAUFVX3lxTE1LUVJjV3owTXh4SW1TX1JPNXJUck1uVFB2TVJ2WW1HY3JvVGZMd0tVZi1wMTA0clBRZmtwQnIxOVl1ajBqZG1iTGp3Yno2bGVSN3NERFBWVUNzVG5faTA1UGFpWEFwc2k0TjlGZTBjNWprYzU2UUZSLXlmYnJBdUhxTTlRVTFMdzJzenlKYVJNZTN3NV93Qjhrck9IZHFiRGVpUkJoRHIzaWc1WnFqa0Y0ZUVnTHdfTWdfazVSUTBaTG96c1JrdGthdXc?oc=5",
-   "source": "The Indian Express",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T12:29:11+00:00",
-   "places": []
-  },
-  {
-   "title": "Data centers are eyesores. Better design could help more than just their looks",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5",
-   "source": "NPR",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T12:00:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Nscale pauses West Virginia AI data center construction amid financing delays",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZU5mQVlhMUNJci1yamt1Mk5NMU1nWEdha0QzckxtSFpRbVpwLXVDMzdVLUJiaFVhRXRIS0dqbzNoYUtzUkVTS292WmpDWi1OdEhRQzdJUzA1MDdhdUE1NUJta1JQTEQxd1RESGcweGJ0anR4d0dCNUVtdTB0UzRZOGhlTURWUjZVSUtreVZKVGJTbXZYdl9DMkpoWW9rYmtKMXE5Y2tJN0w1OEFDWldFSUROTzdNUl9hdmlJMTA2TEc4MVNVaDJidnhuSUlvUnFjTVN5eUVkTjNRTE5xeUZaQnl0N0hsc1JSMjZaYUY2eExDOEJrbDRFOFhvUdIBgAJBVV95cUxPWUh5eGVqYlUxeXUyR05JYW4tdnUwb0hOcEwzTk9TeHdBRi14UmpjUHY5X2NuNXItRF80alpJc2tsdERjV1E0b00xZUJ5eHFWNEZOUlhQdUN3VHhybWRvZUhrbWQ0RFIzNlVRb3ZKWENqa0ZXNkU3cEVmdVVRcWc3dGdkVkFMZHJ0VkM1ZEUxTlpGOXpkYW9FNmdRcW8xSFVEZzdPZGZUV21KR05BaTJrYUpQdTlQbENQamZ3WEpxMHB0YnVCNjVQSGp4c25BdWQxQzhGUWdQU01aSEM4WEhwZFhPZFFwU0swX3JJTEZJR1VUUGJXaFN3dklfeEpNTUpX?oc=5",
-   "source": "ET Datacenters",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T11:43:19+00:00",
-   "places": [
-    {
-     "name": "Virginia, US",
-     "lon": -78.8,
-     "lat": 37.5,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Josh Hawley pushes to halt data center construction for one year, with exceptions",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVWURjS1dTWGNXTlc5TG1YZEctOVJIN3g4RDFySUU4THpyOGwxUVFJdlByUmFSc0o4YWtBQXYtRFctZUp3Skp6U3ZPVk1vMXBTZ3pQdW5GRF9BbE50N0pyRmFlYXhfdy13X2dJMzVsY1RZLXVOS09DV1ZvUEdxd9IBfkFVX3lxTE81MTN2WjVoaXNuUUdpRFIzUEZuUjdoMGcwVUtuMzQtcERndERiYTBfSXZHR09FMHo4dl9IQ0FNT3BISzIycFQ4cnRtM3ZtdnJHV1dZZUVsdF91VGNjdHlUZ2RVYTkwaEtoalF3RHVyZE5YbmFiYld0Ukt4ZFNqUQ?oc=5",
-   "source": "Kansas City Star",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T11:00:00+00:00",
-   "places": []
-  },
-  {
-   "title": "US data centre boom to accelerate demand for power infrastructure: Jefferies",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT3N0OExrcTUyWlBiQzJ4N3RDRUhwbHlfNU9fWW4xdjV4V29OVXRUMzExNFVFWGNYNFlLRTlyajBSTHoxZkxZRTNsYlRTTlI2V2twZm1GWDNEbWM4dnNweUdPVDVpc1Rac3lNU21KMUh3OFNwTUtyVnRxdjRKRWNaY1ZkeDZmdTBnTkQ4U282TEVKeHlHaDVid3lyTVRXSm5vRlVPRkRsNldQOUxjVVpQa0tPaHoyUkVCOEIyTEpyNDZvYTkz0gHEAUFVX3lxTE9Pc3Q4TGtxNTJaUGJDMng3dENFSHBseV81T19ZbjF2NXhXb05VdFQzMTE0VUVYY1g0WUtFOXJqMFJMejFmTFlFM2xiVFNOUjZXa3BmbUZYM0RtYzh2c3B5R09UNWlzVFpzeU1TbUoxSHc4U3BNS3JWdHF2NEpFY1pjVmR4NmZ1MGdORDhTbzZMRUp4eUdoNWJ3eXJNVFdKbm9GVU9GRGw2V1A5TGNVWlBrS09oejJSRUI4QjJMSnI0Nm9hOTM?oc=5",
-   "source": "Lokmat Times",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T09:13:49+00:00",
-   "places": []
-  },
-  {
-   "title": "Nigeria Builds 24-Hour Data Centre To Secure Immigration Records",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUG1FeUZEQ3h2NXZ2Q2xsRE1xOS1Xc2IxY1lCM3JmNkdFUmhRRjZBc0d0X3YwZEE0cDVpM0xqcHdkTE1UUm1iLUNfRlNmXzV1RzkzemxjdGJlb1oxaU4tSk1JMkxWeWhXY1h1MF9RbUY2a1dZMVA4V2hSZW80VGY4V0pkUmtIb3U3eXVEN05DMA?oc=5",
-   "source": "Arise News",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T08:28:50+00:00",
-   "places": []
-  },
-  {
-   "title": "MIT study links pollution from powering US data centres to 650 premature deaths in 2023",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qN1dyRVprdi12eGtXYkhuTktKb0FYVU9lWWUwNFhIZTF6UUVWemJJcHVfSFgtb0p4WEw1MUtoMTNhNER3UkRUR3dqa3JXVTM4Nkg3VFk3cWs3anYzVVpHQnh1dHlWQQ?oc=5",
-   "source": "Nation Thailand",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T06:37:00+00:00",
-   "places": []
-  },
-  {
-   "title": "SoftBank sold data centre start-up SkyVault over possible Alice Huang link, WSJ reports",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81S2k1NGVERTA4N1JKdUQ0ckQ4Y3dqdFY5R0drdDVDRU9wNU56ZFowXzNWUUh2Mmk1SGlsWFFRbEQwUDliZ1c4cEptTDRGQ25s?oc=5",
-   "source": "The Edge Malaysia",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T06:00:06+00:00",
-   "places": []
-  },
-  {
-   "title": "AIIM buys a 16MW Johannesburg hyperscale data centre, its first direct investment in South Africa's data centre sector",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVngtaEFFdUQ1UXdiMEV3ZXFxNWRhM3ZnaGdIWUVmOElpdzh0eHItbmNobEcybUpaREhfRHFzRVNjTDdXbmo4WEVhRHJqRmtITzVyVlEyOWthVFhPaVRzOUgybldDQ3BoLXdlTTM4b1psZ1FUeGE5SnFhM1RjRFVhOEZVc3I4UGhOb1Vmd3RZX01WdUhSZ2pIVzd5Mm0yZkxaVzZTWmhBcWNFeHVBRFJ1aTQ3TmVfY1Y3QVRGNVF0anJxRTRGNC1nbTBWRlJyTFpQSEI3NGl3S1FrYTRKclFr?oc=5",
-   "source": "Tech In Africa",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T05:36:04+00:00",
-   "places": [
-    {
-     "name": "Johannesburg, South Africa",
-     "lon": 28.0436,
-     "lat": -26.2023,
-     "precision": "town"
-    }
-   ]
-  },
-  {
-   "title": "SpaceX is building massive wall to reduce data center noise",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDBzd1dPYnQyZFVzaTFLQ2FjN1JSbXB1SnVHNmU5UEFlZXdHS3FzWC1FSTNoejREUmt6NWxQZFB6aEJlT0VNenhDUmZ3d2FvUXFHREpXaTgzcWlSbDlsLU1vdFdUT2xmRjV1XzdxcFBzVDRFQUphWGw4dDYyTFI4emE5YWFMc3ZjTkxFdE9oUEhvRHpYUFZZeF8zcFhuamJKOE5pdWdXMXdSOUZRUUxOS1JMT1d6RFV0?oc=5",
-   "source": "NewsBytes",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T04:48:14+00:00",
-   "places": []
-  },
-  {
-   "title": "Nscale slows construction at Mason County data center while it seeks financing",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHhGZ3ExUzREN2ZjTzh4M2FpSXRZTTE4eGRfTmdodHNnWFZfRDFST1dzS2RBS0M1NUhSZGFsOFpMX1pzMjBxYTR5N3lfSk5nQldYNjJydGpoWG9FLVNrU3FPaFNwMjVTSllmdGtRdDg0SEc4R3dFMVEzWEpsWHgxYnNBRHNlVVJBTklBZ29rNVU3eVQtNXp0NEFCaEczSVRMdFBSemhQdzNFTW4t0gHAAUFVX3lxTE5yTjR4d2dod0IzOTh2ZnNuWWV6X1FmazZ0TDdXV2kyTkdCTVc2Q19tQzZZaVpPcUg1ZG9fYXZiYU9vQ1JlT2xKMXBCNTJnVjUtalg2TVJST0w4X3dHQWNHclo2eUN2ZjYzYUZUOHA4d2ZXSDhldHFvRnhyOGdRdUg4Z1FYWkNZZmV4N2EtV1hPMmVQaENWaWxTZkdIZkJIN1pLZTUyTEVFekNLbk1na2Jjd1hTQ3ozUDFUcXpXUWZ0Zg?oc=5",
-   "source": "WSAZ",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T04:29:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Data center pauses construction and seeks funding",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazVaQ0ZYN09NQ0xNd3gxdFJLREltbTZVUTVJWGUwdkJ5RTJRQ3Z0Y3pCem81cHhjTHhGMEFVODVKYmJSMjBzbjBxQ0VRQk1CSzJVcFV3a3pNM2p5OC1wNW1fRjBOSDdnM1l2Z3k3ZjBLd2FNSDMxTmlGTV8yZmp6VlM3QWM3SkRVWkotM2EyaEpsZmlSWEtzUjdvaFU4dVNhRzNGWA?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T04:28:58+00:00",
-   "places": []
-  },
-  {
-   "title": "SpaceX Plans 64-Foot Wall Around Colossus Data Center Power Plant to Cut Noise",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXIwb1pRbjZZOEVUblNXa0Z5aGlELVNUc3BETk1kNUVwX0x4YUZ6b2JadExPMkNvbTVZMUYzX2g5dzBNeFNWVWVLdmJwTWJPTGdEN1BjTnliWnBZTnU3aHVnTjJOcUtCYmpueENXcFNKbHFIZ05yRTZ3aTFkaFRTTWtpOHhCenVTZnJnQ0wweXBfLUlRTmtHNjczajBWTjFkN0pvcVpZZFk4alk?oc=5",
-   "source": "news.lavx.hu",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T04:10:04+00:00",
-   "places": []
-  },
-  {
-   "title": "Latin America data center capacity reaches 12.7 GW amid power limits",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT1IySzJEM0plbGhudnBTVUtjZS1ReDhESHFyblBWbnNkWFhzZHhjUXBPRXZfZGJKOUdSUmVtWDR1eXlvTHk0OGNfcVUza252My1sUXZNTkVFejJMN1lzdHBXVHEzWXNSVC0weWRBLW10Z01EWWVWYXNSSWNGeDFmdmxzNDRCcXl4bGI4NU5Kbkt5Y3pHaHB4V3ROSUxmV2U5bTN6MFo3V1owRjR1YWFnc3ZNdlRDRWo4VllmTGVYMml2cUdsdnFmZlpLbVZzelZ4Y0xhX0x6X21MU2EzLVBiYTVzcWVtNHFoTmNFMnd30gHzAUFVX3lxTE5OVFRnbG5RTk5yM3IyN1YxMU9mUFpjTVF0WUJmcnRiSVQ1VnlncXpmUnNVSE5MWVFKYkEyUnNxQjBjY2hlcTYyQncybU92azR0TkxoY285TlZLbnZtTERkNnZqUGM5RVdNbWJvMTBsdTVlUGZuMHNMb3BBZEZ1ci04TVZoT0FvUmVQNUpVQnZjek1MTTNNVFE3Mmtva2ZfUGFyZGZXVXVYdTVKQnZyeEduMk5GZExUU09TazlLb0FBX3JEYjRvOXBtZWtuQXJ2LU5maXFETnA1NDRPXzkwX0Q4ZThWR2cwT3NERi1zNHZaN2pZQQ?oc=5",
-   "source": "ET Datacenters",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T03:47:46+00:00",
-   "places": []
-  },
-  {
-   "title": "Rights watchdog mulls subpoenas in data centre inquiry",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnp5ZTJ4OWJ6NHJQNm5UZmNqRzRDazc5cVdmUTZXMkJKa2lONlVJLUVMYTl4aWVGWlF6UDQzdmY1RlVVVVFSVVBHU01DZWxaNG9BajBBd3hDcFh0UUQ0V3NNQnY2RXVWOXJHbzJFZjdJTzhwcUhyaEdzZk9xQjEzdEczSU5EYl9lc2ppM1psQ1pTZkVUUHVZTVV6OTAyLVh1Z0txR0RQN2dMX2ZMVXVtT1Z0YVdFUQ?oc=5",
-   "source": "TimesLIVE",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T03:00:00+00:00",
-   "places": []
-  },
-  {
-   "title": "A Kerala BCA student hacked SBI’s Navi Mumbai data centre using malicious code, stealing 3.75 lakh custom",
-   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPcWhwMnpEUXlaMjVDcXhab2hOci1PbHdsRzlQX3RCRXZwZTl6dXh0Tl9nVkVFaWw1YkxkWWVQRW8zWEljZVptU0ptYlZpQTBWaFZTdmN2cVBGSnVKZ2lBQ1czaEtRaHBaNjlzTzkyY3pDbm1xZ2V4ZHVDSmhTTDFsM1RWMXpBWE5Vc2Z1OVpwRmJtMjBlYXU2N2FxaWFrWXg4X1hIb3B1MHhFZ01FRzhWbjBoUmgtMjBUbkx2OHFQMVJ6SmFaMXJXQkw1RXBrak5qUHNNQlM2THJsRjJxMV8xbmhOSHRfMjZHVEVvSnM5Y0R1bFRpSkowQlVQaUhCeU9BVmkxM1VjVUIyalcycGlqXzc0bTNuaGFpWHVMaWs5RWJMMEFGLXJWR3Nhd21RamhOQmdsa05zUGhkem1EdWFxdVdXWWt2aE45MXdPZkFPeWlCQnZOQ19Mc1NHS2V1NVgzU0dHUHZIOEVxN0RSTkpMTWFkWTR0eXdkdWFWeXRGQ3VNeU9sY1NiSV9xZEd1cmVVdThLV0pvdm9LWlNHMjluX3lvQzU2ZHVlRVMwVW8yXy1kV1BFazNz0gG8A0FVX3lxTE9POVBtTlVlV2E2R2JTNHhuSE5UWWZMV0FLRVZFd3pDWV9MVUpNSVNORlU3YktVSUhtRG5qT1NwV1JZTlpjb2NtcWZ4WXdXamJXVW9SVS05cHVXeE9TM3pwdm9yVFQxY1pJc2VZX1Z5UGVDZFFNZnF6UTNudS0tX2Rsdkp0M3AyaFIwVmdxUFBrVXRlQmtvNEM0QmhLRHhUaTh6Nm9XQmRTN2hqQlpsa2dhUU9USHlUVFJITzRjMXJ1dGJXeURRSEYwRWRRMU5FblV1UW9LQnB3alUwRDNXdWFYcTFWbmUyQjIxT3M0NXZVaHZTcUc5S1V6T2QxdW1FVFhhQnNQX0p1V0E1STJqOUxKN3AxNjZmOFlYTUQ4ei1XTDh6Z3NVWHpIVVp0aHVBQTVaZkw0dWxmNUYtZGgwWlg3dXNSRkVhcldGNFQybUdHQk4ydkxfT2FQQTNQd1duNVpybUEwejRvQ1VfTkFOb1pmVEpOcUdrdEhhXzFoTW51SjMycXNxRUFXOHVSZWdlSVR0TU9DSG9XZGRnM3kxM0U4aDFRNmhJaVpyOXp6SnRUWDhia3BTRGVZTWpQcA?oc=5",
-   "source": "The Times of India",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T01:48:00+00:00",
-   "places": [
-    {
-     "name": "Navi Mumbai, India",
-     "lon": 73.0158,
-     "lat": 19.0368,
-     "precision": "town"
-    }
-   ]
-  },
-  {
-   "title": "20 data centres operational in Maharashtra; 21 more proposed",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSEpmZDBzWlRvT3pTQ01qWDVVenpPZmZkdU1LM1ZjQjJhZV9TNkt6U1RveFMyeDhVSEtSWTcyTFZrQlhaTjFSZkxWSE1kT0FxNXVwU1Rhbm1jQXEzQmdna2xIMWJxdm96aV9XU1hJS1VLandwbkY3RVZHYzkxWEMwY0FpdVBiR1AyVHpsdU5fVWF3a0tJclVMcVZOUU52RE9YMXdkdFpzaV9nOFE2UG9iNW5hLVRtQ3FuMDFzd2xQMWRocmdKMHZrWjdMMzhsQdIB0wFBVV95cUxPY3FnSlpIY1ZDVHNjMklPQWlEWGNGY1lSQTFXQnhIcFlzZVY2NmZFMk9RaXExVEVwdmJJUFItVDlReExlUE5BSmlIc0h0VWZEeUdfU3lMR0lVOU1zRWx5M3o1V3Z5akJWU1I4TmVMLXNNQXhLWF9iLU1IcXZYb0ZKRTFjWURhLWRJaWtVRUVoN0EydUU4RmlIdG1WNVVCWEEwdGZEWnV5OVQtdDUxNGxOSElfNDhTbjB0aGtMZkxORzZ4T3dxS3hNUG9rLUJNZkR5T2s4?oc=5",
-   "source": "The Times of India",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T00:59:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Monticello to vote on 550-acre data center campus on Thursday",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeksxelhGOHNRQ0ZZaTNWM2w1dXFpei00Wms5ZWpxN2Y3bVdvaGc5Rk1uZWxVWFo1X1pDbUhMeTBOaXpkTFR4N0VldzZqMkJSYTVzV19CV2lORkV3ZXhEVTN0alBBQWRSVG5UUElQOXJsU3VNLUNVTDJuc1pxYVZ6VWpCTVJXRGVnX0hNXzdCZUlqSGVLNldYVE0xNWNFM00?oc=5",
-   "source": "5 EYEWITNESS NEWS",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-12T00:26:21+00:00",
-   "places": []
-  },
-  {
-   "title": "ADB Puts $27 Million Into Engtek to Expand Laguna Data-Center Cooling Plant",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxc3JHdENPbzRCN09aR19VTGFnR01QYURXcGRyc0djZW5aXy14STEzd0FzY1ViWFBPQXJHb0NTbUp4ZC1KcFhoUHp6M1F1T2twQ3IzaGhxWlVHSzJfbVdUUU5SMDNrTUJrZExqMmh5YS0tcm1RNWc?oc=5",
-   "source": "BigGo Finance",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T23:55:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Vietnam’s growing data centre development faces a power test",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUNBMDZMSEVFUS1Ed3RQU3JaV2wxeEZOTlRyRTRka0FSbzRZd3ZvTTNacWxpWkdEWFBrM0F4Z2xfQmR5NXJHQllWOUNUenhLOWlycHpaZC05LXNtY005bVQ4YzNBTFBaZXpHcmNzNWdVNC1NSGhTaWM0REhMUkp1dUNvZw?oc=5",
-   "source": "DealStreetAsia",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T23:32:09+00:00",
-   "places": []
-  },
-  {
-   "title": "Most data centers aren’t eyeing Texas for its tax incentives",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanVQaGh2OVBnOUZnUUdPNVFsMWQ0UU1xYXJfSXdseklTcHBEU1RONkdOckxLajZrbG45dmx3M1dnckItX3BHR3lFZm5ULTlaaENoUXRvSmVaQTdFS3EwY3pBcFoyVUZaR3VEYVNJaDNDTzFHeEUyLXFGUHB2cTZoMEJwaEFZcHM5NVBhanZtZXIwXzVmMUFr?oc=5",
-   "source": "The Texas Tribune",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T23:29:14+00:00",
-   "places": [
-    {
-     "name": "Texas, US",
-     "lon": -99.3,
-     "lat": 31.5,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Wildcat Ridge claims 14 Archbald data centers are deemed approved",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUjdfSGdZRWZoMFFzY3dkOHNhaU9Gb1JIUXJSYW14YTIwY0p1TU8tYXVBUkpSU3RVY2lZV2x1UGRwWUk4WWNYaWNheldBLWoteVJtR05hbmtyeUNROXFPM3ZzWVFqY2Q2d0trTWxRYmJ1Vl9HWC1pUXpYeEtIQnd5VlB3VXh6Mi1ia3VRd1M0WElndE9nU0k5Z2c1c2t0SlMtaEduU3kxVUdyT0RJTTI4?oc=5",
-   "source": "Scranton Times-Tribune",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T21:28:05+00:00",
-   "places": []
-  },
-  {
-   "title": "Anthropic data center provider Nscale pauses $69B West Virginia project",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVZPMzJSZFRNb1FFWjZDQ2t3T1pqWmR0a3d0MUpFVUgyUDN1cDk5RFJaREcwQmZpNmFId0dOOEtaSDBuaWJVUmd1UUlDMzVwUkx2Y3ZaUllsY3VRU3ZlX1FVaTd3M1huWUgwUHB0ZHB1VUhZTW8tb0FxNTdZY0I0dmsyR0pSdU1mMXBWWjMtM19pVm5HX0ViRXVyVF9yV09GcHdOOXUyMEM1X1NpNGdOTE5n?oc=5",
-   "source": "Construction Dive",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T21:25:20+00:00",
-   "places": [
-    {
-     "name": "Virginia, US",
-     "lon": -78.8,
-     "lat": 37.5,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Terranova, C3ntro Telecom: new Mexico data center investments",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVF6aW1HVk9sb2plR3AtLWZxRjlzZHo5SkNjMFJzVjlaZEVBU1pjaGw0SFRBakthWTZ6VElhWGgtWWJJM0ZvRFdFOXl3U1dQR08zY2xRWDhCQm44bDMwbG16RW05Mm1xdlVXWDFLTVpfQzExNHVSTjJJcGdOM0stSVdpYzM1cDBOSHV3MUJLRV83MFJNbDY0bGpabjl4bnc?oc=5",
-   "source": "BNamericas",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T21:03:14+00:00",
-   "places": []
-  },
-  {
-   "title": "South-east Asia data centres caught in crossfire of US-China chip war",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzd6ZGdicXJZcDdKSmF3N1Azc2dYbExsMzM4RE5iZXlVVTJ1Z2c5TjFsV2E1VUplaHBuaUZYTjhwMk95MWFkWGNKUVFyVUo5aTV4bXVNWXdfMndoTjl4MHVMV0h5Z2pyRmN2OTFGS29IcFcwVnRoNXpOQlFhWlR4V3NkTWJ4alZieC1RMmU0ci1yNjRhZUJqRmdTRFlxWFFLeHdKN21LV0ZBbW5TVFI3Qw?oc=5",
-   "source": "The Straits Times",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T21:00:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Walbridge targets data center construction training",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVl2bnZWSU53OHcyVmVZNEFuN2Fud28zZ19qZGJ3ZnpzNGx6cURWVTVIN29nWW1NeUJ4N0h0bW5RSUdBMHF0MWJ5Qy1zVnJzZEV1QTd1S3lpRTdXdTlySWstQWliTGdiUjhUQTNTZUZuZVdxelg3WDFrUDZiNFIwdXNvTTY5U0RwMEJ2SGlXd1lNZHp0TjZxMkhOT1Y?oc=5",
-   "source": "Construction Dive",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T20:46:18+00:00",
-   "places": []
-  },
-  {
-   "title": "New Data Centers to Resume Construction in San Jose, Others Face Tougher Review",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWRTN0hJVjFGTmZDSm9sLU5PWVN0WlhCUC1NdWZYeVJsOXRUSVczbUUwLWp3ZU5fNDQweTVWTUlDX3NhbHJ5aWlvNUlncTJJOGRYaHJwVDhpbXlNTnZMbklhRXJSZDBSLXlpQUxRdHhybk12RC1pc21KMTBlNUxNRi1ua3loOFpGQ1otaWJyaEtjdEF5S0NqbGJfZ281SFprb3lpZGhNMWxET2hUWkNaU3k4eVVRMXdwcWc?oc=5",
-   "source": "San Jose Inside",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T20:06:26+00:00",
-   "places": [
-    {
-     "name": "San Jose, CA",
-     "lon": -121.895,
-     "lat": 37.3394,
-     "precision": "town"
-    }
-   ]
-  },
-  {
-   "title": "Elon Musk Building Massive Barrier Around Noisy Data Center: Report",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXl0bTczQ2UteXJLZExGVGVuVUZLWUhjazJkS2xQYmZ0VFBCaDhsRV9Bb2FHa2tNVWFScm5GQzd1Uk1GMmE1UnFwLU5ncGxQRW52aVlaejVEN2tRcXNWWmhTSEc0WTd3ME5yYUotVHZNWUR4WF9IQmJKSEpWQzhWaFhoWm5hQ1MxcXFMR2VCTUZ3NVFkZGZPWkF2SVdEMUdhVXg1TDhB?oc=5",
-   "source": "Mediaite",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T19:20:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Malaysia Restricts 300 MW Data Center Project Amid US Technology Controls",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FNlJSRjdacjFIREk2emdWbW1RLW1JVThHbVJBMms0S1ZOVk9OeUUyMzEwZEtlWGJmd2d4Rk5uRXZTaXBPNG5SOEZQQ0J2TWZ6ajFOUGM5VTZVVGpma2gzeFZacTZ3RXNRTmFTM1lkZEtfLWZPTGc?oc=5",
-   "source": "Inspenet",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T19:16:22+00:00",
-   "places": []
-  },
-  {
-   "title": "Local Opposition Costs Developers Billions As Data Center Emissions Rise Worldwide",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DU1l6cjhNV2pwdDQwbXhTX2RYcVpmdlIyaGIxZkxmTXNxQU96ZVBmME9taS1TeE41dDI1c2ZUemtRdFNLUlRRZWN5dXVXM05ZNlBjLUgtdi1zS08xVTJmcEJZZlhZeUdGaGVLeDk0TnN3RGt4OEhmRw?oc=5",
-   "source": "TriplePundit",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T18:49:22+00:00",
-   "places": []
-  },
-  {
-   "title": "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China",
-   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOOEhaMXFhRHJoODl5bk0zTi1qSThHZmhPRGU5RFJsbTg0WjBmd290azlDeHotOTlnd1VxR0RhZkM5VTJURVZERWhFTDVZYUtwR0E1ZmJ4SHRZTXpfM0laWWpicmEyd25maHk1MEJtd3dJVGRLT0hxaU14WDRFWHA1MUpVUWNTMlpmT3BfaEVsTlVrS185THdyS3gxTWh1OGhpdjl5dmU4dW9JaWVBbUg5WXJtVWcxQTBYMkRXZllkX0d3T1dIR1ZDTVd3WDRIUWVkSDF1YTcwSnE1bXVFUHNVdGNfVDZ0TUxXeXRCYm8tSFBCcFFrcEd2a3QzRWkzN1FsZXBkWVdNZDJ5aHBQMVFqRmxvSDN3T1dtOHFSWTVmR3RMczBBN0VrV3NJcnI1ekNuRVVqVFpwdVRQMWhOdWN1NFNNRWZ6SnZaQmdvV0p3ZlJwYzd6eXJpMjg1SQ?oc=5",
-   "source": "Tom's Hardware",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T18:40:23+00:00",
-   "places": []
-  },
-  {
-   "title": "Incoming ICT PS inherits Shs88b gap, full data centre",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUzRUSC16Vk5NNXpPYllTWDg3MTl1WWsxa1NJY3NKTC1oN2ZDSHlwWkc1QTl1WkJZV1ZZQm5sbVJHcm1jY2U1aER2eXJ0akVrYjZINm5Pb0prUExXTUM1N25jLWRVLTQzODRHQTdYTjgzWlpZQk5LOUh2bjUtbTJHeG9tNm9ocEljeDNCdnNoY1pJR1VFekFrRG9MZkhXUXpLelVyd21iUXRBdWpC?oc=5",
-   "source": "Daily Monitor",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T18:10:12+00:00",
-   "places": []
-  },
-  {
-   "title": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmpEcGsxN3JLUGNuOVN5NU5QaTd2aFd0QjlNYU1tanItbEVpd1RRYUJQYndNLWYxNUNZRGhQTU81RV9tZW1TLWQyUXZLWVlyanRKakl6LTc3LUZYY3BtLWVWZnRBR05vYVIzRlNyMERsNlVrSV9nNTVsWDFTLW9LWW1fSUIyVWM1MkhTYl9VYWxzcmZOZ25rY1JRYUFEMDhDdkZZeGZn?oc=5",
-   "source": "404 Media",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T17:58:17+00:00",
-   "places": [
-    {
-     "name": "Arizona, US",
-     "lon": -111.7,
-     "lat": 34.3,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Data center construction conference set",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmptcXhqaVVKcjl6bi1fX0ZTNXBpc2V0a2xJbV81TS1VRmp5Z2ZKMkRfekUxTEF2V05WWGE2dmFBbm9rTmhTNklyd2NkdGxYbHpqSk9HX3ZoUVU3R2ZrNmRQZ0RaVGEzWG9idUd0S0x3dkhJMXNUeDJXWkd1Rzd5ZnNXdmc3c1RX?oc=5",
-   "source": "Odessa American",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T17:52:37+00:00",
-   "places": []
-  },
-  {
-   "title": "Elon Musk builds barrier higher than Great Wall of China around new data center, locals complain of noise ‘torture’: report",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWkxoMHJyYjFCTTU3dXRxNWFxNXRfREFTTHJRM3BIYjdmdjJVeTlXQWFMOGo0djd2cjBmb3Z4VEt2QnNxbFNvNHZPNl84cDhDYmhRaHBNNFJFRjgzOFBzM3U5YW9KbkRGOWZCSDNnY0JpWnFsYnJtaWdNd0pFMGVGcA?oc=5",
-   "source": "AOL.com",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T17:30:38+00:00",
-   "places": []
-  },
-  {
-   "title": "Elon Musk builds barrier higher than Great Wall of China around data center as locals complain of noise 'torture': report",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUWs1UTJ3eEp2TGpoMkphdkRWbEZycVdpMS11MXdVaFQzWTdVUmxiUzVMbUJjNUhhUE1LOWxuaGl4Vk5IeW1FT3dFWldJLTV0eHdlMmhNSElFOXdQbEJ5OUJ2RTVUMnlqXzh5c05pNUJCT3ZOank3VWJSMG56bUVrNC13Tk9JRWs0ZkxETmZFemxhcEt4UnlLWnNjR1RFZlo5NE1yZkJWbFhNNzJMd2Z4ZS1zbkFoZ2pSbnhpTE53OE1zVlY1MXNIVkdxOTRBU2RQd3lwSjhtMzRBdnoyNlVYUHhTaUUzRmd4SEV4STJ0cw?oc=5",
-   "source": "New York Post",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T17:30:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Sea gets approval for 40MW data center in Singapore",
-   "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
-   "source": "DatacenterDynamics",
-   "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/2026-12-10_Sea_Granted_Approval_to.2e16d0ba.fill-750x500.png",
-   "published": "2026-12-11T17:23:37+00:00",
-   "places": []
-  },
-  {
-   "title": "Data center project in Reșița, Romania, canceled",
-   "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
-   "source": "DatacenterDynamics",
-   "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-1413994852.2e16d0ba.fill-750x500.jpg",
-   "published": "2026-12-11T16:44:38+00:00",
-   "places": []
-  },
-  {
-   "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
-   "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
-   "source": "DatacenterDynamics",
-   "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/6b1a01d4b9d74371d60b12e4_indiantow.2e16d0ba.fill-750x500.jpg",
-   "published": "2026-12-11T16:42:01+00:00",
-   "places": [
-    {
-     "name": "Florida, US",
-     "lon": -81.7,
-     "lat": 28.6,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
-   "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
-   "source": "DatacenterDynamics",
-   "kind": "industry",
-   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-2228321165.96fd7e06.fill-750x500.jpg",
-   "published": "2026-12-11T16:37:24+00:00",
-   "places": [
-    {
-     "name": "Texas, US",
-     "lon": -99.3,
-     "lat": 31.5,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "AIIM Acquires JNB11 Hyperscale Data Centre, Its First Data Centre Investment in South Africa",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVWN3M0RoRUt3VF9UUG10RnVJUnl5UVdxaHJ5elltbzBhTFgwVE5nX3pIS3V0TmlTcHJMWjdNbDhLRHNuNGRPLVY4T3laUVlXWkF6Y3hneFRPMklmYlpUaVBsYTlHS2VvYmNpZXA1MWJ1T2dYS2puRDhQR2oyc1F3SmRlNEp2c2FJY3BKaEdQam15RFZ5NzhEWl9BSW5BeElPaW8xZFpic2QybmtFUGhVazVNLWlVVjBSVXAtYTR4X1pmV3pUVjVITg?oc=5",
-   "source": "Novus Press Bulletin",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-11T16:21:35+00:00",
    "places": []
   }
  ]
