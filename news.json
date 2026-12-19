@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T20:37:22+00:00",
- "sources_reached": 12,
+ "updated": "2026-12-19T00:32:18+00:00",
+ "sources_reached": 11,
  "sources": [
   {
    "name": "The Guardian",
@@ -30,7 +30,7 @@
    "name": "ABC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 1
+   "ai_stories": 0
   },
   {
    "name": "South China Morning Post",
@@ -71,8 +71,8 @@
   {
    "name": "Google News (world)",
    "set": "General",
-   "ok": true,
-   "ai_stories": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The New Humanitarian",
@@ -89,8 +89,8 @@
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 55
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: famine",
@@ -114,13 +114,13 @@
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 70
+   "ai_stories": 71
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 90
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Gates",
@@ -192,7 +192,7 @@
    "name": "Google News: Africa",
    "set": "Data centres",
    "ok": true,
-   "stories": 93
+   "stories": 94
   },
   {
    "name": "Google News: Asia",
@@ -203,23 +203,58 @@
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
-   "ok": true,
-   "stories": 73
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 43
+   "stories": 44
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 97
   }
  ],
  "items": [
+  {
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-18T23:43:27+00:00"
+  },
+  {
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-18T23:04:08+00:00"
+  },
+  {
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-18T22:37:33+00:00"
+  },
+  {
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-18T22:19:44+00:00"
+  },
+  {
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-18T20:48:26+00:00"
+  },
   {
    "title": "York Students Explore Readiness for Artificial Intelligence",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
@@ -2984,41 +3019,6 @@
    "source": "KED Global",
    "region": "International",
    "published": "2026-12-16T09:35:00+00:00"
-  },
-  {
-   "title": "Edenred publishes manifesto on the responsible use of artificial intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0VoVE83b19aN2lUSExBWXFXWTJGazhRcTRVWmlQem1OdmVfdE42ME16bDd1eWR2QkZrU1FHZW5LUkFjSGFNT1RHUWhXWExsVGNMTWh2ZUFEWGJqaHRNdEV5WXpLXzNUZDBLSG5tQ0Rmd2xVbjlpZkRfR3hYcTNjaE4wajNRdjlJdFJhR21yZjZZbl9Xb1ROc2paNmthejRZSmp0bEc4cGFoYS02Y3R4Qy1OSVpMYzRsQnczQU9qV1d0M3paVEFUbmtB?oc=5",
-   "source": "www.marketscreener.com",
-   "region": "International",
-   "published": "2026-12-16T08:53:06+00:00"
-  },
-  {
-   "title": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGxkMXJXajRiSVNpNF9fXzlTSlpjZWh4V28tU3Y5bGdGQVZ2TjlBaFh5VS1qWk9WUXdQanY5NnkxdWpFUmJQaDhaSlcyWDItYW5OWnp0SU51Wmg2dEFVRFAzWFdNOXlweVptcFRtaWR3WDQ2TDh1SEN5MGtUTU90Rk5lUkNoUGd0QnNQY19aU2xBN0FFMzVRMHBGOUE3akcxWERxeTFWUUVubHotMzNTaUxvbkZicDJ0VWoxLXFQNG5fUDRjRGFieWU0NE1Td2xOVkl1Vg?oc=5",
-   "source": "Telefónica",
-   "region": "International",
-   "published": "2026-12-16T08:30:00+00:00"
-  },
-  {
-   "title": "WCET 2026: State of the Art Lecture: Artificial Intelligence in Endourology",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOREd5VXN3UFVPS1ktN0pBQzZJVEQ2RTRpUS02QkNhWExobkp0MzAwWUhoTy1XNnFKQXgwZlZVZW0wbV8xbVEzdnJWTVR2Z0RjNnBNamhWdUl4QldBWlFiMzRrTDZwV3M2c2xhbE5SQkFQZzVaLU5hQjVDUlZLandTd1VRUW11akNvV1A2Z2cwenlzU2NaUHZyUm1QNlItcHlvUE9MRHI5MWRaQ3Z6Njk1Qnp4UTNOSUZHVm9CWDVrWEJENHBmU3VRV2FjRGpaYVdGRlJqMHZvSHNlUQ?oc=5",
-   "source": "UroToday",
-   "region": "International",
-   "published": "2026-12-16T08:00:00+00:00"
-  },
-  {
-   "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
-   "source": "South China Morning Post",
-   "region": "Hong Kong",
-   "published": "2026-12-16T07:53:42+00:00"
-  },
-  {
-   "title": "G20 Doral Declaration",
-   "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378289/g20-doral-declaration",
-   "source": "South China Morning Post",
-   "region": "Hong Kong",
-   "published": "2026-12-16T07:47:24+00:00"
   }
  ]
 }
