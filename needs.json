@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:00:34+00:00",
+ "updated": "2026-12-20T06:24:24+00:00",
  "sources_reached": 9,
  "sources": [
   {
@@ -30,7 +30,7 @@
    "name": "ABC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 2
+   "ai_stories": 0
   },
   {
    "name": "South China Morning Post",
@@ -72,7 +72,7 @@
    "name": "Google News (world)",
    "set": "General",
    "ok": true,
-   "ai_stories": 102
+   "ai_stories": 100
   },
   {
    "name": "The New Humanitarian",
@@ -96,7 +96,7 @@
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 83
+   "ai_stories": 82
   },
   {
    "name": "Google News: farmers",
@@ -114,13 +114,13 @@
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 72
+   "ai_stories": 71
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 90
+   "ai_stories": 91
   },
   {
    "name": "Google News: Gates",
@@ -174,7 +174,7 @@
    "name": "Google News: architecture",
    "set": "Data centres",
    "ok": true,
-   "stories": 93
+   "stories": 97
   },
   {
    "name": "DatacenterDynamics",
@@ -186,7 +186,7 @@
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 54
+   "stories": 55
   },
   {
    "name": "Google News: Africa",
@@ -198,25 +198,25 @@
    "name": "Google News: Asia",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 95
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 74
+   "stories": 75
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 48
+   "stories": 51
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 96
+   "stories": 95
   }
  ],
  "items": [
@@ -250,6 +250,18 @@
    "source": "The Guardian",
    "region": "International",
    "published": "2026-12-19T14:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "reported"
+  },
+  {
+   "title": "Elliot Callender says he’s begun a hunger strike outside Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XRlZtN3U4akVIZ01GWm8yemxBUmxUNzhpaGFDLWNsYkFZN19SOTRsS3QwQ1FuYzJZSTB4SUNaNWpUZw?oc=5",
+   "source": "Digg",
+   "region": "International",
+   "published": "2026-12-19T05:06:32+00:00",
    "needs": [
     "food"
    ],
@@ -1029,7 +1041,7 @@
   },
   {
    "title": "Anthropic to set up applied AI lab in India by early 2027 with focus on healthcare, agriculture and public services",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTEtpejF4U19DLVo2MGs4MXdISno0VEpnYlRxU1FBdmVtVzNmdm5ycFdoNjlybUR5OVJaekFnYWxfLW9VRFVNSTVLeldXZmk2cW0zWFV2WlYwaURTQ1dpVFZYV1M1eXMyS1dVU0w5Y0lnTThjU0dOMEFPWmhYcmhtNy1va1RFMmQ1Y2t3cUs2eXpZbzlZVmtIbHgzVC1xbC1jU2ZaRGZaV3kwSERKYWlkZHpVSGpldzl0aUQ5QkNQVmFLczQ5ZUFPWUdPYVIxb0tQSnd6M05ZYlNSMmw2WEZhUW9OU2xBenFFSVU4LW4xbEFjUm1MWVFDU19scXlSYUdNVVFKdU5DTFV5S2ZBYWQyZdIBlgJBVV95cUxPdHhieWxxVnZSUWdTblRWZnpoem5ZM3FvU0VvQzBaWFBUV1Q0aUViUWp4Ql8tZENWejg4ZkxOSVFXT2ZHbWtyUnEtTXNITUhEOXdITGp5WFdIUUtfS3JxQktFblFLUEVfVkxXdF9SVlRKZlZiZWJ0akcyZXNhcVprbzZ0aTVUdDAwNXhjZi11QThzZDFWQlZVcVBjYnByS3lyeFRGY0pKTVRFZU5BOUg4LVpDTXA1NUVVdW5ySGFpbXJSZUw5bUF6bzhCZEpmQ2FVYVVmYlBlZmU5bHlPUjVYSmNiNXVYUXpIbU5WOUhfN0p4UmhBNWZVUTlOTndiNDY4OGlZRkxoOGNVcF9BVFFDWDVuSzBjQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNczQ2d1JMZ25uZnhrVmd0RXF0Y0l2RmVEa3VORUtTQmlKZ29DcS1aYXAwc1poWXh0UGRkNE9EV2ZqaFhDUnFkZV9qejYxeEhfTG5rTnZjOHBBR3NWY1lKb0xVaXNOQ0hyZHNBbFBhMG45QWU4ZlAtdF9iVVRCRTRhQi1OQl9Od1JCMmJCa3FMb1dsbGxNTm1KTTdsT0xvem5uMWNiZDBmSkRZX3pRd2hwLVVmWmJzR1hMcFR1M3Q4QmFEUkZqc2VUN0pNLUJ0bkpLanBTV252bXBBUGp2VDlxYmdKVnhoVW5zekxEYTE5MzhGSXgxcmNzSDVlWjE2ZFpnUEpjSjJUM1pjTWlqbFdHUzYzTlJMZVVrLUhJd9IBogJBVV95cUxPSWw1SEhwWjF1VWJ1VnFiTG5pSTZaZ2s5OEtxenNjdE94QWJjd3A3Ym1LLWo0aXRycmVhTlpMWHVubE9OSm5zeVJlaEJaVTBvZ1dvQ1B2amVMWmtVVzlPYUFaeVAtZEI5RUZSVlkxWFpUUE5zYnUyMGI1cF8tYWJPOVpjSC1WVnFka0ZyNlFRTUQ0bHFrbHk0ZVprVWhtdkhiWm93YUVZeXZkczRlbW1jTVNtenpnTEFrNGRGY3lhMGl4YUtLa1dSWEREN195bE1zaEQyTUIyMmhDZVFvUHdLQzlMTDlJZlE2V0hUb1FGWlNSTXpST1BSdzVkZV8wMFhlaWVWZmJjSWlUdHRrTHRoa182ZzZWTkMyME12NHhWWTQ2UQ?oc=5",
    "source": "Business Today",
    "region": "International",
    "published": "2026-12-03T11:16:39+00:00",
@@ -1439,18 +1451,6 @@
      "precision": "country"
     }
    ],
-   "stage": "reported"
-  },
-  {
-   "title": "Elliot Callender says he’s begun a hunger strike outside Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XRlZtN3U4akVIZ01GWm8yemxBUmxUNzhpaGFDLWNsYkFZN19SOTRsS3QwQ1FuYzJZSTB4SUNaNWpUZw?oc=5",
-   "source": "Digg",
-   "region": "International",
-   "published": "2026-11-25T08:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
    "stage": "reported"
   },
   {
@@ -2096,26 +2096,6 @@
    "stage": "reported"
   },
   {
-   "title": "Surat school student uses machine learning to estimate groundwater availability; project wins national in",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRkRMWkdBSXRENHZmc1FDcFBCU0V0a0FPdXBMTnhUNkREYnFJTTU2T1FKNllEX0dSNmQwc0Q0VG5PUm9Vd1BhZWxMV2lvdXJRNGFlVkszcTdJandVYXRkNnFZLV9XelExYlZ5Mk9fSXVhVkFmOVU0bkJ4enFBRTdtZm9yenNzWDJlSnV1SmRGVG00VXZ0S0RqQ01BMEttMEVSLWFrZngyaTNqdUxsZmpVMEtNODVka3JrTkZHX3pGbVNKWkFXd1E4YndCWHIzRWdLbXQtTEc1dndxc1RlYXFwdTdlbXhWcEZTeElld1JsUE5QWE9xVFVHYW9BSjdxcUpzTkgxWjJFd3FUMHJEeUZHQ1lidzRzYUZhOHJ0WGNXQmlpdm8wYUHSAasCQVVfeXFMUGFjTFVOdG40Y3hPWTRXREpIS0dyUXdjaFVGTGpCcXNYQzUzQlNRdVVzWEZZVWo0VUN6UG5fTFJaUXZFNU1sRDdmRFJXd3E5d0RzdWN2MnFFZDRxNlZxaTBNLTF6RzQtYlRkRl96LWxIQk1iNHlNZ2gyakVySkFlR19iQ1BJa3YxTmdFWFk0VWdObjJVRGJnNC1PZ3puWkJvbno2MVotelM3T3RWWjdMR0NvMmV2NGdzSjdydUxxRVJ3NHAyVEQtbzFLNVlnNUM2NTVwRlpDcHlwa1AtdXp1OWFGM0U5eXpDOFJ0ZVBtdHdfZU9uUkVQdmVqVkRpaE1PbFkza1NvbXlHenhNbDVtaUh4NlZvZUdlQ0FHTmVJaV9WUWE0WUJkaWVXS0E?oc=5",
-   "source": "The Times of India",
-   "region": "International",
-   "published": "2026-11-10T08:00:00+00:00",
-   "needs": [
-    "water",
-    "education"
-   ],
-   "places": [
-    {
-     "name": "Surat, India",
-     "lon": 72.8302,
-     "lat": 21.1959,
-     "precision": "town"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "How AI is helping Kenyan farmers | Bill Gates",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56dUdzSVpJSE92UWNyY05BamNoYTlfczRXZkkzazcxRTM5QmFQaWZBdGNMRGFOQkJsZEpiR3FQUkYybmVvNFRScUJGUjJ5M0x0SUxVbHFGQWd0eVk1ZEZSWjJ2VkZxSjRaTUJleUE3NlgzM0ZRa251Sg?oc=5",
    "source": "Gates Notes",
@@ -2135,6 +2115,26 @@
    "stage": "reported",
    "drawing": "drawings/02-kenya-forecast-sms.svg",
    "drawing_note": "Study 02. Reported elements only, from Meteored (on Gates Notes), DevelopmentAid and UC Davis MRR."
+  },
+  {
+   "title": "Surat school student uses machine learning to estimate groundwater availability; project wins national in",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRkRMWkdBSXRENHZmc1FDcFBCU0V0a0FPdXBMTnhUNkREYnFJTTU2T1FKNllEX0dSNmQwc0Q0VG5PUm9Vd1BhZWxMV2lvdXJRNGFlVkszcTdJandVYXRkNnFZLV9XelExYlZ5Mk9fSXVhVkFmOVU0bkJ4enFBRTdtZm9yenNzWDJlSnV1SmRGVG00VXZ0S0RqQ01BMEttMEVSLWFrZngyaTNqdUxsZmpVMEtNODVka3JrTkZHX3pGbVNKWkFXd1E4YndCWHIzRWdLbXQtTEc1dndxc1RlYXFwdTdlbXhWcEZTeElld1JsUE5QWE9xVFVHYW9BSjdxcUpzTkgxWjJFd3FUMHJEeUZHQ1lidzRzYUZhOHJ0WGNXQmlpdm8wYUHSAasCQVVfeXFMUGFjTFVOdG40Y3hPWTRXREpIS0dyUXdjaFVGTGpCcXNYQzUzQlNRdVVzWEZZVWo0VUN6UG5fTFJaUXZFNU1sRDdmRFJXd3E5d0RzdWN2MnFFZDRxNlZxaTBNLTF6RzQtYlRkRl96LWxIQk1iNHlNZ2gyakVySkFlR19iQ1BJa3YxTmdFWFk0VWdObjJVRGJnNC1PZ3puWkJvbno2MVotelM3T3RWWjdMR0NvMmV2NGdzSjdydUxxRVJ3NHAyVEQtbzFLNVlnNUM2NTVwRlpDcHlwa1AtdXp1OWFGM0U5eXpDOFJ0ZVBtdHdfZU9uUkVQdmVqVkRpaE1PbFkza1NvbXlHenhNbDVtaUh4NlZvZUdlQ0FHTmVJaV9WUWE0WUJkaWVXS0E?oc=5",
+   "source": "The Times of India",
+   "region": "International",
+   "published": "2026-11-10T08:00:00+00:00",
+   "needs": [
+    "water",
+    "education"
+   ],
+   "places": [
+    {
+     "name": "Surat, India",
+     "lon": 72.8302,
+     "lat": 21.1959,
+     "precision": "town"
+    }
+   ],
+   "stage": "reported"
   },
   {
    "title": "Froncort.AI Gets $2.3M From Google.org to Expand AI-Based Disease Screening in India",
@@ -3625,18 +3625,6 @@
    "stage": "reported"
   },
   {
-   "title": "‘Not trying to solve world hunger’: GoTo takes pragmatic approach to AI",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1Q0QXJ6MlJweXg4M2hZRS1tRlVIX2lxdm9lNkhrQnRWQi02X3V3R2FwcDRfN2dYUkNDRHprQUFPQ0p3NGlsTUE0OTV0eGkyanhISHhDYUpDMTZ0YWxaX1N6RlZsSTgwZjhOdU1WN0MzY2ZqbUcweGRLSkhxSFdEcERNc2RmSE85TGthVUxEWlp5N183LTNFS1dCMEF3eHFkWlIwSjQ1YXktYW82TkFPQmlWNA?oc=5",
-   "source": "The Business Times",
-   "region": "International",
-   "published": "2026-09-15T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
-   "stage": "reported"
-  },
-  {
    "title": "Gates Foundation Commits $1bn To Equitable AI For Health, Education, Agriculture",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVpXTGtwTGVFVER2dXBHeGJWZ1V1LXpNMExaLV9DeTNRX0xvZnU4QUZLNURZYWRmQjJ1a0tjVEVJVHd0SHhZY2ttbmVmSUE2dHgxb2VDekJyUm9Dem44RkotU2ZFUWZ6Y1FIelhmRHdsZWRhbncwZm50aTV3RS1XLXJiM1ZhS29GSjRVUmsyQThYWVZySG9RNGFZX1FSZw?oc=5",
    "source": "News Agency of Nigeria",
@@ -3688,6 +3676,18 @@
    "title": "Gates Foundation commits $1 billion to equitable AI for health, education, agriculture",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElIMHVpSTFwRTZTbFhkTGlWOS0yTVNjU0ZfYlQ1aDZwUkVVNEtYbjM4eFhiSmY0QXpucVFMZ1pDelF1TlJIRC11d2tsWUNha2VIQlBCYUxrQWFtTnhEOVVFS1JWNjZ0aWxSaXY1TjNuOEJ1T3pHMG0xNHRRaTlsMllXX0FZV0FVUWNHd25rS2tvUGNYdXNtbHR2WnJJbVBuUS1PUS1oSWZYbkU?oc=5",
    "source": "Peoples Gazette Nigeria",
+   "region": "International",
+   "published": "2026-09-15T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "reported"
+  },
+  {
+   "title": "‘Not trying to solve world hunger’: GoTo takes pragmatic approach to AI",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1Q0QXJ6MlJweXg4M2hZRS1tRlVIX2lxdm9lNkhrQnRWQi02X3V3R2FwcDRfN2dYUkNDRHprQUFPQ0p3NGlsTUE0OTV0eGkyanhISHhDYUpDMTZ0YWxaX1N6RlZsSTgwZjhOdU1WN0MzY2ZqbUcweGRLSkhxSFdEcERNc2RmSE85TGthVUxEWlp5N183LTNFS1dCMEF3eHFkWlIwSjQ1YXktYW82TkFPQmlWNA?oc=5",
+   "source": "The Business Times",
    "region": "International",
    "published": "2026-09-15T07:00:00+00:00",
    "needs": [
@@ -3749,7 +3749,7 @@
   {
    "title": "India’s Public School Teachers are Adopting AI—and Outrunning Rules",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2tuZnZON0RJQWhDUGNuakc1dzJYMkEwdEltTHVuQVUzZF9VQlNlX1puNTNxcFJPcDVzLUhYMm9PUW15eTVERjJYclhfSDhvc0hPb25DMHp3djJNbnd1djdHS1BIZ3JYdW9ueHVLTnZuS0lzWHVXR0RWRmVDZklXQ2hlVmVCRVJGNTBfbVNyS0wxNjdKcTlPWXR6ZVRsZ3lza1dWQzRuSm1wRzA?oc=5",
-   "source": "Analytics India Magazine",
+   "source": "analyticsindiamag.com",
    "region": "International",
    "published": "2026-09-10T07:00:00+00:00",
    "needs": [
@@ -4845,6 +4845,25 @@
    "stage": "reported"
   },
   {
+   "title": "In Somalia, AI is helping deliver food to hungry families",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YV3ZyMkZnN3FBWHNfRmpvSGEyNkhVOGZtMHJVYjBaQTEyVml0Q3g2SjgxMW02OENteU8tc0J6T2dIM3B3NF9kcXVFaEFudFRwNVZNOHVjRQ?oc=5",
+   "source": "UN News",
+   "region": "International",
+   "published": "2026-08-03T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [
+    {
+     "name": "Somalia",
+     "lon": 46.2,
+     "lat": 5.2,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
    "title": "Somalia: In Somalia, AI Is Helping Deliver Food to Hungry Families",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03b3VnR0xnVGQ5enljV0pDWWdVQzBnRFlaNVpDeFQ3MEZaUDhoLWV5bDRZOXhsekw5dVRCLTVvY0liZ3RXSmdlZXlfQnZPVGxoYjNGR1ZOZWt4cVE?oc=5",
    "source": "allAfrica.com",
@@ -4877,25 +4896,6 @@
      "name": "India",
      "lon": 78.9,
      "lat": 21.0,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
-   "title": "In Somalia, AI is helping deliver food to hungry families",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YV3ZyMkZnN3FBWHNfRmpvSGEyNkhVOGZtMHJVYjBaQTEyVml0Q3g2SjgxMW02OENteU8tc0J6T2dIM3B3NF9kcXVFaEFudFRwNVZNOHVjRQ?oc=5",
-   "source": "UN News",
-   "region": "International",
-   "published": "2026-08-03T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [
-    {
-     "name": "Somalia",
-     "lon": 46.2,
-     "lat": 5.2,
      "precision": "country"
     }
    ],
@@ -6416,25 +6416,6 @@
    "stage": "reported"
   },
   {
-   "title": "Machine learning-enhanced modeling approach for optimally predicting household level food insecurity in Ethiopia during COVID-19 | Scientific Reports",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52VWNqSVpsa2p6Skt0Q3V5S1RIUTVaUWE4SzlvRGtoUS1aSDFvTjF6OEN1WmFVaUYwNXNZYXc0MWlMcUVaTG03d3hXMzlFQnk0SVp5eWZPdnRFcWVtZmZr?oc=5",
-   "source": "Nature",
-   "region": "International",
-   "published": "2026-05-21T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [
-    {
-     "name": "Ethiopia",
-     "lon": 39.6,
-     "lat": 8.6,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "Google announces AI training programme for teachers and students across India",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX04zbjJ3UWhnYTBfajc0NVlQVk50Z0V6RGRFVkxxQXJHMlY3S2tTSURKUjFDZW9jYkgtOVBiUVRvYWs3UlM3aHNlbDhkdWZSUXlKYmZDeTNPbENsVk8yQTVyQjhTTzJiVVFzeXl3dWFmc0E0SDBsc2x0QlBRaXlQS0hFc3VzVHBycnZTNlJHLXI1bHBRaDdXWDRUd05XMlkzbmdaOGp0OFJZWXByMUFVc2p2ajg5Tm90NTBCcE1xMlRabl9TTFhPa3BlVVluNHUwVTBZYXRWMWU1aW9pZ1NZMXliVdIB6AFBVV95cUxPY0V6WjlOVlBXVm1oV0gzQ1hkcWF1eDdfbzZOT3pOeTNsUEVGTVVVZW1PMXZ5NjBqbVVpOGhtMUU3MjR1Z1BOMWRrVFY5X3JFR0pxaW9SZ1lVeGhPUWxodjgtcC1ITm82OElzMmZtZGg1cnpvSV9SLVFReTNMOHJCYU5aSjZ0S0tRY01SNzFtMDVVRW1uX2U2Q2EtNWk5ZEdlZ1ozakZ6SUl4SURUSjVWMVJxaTlpWVlicktaUzhhMG1yZlhFN2ZxbDRjd3d0LW95QUlaXzg4eTl3cWlyMnJJcVlHQVBnSERh?oc=5",
    "source": "India Today",
@@ -6448,6 +6429,25 @@
      "name": "India",
      "lon": 78.9,
      "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
+   "title": "Machine learning-enhanced modeling approach for optimally predicting household level food insecurity in Ethiopia during COVID-19 | Scientific Reports",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52VWNqSVpsa2p6Skt0Q3V5S1RIUTVaUWE4SzlvRGtoUS1aSDFvTjF6OEN1WmFVaUYwNXNZYXc0MWlMcUVaTG03d3hXMzlFQnk0SVp5eWZPdnRFcWVtZmZr?oc=5",
+   "source": "Nature",
+   "region": "International",
+   "published": "2026-05-21T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [
+    {
+     "name": "Ethiopia",
+     "lon": 39.6,
+     "lat": 8.6,
      "precision": "country"
     }
    ],
