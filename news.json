@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T08:58:43+00:00",
- "sources_reached": 12,
+ "updated": "2026-12-21T19:01:23+00:00",
+ "sources_reached": 11,
  "sources": [
   {
    "name": "The Guardian",
@@ -12,13 +12,13 @@
    "name": "BBC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 9
+   "ai_stories": 10
   },
   {
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 2
+   "ai_stories": 0
   },
   {
    "name": "DW",
@@ -30,13 +30,13 @@
    "name": "ABC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 1
+   "ai_stories": 3
   },
   {
    "name": "South China Morning Post",
    "set": "General",
    "ok": true,
-   "ai_stories": 31
+   "ai_stories": 33
   },
   {
    "name": "The New York Times",
@@ -71,8 +71,8 @@
   {
    "name": "Google News (world)",
    "set": "General",
-   "ok": true,
-   "ai_stories": 103
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The New Humanitarian",
@@ -89,26 +89,26 @@
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 59
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 82
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 89
+   "ai_stories": 88
   },
   {
    "name": "Google News: health",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 85
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: water",
@@ -119,14 +119,14 @@
   {
    "name": "Google News: education",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 87
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 80
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -167,59 +167,255 @@
   {
    "name": "Google News: design press",
    "set": "Data centres",
-   "ok": true,
-   "stories": 94
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: architecture",
    "set": "Data centres",
-   "ok": true,
-   "stories": 93
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 15
+   "stories": 12
   },
   {
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 56
+   "stories": 52
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
-   "ok": true,
-   "stories": 92
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Asia",
    "set": "Data centres",
-   "ok": true,
-   "stories": 96
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
-   "ok": true,
-   "stories": 68
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 46
+   "stories": 50
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
-   "ok": true,
-   "stories": 96
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T18:42:17+00:00"
+  },
+  {
+   "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-21T18:25:41+00:00"
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T18:13:37+00:00"
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T18:05:35+00:00"
+  },
+  {
+   "title": "China vows 'resolute measures' if US tightens AI chip export laws",
+   "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+   "source": "ABC News",
+   "region": "Australia",
+   "published": "2026-12-21T18:01:45+00:00"
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T17:42:29+00:00"
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T17:00:00+00:00"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T16:42:11+00:00"
+  },
+  {
+   "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+   "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+   "source": "The New York Times",
+   "region": "US",
+   "published": "2026-12-21T16:37:33+00:00"
+  },
+  {
+   "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+   "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "source": "The New York Times",
+   "region": "US",
+   "published": "2026-12-21T16:06:32+00:00"
+  },
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T15:54:57+00:00"
+  },
+  {
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "region": "UK",
+   "published": "2026-12-21T15:54:41+00:00"
+  },
+  {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T15:19:38+00:00"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "region": "UK",
+   "published": "2026-12-21T14:53:39+00:00"
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T14:52:36+00:00"
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-21T14:34:10+00:00"
+  },
+  {
+   "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-12-21T14:04:43+00:00"
+  },
+  {
+   "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-21T14:00:38+00:00"
+  },
+  {
+   "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-12-21T13:54:44+00:00"
+  },
+  {
+   "title": "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
+   "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
+   "source": "ABC News",
+   "region": "Australia",
+   "published": "2026-12-21T13:47:47+00:00"
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T13:40:01+00:00"
+  },
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T13:39:36+00:00"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T13:39:12+00:00"
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-21T13:30:22+00:00"
+  },
+  {
+   "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+   "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+   "source": "MIT Technology Review",
+   "region": "US",
+   "published": "2026-12-21T13:10:00+00:00"
+  },
+  {
+   "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-21T12:35:50+00:00"
+  },
+  {
+   "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-12-21T12:22:56+00:00"
+  },
+  {
+   "title": "Doomsday prepping is having a mainstream moment. Here's why",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+   "source": "NPR",
+   "region": "US",
+   "published": "2026-12-21T10:00:00+00:00"
+  },
   {
    "title": "Kenya Air Force embraces AI to strengthen operational efficiency",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1ZucnBxdEtuVk5Pb096bjVkN0oxTU9XSEw0alRNalppaTNiLUY4ZVRlVnpkMklEclVyQnR3RHFGbnhpOWExT0dHd3lFSHB1TXFEQVNHcFMwMjN4RWI4UU9FdnAyQ2xxeHNEaE90UmdjZWI0YjlCS01HcGpyRjRFaHZjdGVlQjB1WDJYXzJYTnQ0RTBPUEVSLWRHLUdxb0drLTBaWDB1RmNvYVRhd2Jkd3RrSEI4cVYwX2Vfd256d3RNREZHbVE?oc=5",
@@ -415,13 +611,6 @@
    "source": "Al Jazeera",
    "region": "Qatar",
    "published": "2026-12-21T03:03:25+00:00"
-  },
-  {
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-12-21T02:08:49+00:00"
   },
   {
    "title": "Artificial Intelligence",
@@ -823,13 +1012,6 @@
    "published": "2026-12-20T12:20:46+00:00"
   },
   {
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-12-20T11:59:15+00:00"
-  },
-  {
    "title": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEp6YmhKaUd3NVlFRmV6RE9WeE5hRlhUTDdFemlHUmI5bHdiR2RIUGZFMHJ2QlhPNkxoa29odW40THROYS1KdkpDdVVvSk5OWUc1cXc5cGswS0xPOU1temNBR3UwUEw0STFLZVM0bWMyMjdnWTFHZVQwNjVfaDNkb09HNjg1ZC1ULXB0WjhHR2xQcDM1cmlJb2hlVERreHg0MUdtLUVTX3ZFZXRGNmdJVVlLSQ?oc=5",
    "source": "Bitcoin Foundation",
@@ -851,7 +1033,7 @@
    "published": "2026-12-20T11:21:09+00:00"
   },
   {
-   "title": "Chinese robot vacuum maker Dreame faces financial scrutiny amid reports of CES withdrawal",
+   "title": "Chinese robot vacuum maker Dreame faces financial scrutiny as it pulls out of CES",
    "url": "https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal",
    "source": "South China Morning Post",
    "region": "Hong Kong",
@@ -1535,13 +1717,6 @@
    "source": "Modern Ghana",
    "region": "International",
    "published": "2026-12-19T01:00:00+00:00"
-  },
-  {
-   "title": "Of course AI can’t make GTA VI",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-12-19T00:45:16+00:00"
   },
   {
    "title": "Sparta Board Approves New AI Policy",
@@ -2844,181 +3019,6 @@
    "source": "Libertarian Party",
    "region": "International",
    "published": "2026-12-17T17:18:03+00:00"
-  },
-  {
-   "title": "White House Launches AI Workforce Hub to Track How Jobs Are Changing",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd1daOWNXSmxmRTMyZFNwX1lXTmtJUDlwTXZUSm5LY05ya2lXTkZIZHEwNDRCVXNwbXR1TU53Ml83RWxpR3FrU1lMbm55YzVTRklUeFdsOGpfcjFBN2pSd1dsLVZUZTVzQmVuRzN3R1NZelI1YjJvNk9PUU1Oa2pxNUVTWFFNc3NTbHVudy00MkY0UTVScXRWQkJrUUxJOEVvaFNEM2hDVTFWeUNQcUdlS3JmY0dEMFlMZmw5R3BOYlM?oc=5",
-   "source": "PYMNTS.com",
-   "region": "International",
-   "published": "2026-12-17T17:01:41+00:00"
-  },
-  {
-   "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
-   "source": "The New York Times",
-   "region": "International",
-   "published": "2026-12-17T17:00:07+00:00"
-  },
-  {
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "title": "Cadaver fat, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
-   "url": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
-   "source": "The Guardian",
-   "region": "UK",
-   "published": "2026-12-17T16:59:15+00:00"
-  },
-  {
-   "title": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-   "source": "Bloomberg",
-   "region": "International",
-   "published": "2026-12-17T16:51:57+00:00"
-  },
-  {
-   "title": "Continental Uses AI to Train Plant Employees",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDNVNElqbGhzZy0wSl9NTmdad2RmQVo1RXJJdjhidFRHU29fZVA0V1BGVFlxSUt4S09weFduRkhaVmsyaS1FalM0NnF2THNjV1JxNzZKWVlHeV9BemRIdnFiTHZXYjFqcTJwYTFRbVhhSm5jOEpSUVpacWcwajdzU3dDbW9YbXZOSWRGRnVVWFFMeW1DX3lsNnphdTVTT1Rxbl9n?oc=5",
-   "source": "Modern Tire Dealer",
-   "region": "International",
-   "published": "2026-12-17T16:34:50+00:00"
-  },
-  {
-   "title": "Artificial Intelligence - Governing the AI agents we've let loose",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFpOdjQtdEtIdkt2ckFfYV8yTm1zbzZ6ZUxmQVljV1Z4SHFQYmZFLVpxZVppMHdGSjNQVkktTzB1aDJ0SUR2Wm5VUUFkN21CQlpkMXRoVXkzMWlhQTM1U2d4aWJmTWtsVjZYMDZYSmRXeU5sYW85U1pzTnpjak42djlvZGtER0xpb29nWWVpZw?oc=5",
-   "source": "teiss",
-   "region": "International",
-   "published": "2026-12-17T16:25:14+00:00"
-  },
-  {
-   "title": "Lutnick Says Alice Huang, Chinese Businesswoman in Nvidia Scandal, Will Soon Be Indicted",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZWNmNWlrczhHNzYzNFBwcnhBYmlLWERtRlBNaGdGVElNbkJXSnpPcXgzeDNuNGdJLWo2ejdhNzQ2eE9aRXZhZUtEZGxvUE9QQ1YxVVltbEUxemVDZ3lEc0hnbEdZYVJJN0hiYnhwZGRNYWlOejgyd0hoaVE5Vk5MYVk4RnRfTk5mMVZJNE9qYmZMdm9uc2pxLXNpZGplbm9pel9zX190WDVHYlZUOGJ2dWp1WTBVWjV6aHFQcmxxbUJWTnRZV2JRbXprNkJzR2VjT0dyeGFSV3Y2eFFw?oc=5",
-   "source": "Industrial Equipment News",
-   "region": "International",
-   "published": "2026-12-17T16:17:39+00:00"
-  },
-  {
-   "title": "Commerce Secretary Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2VuWEU4OTNRUWx1QWFDSHIzMXRzLXZFQnRGODlLSkxVaS1vcGNQSzE3VUo5SnFybU85ZFptQWVxOEtWYXFJcGRacGdxWGhZZEx1U0xWUDhIZzBaelBvdUt4Qk9ZWEsxWENTMGppNzJKRzFMYnN3VjhjMFpnUVFwMVl3?oc=5",
-   "source": "The Boston Globe",
-   "region": "International",
-   "published": "2026-12-17T16:10:24+00:00"
-  },
-  {
-   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-   "source": "The New York Times",
-   "region": "US",
-   "published": "2026-12-17T16:08:49+00:00"
-  },
-  {
-   "title": "18 Top Artificial Intelligence Companies in Washington, D.C.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Nm1wSW1zakN5S1l6VDZ0M0x3el9rbmI3ODBLcHRyTlg0ZXYweE1GTENQUm1kTnprcHhEUG00RzJTVTRzcWcxUHF3TWQ3SkpnLUx3Um1kOThkSUVNdW9OUHk3bUtYUQ?oc=5",
-   "source": "Built In",
-   "region": "International",
-   "published": "2026-12-17T16:01:49+00:00"
-  },
-  {
-   "title": "Resetting the limits of enterprise IT",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVNzQVBUSk55eHFmX3NNazA3MmNvRkFhc1pSeEthS1BSTHpNTzE3aEc1bmE4M1hqdFZoWEI0bXh0Xy1JMzB0eEZnNE1lT0czd004UnZZY1Z5NklCYm1rTXZuT3BCeHFKX3NHd3ozb21BZW8xVlJ3WkkzaVhMQTRjM3RLUE0?oc=5",
-   "source": "CIO",
-   "region": "International",
-   "published": "2026-12-17T15:55:53+00:00"
-  },
-  {
-   "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "Qatar",
-   "published": "2026-12-17T15:30:49+00:00"
-  },
-  {
-   "title": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU1zOXg5Tlc3MHNJMFB2QnpoUDFldmpVTVU4UmJEM2NBdFFkTjRFLUhVeE5yUnlSSkxmZ0s0R0FKMGt2MHpPYzlMMndRcEhRWER1dkg5YUMwbllLc1cwTE44M3VHY3RtZUVvWUpsU3JsRVR3RHNPM0tNazBJUTZyQUJiT1BqWXdrNDMtV1FWQzN1d0JOSzAzd0tpT0ZhUXdVRHV6WnBkS0tUYzR3ZTVTcWdjdU9Zdw?oc=5",
-   "source": "AI Magazine",
-   "region": "International",
-   "published": "2026-12-17T15:30:00+00:00"
-  },
-  {
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-17T15:21:16+00:00"
-  },
-  {
-   "title": "From Miami G20 to Manchester: investment, innovation and trust in AI",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTVmb1hUSWtGYXA0MEd5Rk5EdHNDdFo5bHo3M3BuVUc2NUljY2FPUmoxYWtfQkZTN1BUUXpiRnNSM1NxZjkyamxJTVZUa1JFOFJ3eFFWeVZVVFNfU1Izd2VwLUhnRms3N2FaSDJ2dEJyX3VKajA3OFhQa1pjVk1SMFpMNjNteWRsYXkxLXBzSDRhS0FPMXJzVndudWJQZVlxbFBHeVV0ak5Pdw?oc=5",
-   "source": "Telefónica",
-   "region": "International",
-   "published": "2026-12-17T15:08:43+00:00"
-  },
-  {
-   "title": "Google to pay one billion dollars for imposing its artificial intelligence on children",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVllNUkNUOXQ5cGR3bl9NOWI5bVZrMDgxdkliSUpsMzB3M0tkWWgzdUJzTTVkLUpJOU9uOG4zZEF0VFVGMzRwbERtZHBnbDNNZ19wWU9FX1RObkVJN3p3THlCdHpUajNNLTFpWHc1V21teURoSktBTDFZS2pmSXNfYVM1dlhEakhO?oc=5",
-   "source": "FrenchBreaches",
-   "region": "International",
-   "published": "2026-12-17T15:03:00+00:00"
-  },
-  {
-   "title": "Math Problems Artificial Intelligence Still Can’t Solve",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzhzTHBZSG9PQUpZSlkwbFZqVTdQN0hIY1VlYWxtWUFTb3B6LWZQVzNXamRzUXN2bWVfbVNtWGpndGxhMVN5b2k0TklGLXpWZnY0SU5UT1A0UF9XWDlEb2l1WUpFX0k5UGJ1ZndPNU53aDlhOFJRWVR3SDdyOHpPWlZR?oc=5",
-   "source": "Palisadian-Post",
-   "region": "International",
-   "published": "2026-12-17T14:35:00+00:00"
-  },
-  {
-   "title": "Daily Mingle | Artificial Intelligence in eye care",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXRETWNJSWRtcTljbm93ZlcwWEZ0ZDFER1h5WVF3ek5QQ0Z3dFNXYU1FRXVYa0pHcWxaZlZFdGJRMnlSb2Q2SEtUNHBMRVdDNWxOc1Fqb1hKWlY1bkJsS1JsN0hYRDdYMmJYMUFWWTE0WHRvRTEwREF5YmdYNG50Uy1PaTB3OXp4TlBaUA?oc=5",
-   "source": "WTVY",
-   "region": "International",
-   "published": "2026-12-17T14:31:00+00:00"
-  },
-  {
-   "title": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0dGbURCQVRlR1EzTGxIcVFGZ3otX1FqZEpHMUtpbjFrQ2xZaF80T3hlSnN1TkJRX01vYU9OY2xCRTFpajdSNzhDWWcwbjRzRWJWQVpsdUEwWERLUURZdmdVcFJCZ2VVMl85TDhXenlWRWVUVmVnRlJncGdCanJ2UGdDWG9USGxCeUYtWDctNGJGQ3JLclVWUUM2M0Z2XzB5?oc=5",
-   "source": "The Hollywood Reporter",
-   "region": "International",
-   "published": "2026-12-17T14:30:44+00:00"
-  },
-  {
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-17T14:30:22+00:00"
-  },
-  {
-   "title": "PSJA ISD Elementary Students Dive Into Artificial Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdThmSTBpbkpvMmhYMHN0bUFhcUxmZVNXVU9BenVTNGNfbjd5RVY2ajRGcFVLZVpiZG52R3haV1c4QTlqd1FhME9Ld285djRrUHNkSWtvS1ZGY0JtT3V2Nm0wS1FRWmF4TTlNZ194LXJRUjRDckZjTmpqRHhNUjFESko2b2Qxc2xyV1BFb1lyWjhKdTRyZGc3NGw0WQ?oc=5",
-   "source": "Texas Border Business",
-   "region": "International",
-   "published": "2026-12-17T14:26:17+00:00"
-  },
-  {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ycl83TGhzQlRUQU80bi1INVFiLVYwM2VncmE2RV9CY2twckgtc1h6QXlobUk2cFlMeGhiMTFHWEFjbmxfeFhOQjBoMUVSS2JmQ0lrMnZ5b1BIVlc3VEhjYXZoZ0FOcjdBZFo2dUxSNNIBdEFVX3lxTE5FVHZzWWZJQVFGQ0duTklXMDBCVDk3MDlGTjkxUGw3NUxQYURxMWNWb0VicXpaMjFZa0hMdjdBaE1XUTI4c09EQ0FabGtua2dBd2ZHU2xvaGx6ZmlCenNxSkwtSVh5RUc1UDhuRExhVGhGVFM5?oc=5",
-   "source": "CNBC",
-   "region": "International",
-   "published": "2026-12-17T14:24:51+00:00"
-  },
-  {
-   "title": "Airborne Surveillance and Artificial Intelligence: how ISR is evolving",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjdQTG1QVTFqNmVzTkRCOGNXWFhXWjhmZHlObkhPTVlYM3VpRXZ3Tm1DdTJDcFZkXy1kSXA2dUlJR0RGUEp5d0xNbjlrVjQzYnZFV2tLSF93ME9Sd2Y0UjdQTGdDM1VyLTR6c0J6ODNCaklwUHpQdVRNT2Q4eEU5WHR6V1o0RXFiU3IxRV9ncTdvUWlhLTV4ZA?oc=5",
-   "source": "Leonardo S.p.A.",
-   "region": "International",
-   "published": "2026-12-17T14:19:24+00:00"
-  },
-  {
-   "title": "UF researchers pair heat testing with AI to study salmonella reduction in therapeutic foods",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR1NTb3dHbzhXdUFiYk1Hb0doekMyVmwyS1dqV2lIM2dEMHpfMy1uZVdRU3J1U2lFQWdMQzdIWVF4U1VQRml6emN2SEtmT05MajZONjgyQWdGOURBQTFvTHlfQ3JfdElYdHg3WkEtdlFrX1NpdlJuUm90d2hzUjViVzBPZFJWUkFqSmdrU2VnblBjakV6cUhPU3ZaVXFtV3lWeG8zSjZYY1BqVnMyOVpvRW9fRnNJME04dkk1dEpqektzZ9IB1gFBVV95cUxQcUdCTnpwZEktZmpEOVhJRUdBSUNlWGo1Yk44ek9IdHBuTnc5R285Vk9VXzFCYnVlc0owNjlxa0p1SVJxSXk3OVNDbGVKcVk3SUlJeTJoVVFFTWFLMFR5eHM0V2tWVFVWQWNsWkhHNmxGcktOYmtfc2IzSVo1M09wLTE5VW5KdWc4ZFlZeFBxcW1ibHVYejE1NDNXdGdxRTZ2RFJpU2d6ZjlObzM5TndQNWtLbDJSNWF5S1NodlI0YnU0RDcyNDZIYlA2Njlvd0xWTl9OVEtB?oc=5",
-   "source": "ABC7 WWSB",
-   "region": "International",
-   "published": "2026-12-17T14:08:00+00:00"
   }
  ]
 }
