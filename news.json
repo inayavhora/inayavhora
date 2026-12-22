@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:50:06+00:00",
+ "updated": "2026-12-22T22:00:17+00:00",
  "sources_reached": 12,
  "sources": [
   {
@@ -24,7 +24,7 @@
    "name": "DW",
    "set": "General",
    "ok": true,
-   "ai_stories": 10
+   "ai_stories": 9
   },
   {
    "name": "ABC News",
@@ -72,7 +72,7 @@
    "name": "Google News (world)",
    "set": "General",
    "ok": true,
-   "ai_stories": 102
+   "ai_stories": 106
   },
   {
    "name": "The New Humanitarian",
@@ -84,25 +84,25 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 94
+   "ai_stories": 95
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 55
+   "ai_stories": 52
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 81
+   "ai_stories": 80
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 88
   },
   {
    "name": "Google News: health",
@@ -114,19 +114,19 @@
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 68
+   "ai_stories": 69
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 86
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 84
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -173,14 +173,14 @@
   {
    "name": "Google News: architecture",
    "set": "Data centres",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "stories": 94
   },
   {
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 8
+   "stories": 6
   },
   {
    "name": "Google News: India",
@@ -204,22 +204,204 @@
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 61
+   "stories": 60
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 49
+   "stories": 50
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
-   "ok": true,
-   "stories": 97
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-22T21:45:39+00:00"
+  },
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-22T21:13:30+00:00"
+  },
+  {
+   "title": "Data at Sea, Panic on Land: Prepping for an AI Future | U.S. News Decision Points | U.S. News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd0V5RzdTbnkxTVoxS3NpS1JvR3JFSWRZOHFVbFRKV2FIaVdQX1NQYVYycjRHc0hKaXhMQktkcnB4UVZySXI4MGhsdWdWYlJaRzRlMW1JTUhyU0lZOTBQWHdzZ25SbGx6eXNLNnJKNmRSbG9YZDRkUmVBanItVlpkSkRwcUdQeE1WWXZva2VKVWFjd1pkWlBMcWpGdi1VbGM5WnFGY3Q4cFRoVUVPd3VpNkxzRGRxX3JtSHExblNHSFM0QQ?oc=5",
+   "source": "U.S. News & World Report",
+   "region": "International",
+   "published": "2026-12-22T21:05:58+00:00"
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch",
+   "region": "US",
+   "published": "2026-12-22T20:43:51+00:00"
+  },
+  {
+   "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027?",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
+   "source": "The Motley Fool",
+   "region": "International",
+   "published": "2026-12-22T20:30:02+00:00"
+  },
+  {
+   "title": "Pulling the strings | EDITORIAL CARTOON",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdmN1RTFKcVczeTd2SDFBcjhQdFo3TG5MNDNCM2RsLVlWUy03UGpRaVZtTVhPdUVLeHRxcmtXaHlQeVctTFhvZWRHVVNJLXV5RXBRbVh6REdxVTQ3NUZrVmdPTU9rakpTZ09MY1JMakl6NDZ2YkE?oc=5",
+   "source": "Baltimore Sun",
+   "region": "International",
+   "published": "2026-12-22T20:23:46+00:00"
+  },
+  {
+   "title": "UAH Launches Quantum And Artificial Intelligence Hub To Advance Research And Innovation",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWFDWmQ0XzNaR1ZiZ1hFaUFXVkJ1SFFaRHZHbWY4M0VGYW03N3FFVDV2eS1rM2x2anpvX3dEY2U5NVdISEo0cFVZMnl3V2RxaW1RblpVQXltbmxaX0phSTJ0Z2JkYnlhRkM5UDRvQk5pUmFrek9yd1k3WkstaUFWVk5GelF4TFVrelNVNnJCZk0yWnUyVjJkT3pscFZOUlllbm1lWFZ4cmgwQ0dIWXNSVUVWREhndkJ1QzNlRVlFQWhRUFpYSWQ3WHRYTllxSmxMNWtfR0Z0OVJ6Zw?oc=5",
+   "source": "Huntsville Business Journal",
+   "region": "International",
+   "published": "2026-12-22T20:00:26+00:00"
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-22T19:54:24+00:00"
+  },
+  {
+   "title": "EU pushes back against new US export controls on AI chips",
+   "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "region": "Germany",
+   "published": "2026-12-22T19:35:00+00:00"
+  },
+  {
+   "title": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJINjBpUk9rb2JFYkVoaFlOaGVzQ2RyS2lkdjFIUURZU0RlVGlCZzNKWEFicVlGLTBycTd5V2E0T043VmF5T2hMQWNDOUo5REFSZVFVQTA0SU93UHhKRjVkSlNHRzBlczNMQnE3X3NoS3JUTjNEckxDMnR2QmxpdmphZG1UUU3SAYcBQVVfeXFMTTJFZHRQSTl0d3N0d09jT1RsMnUzZkdOZS12T2ZHUGZNeEUwRXdvQ3U1clZ0VENYSm4xZHhfaDlQb20wU3ZhLU96eGhLYnYzRVhZMHdaU1VoeWpMUDNvZFFtZGtHb1VyLXNpMkZrUTczWkFKRDAyeG8tRnVYRkxDUXJLeFhaMlp3?oc=5",
+   "source": "dw.com",
+   "region": "International",
+   "published": "2026-12-22T19:30:34+00:00"
+  },
+  {
+   "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaENOeC1oNDhLWVZpRVBqZUZYNDFZcVJrU29IUFBVRUdBSktKQzM0M2dUUHUzaHB6VF9vUHJkSGdXWmY5YURwWnBLWWZ4TjFwOXVIaXp5bmFnN2xUZHNaOTdwUk1aVWdxTkxXaGtyYTFzOXU5UDFpaEFlelFUYUpSVmI4bndoOGFnMGdsSTJR?oc=5",
+   "source": "Gizmodo",
+   "region": "International",
+   "published": "2026-12-22T19:30:32+00:00"
+  },
+  {
+   "title": "Are we to invent the mathematics of conscience? Artificial intelligence and the enigma of morality",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnNmc1NhaFZIR1dRQTJaZmluVXduZmJrUktjWEhWOWVYaHlSUlZlQUdyWmM5SGlzSVBTRUM5bVkzZUk1bU12a1FOMmYya1RiblNVVDQ3ODFCZVpoSjFMSzdJWTdNM2VtOS1TdS1TZXc4WTlZSUgzU2xNTlQ4bTlPZzlaT2w5MWE0cldNYko5UV9NYlBmU1Fj0gGWAUFVX3lxTE9Ibzlzdzh1NkhvV0NNUkMzcU80aHZlRXROdW9ldkdPN191ZFA0X3psaGxmWEpfd1JIZk9YWmFaVDRLTmdJMjcyLUMwZUlfR203dzFnbTNTV25WU1JhbDdlOVFidEZSSlpnMFItc2xOR2dseVdobjB2SHUtTjAzTVJMZ3FHSUNLQTl4b2duQ3pydXhjTkFHUQ?oc=5",
+   "source": "Modern Ghana",
+   "region": "International",
+   "published": "2026-12-22T18:41:00+00:00"
+  },
+  {
+   "title": "artificial intelligence glasses AI glasses",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
+   "source": "Florida Politics",
+   "region": "International",
+   "published": "2026-12-22T18:39:45+00:00"
+  },
+  {
+   "title": "From the battlefield to Capitol Hill, blind Army veteran makes the case for AI-powered independence",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYWE0VF9ZMnBySWpNWFRFZHlfemVrdjRsb1cyeUNhWFZUdVAtdlptR3d4R09XSTNad2hpZDFzSkI0eEpzby1fYl9BMTd1SFpqdzFUZWdPTGJMRHlKTFNZTS05N1Jtdi11bV9wTV83TlB3T1hxNGJpZ0ptRGdOX1NaLVI0MXF4T2w4aHFzWXd6YjVHcFpOb1BYamsycUU1aGQ1b1FVUVFoUTc1elJnZjZQQnUzYXlIV3pKODNmcmtEY3NTX0dGX0JGLWdHV1NJRnU2ajhmaWZoZWZZbkk?oc=5",
+   "source": "Florida Politics",
+   "region": "International",
+   "published": "2026-12-22T18:38:52+00:00"
+  },
+  {
+   "title": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRFU4dERIQ2t1WjB2OHQ3YlAzbk80bnJMeHM0X2JBU0lXLUYxZmVQQnpyMEVTMDhDLUlqOUxTUFlVZEdOckVmcWFFTXU1S2w5cFBvU1NrR1VTREE3czN0WjhqWk0tMzh4eWtraFBpVGQ3X043LWhSU0pfOVFBYmY2QzNybHA0Q1ZCYkxTUVVJODJsSmJPSHZUaUhWczZmMmRSRW5mMmNNbW02b2FsN2RyakZCbmY4R1pMR1lYQ2Y3NDdWUmxoa2ZrdlRvejhHMXlQWXpNU1FfTzhhXzNsM2tfa1ZvaXVtS0M0d2NJaXpScmd0WEJ4Y2FBWnJwVTAwRHJGY1JyM2RtQmdjMW0tQXpV?oc=5",
+   "source": "Inside Privacy",
+   "region": "International",
+   "published": "2026-12-22T18:35:01+00:00"
+  },
+  {
+   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-22T18:30:10+00:00"
+  },
+  {
+   "title": "Machines aren’t out of control right now, humans are",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-22T18:28:33+00:00"
+  },
+  {
+   "title": "European shares rise while fresh artificial intelligence fears hit New York",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVW5xSEthWENrOVd6TkQ5TjdpN19KNzdzTGFHWDBTenVsQ1B2UDZWaDlxQXFWaThGMVUyV3djQU81Rjh6Y01sLWV1Y2tkQ21qOHh2XzdjUWZlZ0xqZ1RPdGxLM2N3ODFWRC1DZkphN3R1eUVNNXl5SmhYT21JLXFCWVNhdGpJYll0TXEzb1E5QW15SGJ2ZW9QUmgzOGpRUmM3NXUxTw?oc=5",
+   "source": "The Irish Times",
+   "region": "International",
+   "published": "2026-12-22T17:59:11+00:00"
+  },
+  {
+   "title": "Artificial intelligence banned from Ohio State Fair 2027 Poster Contest",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlZZcWh1NzJPY1hjY0RtbDVvSExIVlVlZjNTUEJiZHFoaDJqaVY0Y1NFZzFLRmpKMllla0w4Y3RwbUp3Z1A2LXpIaEhlSXp6bDU3Xzd6S0J2NzQ4XzRtQXFMa21HcUk5a3dGS0x4RVVqVWhOSG1BQ1doSDJxN09GMUQteldLcl9WX2lKNUYxaVNHYm83R2U3YUp1bDZWaEJTR3E3UmNZcw?oc=5",
+   "source": "FOX 8 News",
+   "region": "International",
+   "published": "2026-12-22T17:50:06+00:00"
+  },
+  {
+   "title": "Artificial intelligence and immigration law – it’s going to be wild",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVJfVDU4LTUtTXdHTVVOS21uX0QyellEcGNFcXlDSkhFRVNXdk1zRHk5RTJwVnFjYzJnRjdEcWludXNQRk1IYlpRemNieWY0Z3prbE5mSU1yX2ZTLXMzcVpQQnQ4VEN2ZXNudnM1Qkc4UmtqWXEzQ0VRdUstdjc3SktEdzQxOVpOekVGV29EdURmSGVmRHRoVDctNFFGb1I3c1ZlVi1Wcw?oc=5",
+   "source": "ARLnow",
+   "region": "International",
+   "published": "2026-12-22T17:45:00+00:00"
+  },
+  {
+   "title": "The Faculty of Arts and Sciences’ Educational Policy Committee released draft principles Tuesday that aim to curb students’ unsupervised use of artificial intelligence by pushing instructors to limit the weight of take-home work in course grades — or verify the",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SSEtOWWphSnF0UnhrbzAwNFhabFp2aXB3c215SVBfRERrYnVKYUJMd1BRTEdOdXlDbGJxdTVzNlRKSTl2NWw4MjJTYWFuQTFHakE?oc=5",
+   "source": "Instagram",
+   "region": "International",
+   "published": "2026-12-22T17:41:50+00:00"
+  },
+  {
+   "title": "15 Artificial Intelligence Companies in Munich to Know",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
+   "source": "Built In",
+   "region": "International",
+   "published": "2026-12-22T17:35:05+00:00"
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source": "The Verge",
+   "region": "US",
+   "published": "2026-12-22T17:33:24+00:00"
+  },
+  {
+   "title": "Brazil's Chamber of Deputies Delays AI Regulation Bill Vote Until February 2027",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1h6Y01Mb1RkSlE3djJpY2hvZ2pWYnFfMEhtc2MySmUwZDRIdHdEdDNRelZXUDRtNVJXUUNJSFJiVHY3QWc2NDFSSGh1UmNKOUZMTHFhZVA1U0c0X3lKdlpPYmZXRWZZSmFuanZpWDdrVmVJVUptd3lGRmZoMTdLWg?oc=5",
+   "source": "Latin Times",
+   "region": "International",
+   "published": "2026-12-22T17:19:36+00:00"
+  },
+  {
+   "title": "Golfmanager Rounds Off 2026 by Strengthening Its International Presence and Commitment to Artificial Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXN2eHVETU5VQ2JfcFc2RmxocW5TLW9fLWd6UlZyUkttVFVIRWJNU1FlbG5peHZ3QUF0TnNJVXlMY2djWkR2a2tjYlY3c0x3OGQ2YjhhSk1fdTlxOFVKcEVTQWtGWVMybW4yUnlvT2RqZXNlTkpjODE3aDRqbEczWEJKVXJoQQ?oc=5",
+   "source": "The Golf Wire",
+   "region": "International",
+   "published": "2026-12-22T17:00:00+00:00"
+  },
+  {
+   "title": "The artist of tomorrow needs more than technique",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDkxWVJXVWFDUVVVSVNoSGVWTTFtaHdUTUJzRnNETl9yd293WGNHNDhRR1Q1Zi14NzB2NDVVazBXUU1JYVg1V2duX2pKbW1uY2k5ZDEtc1piQWhGNkNWaHVtNDFkamJ0U1RqcDBGSDF2X0h0Ti13bzVRbWV3UkdPZC03ZU9ya2x3aXFpak9ab0VnQVF2TXd2ak9pbkxKbWpwZDV5akZqcw?oc=5",
+   "source": "Berkshire Eagle",
+   "region": "International",
+   "published": "2026-12-22T17:00:00+00:00"
+  },
   {
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -233,13 +415,6 @@
    "source": "Deltaplex News",
    "region": "International",
    "published": "2026-12-22T16:38:50+00:00"
-  },
-  {
-   "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "source": "The Guardian",
-   "region": "UK",
-   "published": "2026-12-22T16:38:43+00:00"
   },
   {
    "title": "Trump’s Super Intelligence Force urges federal agencies to prioritize protecting children from AI threats",
@@ -319,17 +494,17 @@
    "published": "2026-12-22T15:22:57+00:00"
   },
   {
-   "title": "Are we in the middle of the next crypto war?",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-22T15:00:00+00:00"
-  },
-  {
    "title": "A.I.: Artificial Intelligence 4K UHD",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qV2RZaTdoSzNsMS1DSEVVX21mV2NmendnbkNac1RBYU5aT2VhWjJaUURlS1FJV1MzbWNlTjlodElaSTBwY2lNVG1ndlcxZjBxSGZYNFZUdG9SY1VjX3M3TV94Z3lUc0x5X3VORjcxWDNFQ3hvdmxmdHlvQzBfdw?oc=5",
    "source": "film-authority.com",
    "region": "International",
+   "published": "2026-12-22T15:00:44+00:00"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch",
+   "region": "US",
    "published": "2026-12-22T15:00:00+00:00"
   },
   {
@@ -345,6 +520,13 @@
    "source": "The Guardian",
    "region": "UK",
    "published": "2026-12-22T14:55:11+00:00"
+  },
+  {
+   "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators",
+   "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEp6S29rdnJqZldUX3RqWk5HQVVDN3hFNklrOUZ4dW9fOUZZNVZkck5DeGRUTG1XaWx6WTNmOWlndnhpbGdXbUt2bjNiQ3ZnRzh0dHZEd3pIMzREZkJHdzJqZHJvYk5COEU4UmdiVjJ1TUp1QWUyX3dXVV9MOVF0azVYUG56RjhoZmdtOE9zZjladFFwcGhTNVNpY3BBbWpXOXpOU3hBY3pQck5rcW5SeVIwUERaa05kMVR5T3B5Vk5qU2xFeEJ4Vy1GdHhvQ3BBamtST1o5VlRiZ2UzME1lallXazF1NmphY183U0lJczc0SnBBNWZ0RDJaZnozbVJjNFM3dU1zUF9RYWpoQ2xzXy1jblpKRmJEVk1SU0lZRExOLU90a0JpMGY3T3M4Ump0SFpIVWxRUGo1dFNJQkhCbHFJT1l1d1lQaEh3Q0c3R3FvUEh3bDM4UXI4VHpDNm1SeXhJdw?oc=5",
+   "source": "Tom's Hardware",
+   "region": "International",
+   "published": "2026-12-22T14:42:21+00:00"
   },
   {
    "title": "AI changed work in 2026 – just not how most predicted",
@@ -389,11 +571,11 @@
    "published": "2026-12-22T13:43:00+00:00"
   },
   {
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-12-22T13:41:39+00:00"
+   "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNRlMxaTQ1elgxQzNtWnhOT1J2XzRKb2VfZmhLaVdsNTNaeGIwbExZVlpXMWxJM0FQZ3F2Z3NvRC1oSXFrN1hYWUUzTGF0aDZtbk1lRWpsWnZFYjBMRWdBRTd4NEo1LVlQWl8wX0Y5US12akFoUkI1UTJZNmNLRUkxWUlnTzdCclQ0eXh1c0wzakE5T1o0OGJMcFBvUjd6a3JWT0VZWTVDYXJDVG5ucVNvb2N1dEFVWURFUjhXRVg0OWlNc1NOcTBsNUo0OGptc0xVR3Vwd1pTN3h1dF82NkJyVzl4U3djbE1hTjdmNERsZERKOGFVa2RyM0g1bENPeVdyVlYzY045eHZJMGJQa0tnSmJjRXIxbXJ0MHpwNmt4cUxLYVU3T0YtVEE4dnBaaTh0cEExdVdBcnZEdDd5bnhfS3N3UUFXZG9OaWFlNUdBcw?oc=5",
+   "source": "Tom's Hardware",
+   "region": "International",
+   "published": "2026-12-22T13:40:00+00:00"
   },
   {
    "title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
@@ -459,6 +641,13 @@
    "published": "2026-12-22T13:00:00+00:00"
   },
   {
+   "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQbVBHTFd5SlhCaEZ3ZUdiSllfYUxuS1NKMzlCOFByeUhUQUo5SmRTZkdoWjRYUFRFU0VFMWFIR05jalhZYVRILUM0aTVfYnI5UmVxU1gzR1pkWFdTQVgxeEhtUTltUjRBYW1HSXlsZGwyOTVSbThYSmV4UHVqZjNuaURRUDZ4S0NmcWI0ZGZxZDJJV1JBRjdsZ0Q5OWxaSVNVMHBsclNEMWlFUUxxd2ZqNlR4TTJaN3BEaXpGZUVxcW54V3NNaXV1bnJCUWNZNjhPVjcwMFpJejNtY1NTQmplclRHNDNzWXZNVl9hZndjRTB4TnQ3UHFQWDBBX3hEVUlSSFVLWXRTQk4yekxrWVU2RHcyX0hURjRtbm1qdFZDeVEyZExWSG44XzB6NUFRa2pLTjVncURrbmoxOHVSa2tMWDVvaDVydlpzRkVRUzdHTmlJNDFBcTltZGNqNEpRYUlGVmQwOGg5Zm1MMk9uek1ldk0xT3lWUQ?oc=5",
+   "source": "Tom's Hardware",
+   "region": "International",
+   "published": "2026-12-22T12:50:00+00:00"
+  },
+  {
    "title": "Anthropic’s Claude 5.6 models may quietly switch to older versions",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU?oc=5",
    "source": "Computerworld",
@@ -480,13 +669,6 @@
    "published": "2026-12-22T12:30:00+00:00"
   },
   {
-   "title": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnlSaGRkTDY3UkRCNUJHbnRxcXJCSFpSWGtNYjUzaVR5MDNFcU9QTVhzTW8xbUVubnZxM3lIdlI0aWlNbC04YzZXU19yN2stbWp5X2JwcUV4NUNDSDFlZWlkZ1RvT1hVRTNnRUJjaTB5UnpxY2QtNkM0b2s1d3daUHMwZ0pwWHR6VlFHd3NTWDNmMWxk?oc=5",
-   "source": "DW.com",
-   "region": "International",
-   "published": "2026-12-22T12:18:18+00:00"
-  },
-  {
    "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX3dERVhCb29NTHE3QkhoV1VJc0k4azJLeUVtU25UZ2xLZlRjMFpaZXRnMVhNalVnQm5hdmRMbUtXWEVnRG1seVVLbDNXSFVIVjhGODY0QmdMdXFtZUtSRC1DdHdTYU0zUFJvcnpaVThKREdfSW9sTlNPeXhyN0pXZHFfeVBCd0Nkd3pURk9LSEp4Rkkta3h2aUVMbGFGZ0pObkZObWR2NGJTTk81aTJUWUpYS1BxdE9OdDlvN2ZERTd2MF95c0Z1UjE2cVVGLWpaZE5nbmNCMjR6SndM?oc=5",
    "source": "MarketWatch",
@@ -498,7 +680,7 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVlNYWNRUG9val9QMDNhM1dRV29xSWktMjlQVGtqQmI3UHR6dmMtWWFnNWExV1hfNEdNRHNWT3JEMnJRYjJSeUdUdXh3ang4NEtfYXVzSUNGcGVab0JQQUZMcTlxd1JGTVFUM0R5UlFhZGM5Wk5tVkhUZnRkNE9EM2VKUlBEakFHTWw2R2hqVnJud1hSQ2d3eA?oc=5",
    "source": "CIO",
    "region": "International",
-   "published": "2026-12-22T12:03:14+00:00"
+   "published": "2026-12-22T12:04:45+00:00"
   },
   {
    "title": "AI is worse for the climate than previously known, studies find",
@@ -543,8 +725,15 @@
    "published": "2026-12-22T11:12:32+00:00"
   },
   {
+   "title": "The AI Change Radar for governing your portfolio and scaling value",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUpDcUNOTnlJRVZya1BTZDVzVDIySy1uYzRfT2NQeUNKUjN4Y2pkMGRLVTZ5ZTQtWjc1a3AzeXZVZjFEUVlWYTZDODlVR19uM0pmLWNMbDNhbFdrbTVKMm42YXd6TFlwbm1IX0paU1BKRTlNanl5RkgteklCQ09yZ3JRbVVKTWZVTkdHb3o3MzRsZ0RZTmt5WkxqcHVQTXdkTXFPa0tYajBveFE?oc=5",
+   "source": "CIO",
+   "region": "International",
+   "published": "2026-12-22T11:02:06+00:00"
+  },
+  {
    "title": "Young workers face a growing job market problem. Is artificial intelligence to blame?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbE13T2VjekpySk9GWC13REwxZzY4UFh0cS1oeExMMldEZXJYRWlDR2lZN2szWDdlemF4d0xxVTNNcWxkUFlJQmFSYlloV1pNVk1tb3lRNW5pUVY0bEZSOEZrc0JFZWlIY2lUbFl0b2F6cXRPdEdvZDBmTng1bTN4NGd3dG56NTlxS08wNnUtSlppclNUTGNpQ1N3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWFY3OXdfTGFNaGhEbHlyRFp5WWRCam9XR1V5Wk1IdWxaMmNVY0k4dElLRDhrTzdSQVczUF95R3Yyc3F5NzZkRHltYklOYkVwSmZQWVIzYVZHUWtQOXhDOXZIV29iQktCLU84eDFCTnFqUWRoT3pRV0xWV2V6YUdxMFplTnEzN0tZQUprUFV4OEhaV1djeUxGMm13?oc=5",
    "source": "Yahoo Finance",
    "region": "International",
    "published": "2026-12-22T11:01:37+00:00"
@@ -620,6 +809,13 @@
    "published": "2026-12-22T10:07:58+00:00"
   },
   {
+   "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFBZS0V6UUVPU3NxX1pXNnpSXzk4UmF5aGVfTjdUc0w4V2hvVDdLalhabkRrNU1nR1JLVkpXVUdIeGZ4WWpfcElOazhKdUdUWEU0SnBVY0RJNWhXU1hQQVdMeVlsdDdDSW9KWXY0TEQ3RmpQRXR1NFMwOUhRWkhaRWlZVGNlUXZqT0RnWU1QMWdsVEE?oc=5",
+   "source": "The New York Times",
+   "region": "International",
+   "published": "2026-12-22T10:01:37+00:00"
+  },
+  {
    "title": "Who Decides What A.I. Music Is?",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
    "source": "The New York Times",
@@ -684,8 +880,8 @@
   },
   {
    "title": "How artificial intelligence reshaped fashion education in 2026",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUNvcmxqMVdPdjdEd01xbS11V1VGMUVXWmdyemRoSFZXbEYySGtFdUtIM050aWZ1ZkdReGd1TU5BVG5VeWZKS212TFlqY2t1VEh3TkZMcF9lMk4wWjZyWnBZLURSX3A3eTVacllneWRIYXJPbS0yVjBWSzg1MDZ3V0NUbHdsczZmbjViR2V1bHR1RDNRM3VzS2NtR1NIMmVVY01id2lMLXJRSllCa0hfbDJQNHA?oc=5",
-   "source": "FashionUnited UK",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVgzRTd4aTVCNDBMUEhab241TkZkRU1pN3RlX2pCci1wcFFLeWxEcU9PVXN4THJGXzJPMDRDNmozcXptZ3BvbEZhQ2c5ZVl4VGNUWlU1elFJYXAzQ1dxUmRvSlRGM3piWGhDMV93VnNvaHhQUUJDWjhGNmUtVndtSFNKZHlrdFNoNHo5R1pjR285QzVzbzhjWFJzM1Q5UzZFb0pkZlIzZmdwZXl5MkdMUG9DMVVNczh3?oc=5",
+   "source": "FashionUnited",
    "region": "International",
    "published": "2026-12-22T08:00:00+00:00"
   },
@@ -732,7 +928,7 @@
    "published": "2026-12-22T07:28:31+00:00"
   },
   {
-   "title": "our data has been leaked.’ Again? It may as well be plastered on the side of buses at this point | Imogen West-Knights",
+   "title": "'Your data has been leaked.’ Again? It may as well be plastered on the side of buses at this point | Imogen West-Knights",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
    "source": "The Guardian",
    "region": "UK",
@@ -765,6 +961,13 @@
    "source": "ET Enterprise AI",
    "region": "International",
    "published": "2026-12-22T05:53:50+00:00"
+  },
+  {
+   "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+   "source": "Bloomberg.com",
+   "region": "International",
+   "published": "2026-12-22T05:27:00+00:00"
   },
   {
    "title": "OpenAI pulls the plug on AI agents after virtual wedding and 'daughter'",
@@ -1159,13 +1362,6 @@
    "published": "2026-12-21T19:13:21+00:00"
   },
   {
-   "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2hSUF9Tdm0zeWdzNjVieWdqVC1ScF9KQUYwUVBwMmoycEZzU1hkSnZUREc0U3lxYkV4Qkw1Yk9uUXFNaXhvSTZ0X2xNNXFJSl80ZWppeEFnUE1fdXl6Y1pKbUd5RFhxdDR1SXZKSGczMEZLeVJXX2RFSFYxcVZhZ09HYnpoanRISGtMZDlnZkhJZFhMenFKLTY2TlpPUXNK?oc=5",
-   "source": "The New York Times",
-   "region": "International",
-   "published": "2026-12-21T19:12:02+00:00"
-  },
-  {
    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnlyRTU1UTlFN2hFTHRrV2N6OUNsdjFJM1pSUXRxRGwyOGxadEZZLTdGbzdBNTdQcDY5Rkd6N0RENU9ERTd2UmQ5b2V3Y2x6RHR6RERaZXNvcGdUVjdCZ0VaZnRER1BVMmdnRV9yVzRWaWphMUpTM1pqR3RwZFcybWlRSnpqeFFqb2t2VHZWRzJiVm5kNmZkQkRfYmZRWGJfU0h4TDM3NWZneFhZd2c?oc=5",
    "source": "Amazon Web Services",
@@ -1283,6 +1479,13 @@
    "source": "TMZ",
    "region": "International",
    "published": "2026-12-21T17:30:32+00:00"
+  },
+  {
+   "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2hSUF9Tdm0zeWdzNjVieWdqVC1ScF9KQUYwUVBwMmoycEZzU1hkSnZUREc0U3lxYkV4Qkw1Yk9uUXFNaXhvSTZ0X2xNNXFJSl80ZWppeEFnUE1fdXl6Y1pKbUd5RFhxdDR1SXZKSGczMEZLeVJXX2RFSFYxcVZhZ09HYnpoanRISGtMZDlnZkhJZFhMenFKLTY2TlpPUXNK?oc=5",
+   "source": "The New York Times",
+   "region": "International",
+   "published": "2026-12-21T17:22:28+00:00"
   },
   {
    "title": "Seven in 10 Americans Fear an AI Crisis Within a Year, and Two-Thirds Say Washington Isn't Doing Enough",
@@ -1460,6 +1663,13 @@
    "published": "2026-12-21T14:45:00+00:00"
   },
   {
+   "title": "Super Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
+   "source": "NASA (.gov)",
+   "region": "International",
+   "published": "2026-12-21T14:43:01+00:00"
+  },
+  {
    "title": "URI awarded $1.5 million federal earmark to develop AI-driven youth mental health hub – Rhody Today",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGcxVXYyRk56RklRelJPdWpWLVdPZWdsQ3dzaTVPVXhzLWZHOFBEQl9sTVU2eUJlbDBIMTJEaUxrUy1NSkJTeDgyOVFONWhHWkRLVHVzckVaamw3UW1KSnk2dllBaDltWDlQMGdodzFPeGd4RDhBVEptSm00allHV1M0QVRCRDlyV2VqTm9TU0hCNVZFTEhQTWhxeHNsVG5oeUN6dFNTVjNIUzZubURqbWxxWHI2VmpvMUE?oc=5",
    "source": "The University of Rhode Island",
@@ -1514,13 +1724,6 @@
    "source": "ABC News",
    "region": "Australia",
    "published": "2026-12-21T13:47:47+00:00"
-  },
-  {
-   "title": "Super Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
-   "source": "NASA (.gov)",
-   "region": "International",
-   "published": "2026-12-21T13:43:28+00:00"
   },
   {
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -2816,209 +3019,6 @@
    "source": "Libya Update News - Libya Update News",
    "region": "International",
    "published": "2026-12-19T10:47:57+00:00"
-  },
-  {
-   "title": "The AI Hackpocalypse: How Artificial Intelligence Could Change Cybersecurity and How to Stay Safe",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFVYMUpGaFlraXZVOTh3WmRVOENoNVZicmFBdEVjRWlZSDE2bVBfa2lnUkp2aGhCUWVIRjJsWVBNWVA1YnBXb2Fhb3ZpV2U3VFNOc1NDVDlKc1pkWE1XRzJMQnd1T2lEYzl3NXZwQWdqWU9Rd0xxZmNTQU1hQWNnRmtwRktQYWFIakYxZ25QTkhqVThiUnRFek1QZkhBRnJ4dUh2dzRPd3FiY21CMXB6V2JxclRRb0lLQlQxNXl3R3V2ODB5SjBtUld5T2dJdnFRX0JUSDAxdw?oc=5",
-   "source": "Convergence Now",
-   "region": "International",
-   "published": "2026-12-19T10:41:32+00:00"
-  },
-  {
-   "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
-   "source": "AP News",
-   "region": "International",
-   "published": "2026-12-19T10:31:22+00:00"
-  },
-  {
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "source": "NPR",
-   "region": "US",
-   "published": "2026-12-19T10:00:00+00:00"
-  },
-  {
-   "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5",
-   "source": "Yahoo Sports",
-   "region": "International",
-   "published": "2026-12-19T09:53:21+00:00"
-  },
-  {
-   "title": "‘AI is going too fast’: Google researcher quits, warns safety research is falling behind",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTDRrc3hQaW55VzFUT2FDOHU1TGZjSEJSTFc2UzJGMm9SbWYyd2V6bExucVZmQWc5aHlobmZmcHQ5ZXc1d3NIUG5PZDczMFd3b3Q4Z3J5YlRSZWVfZVZsenlxVnhrQXpCLUtlTlpXRzBzRDFmRnBKc0hhNWpUc0NveXctN2lHZEs3RV9lMEh0QmFpdjU0SkJBZ3VJWkptczVha0VLaXVoUFFMTktKZkNJYVJMSlI2R1huQWpGYjgyb3hLeVR2VENYa25QOUxjZ01BeEVqNkw3WG50TVlYVmpkYXNLWm9wcWE0T1dCS0tZTkZLWnZNVkHSAfwBQVVfeXFMTUdYNDJMSlMwT2M0T2dLS21UR2diZnJXMzZKZUNZakV0djc2bWhpM2JkSWFyU2pyeHA1R1pzMkV2NHh5Rlh4aW1FcmhRMTR1UHZrcXZpWjlvSEQ0QTNROUo0R2dHbkZiZm5mMVQyR09hc3pPakFrVlZmcTh1NTdQdDFBN3NWb2xVYW1QOGdCdlV2VVczRUYzendsT1dYelRrZktfc1BwWVNGZGZsU09PZEhBOXhJcWJUcTlBWko1dDB6VjNlcHBWTFR2cEdELXRvSjB6SWVlR2g5d1dpSzlWUmNzSGNZelFmUFkwaDVMSDZWZXJPZ25XbnhfWVZ5?oc=5",
-   "source": "The Indian Express",
-   "region": "International",
-   "published": "2026-12-19T07:18:22+00:00"
-  },
-  {
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXpGWUJvVXdyVEh0X1dwb0c0WUR1NkNJdTFwdVpvUi1rSGljX1N0T2g3OFhwNXNvUUp0YXdWdjNWN29MeXRWa2tIemlETWFuVEZLd0dWVllfaXczdS0zWGp2TWk5N2RnRzRiT3lodnBiMC1BUHNqaHFTLUV5b0J0QXUzU29uOUJuVGRXS1BJWFdRa2xNck94WE5XaVNwV1FQc0Zjcld5R0YzRW43Zk1IWnMxV003Mi1hNk5TbnVIT2FzamRoVFhENXhXTQ?oc=5",
-   "source": "KATU",
-   "region": "International",
-   "published": "2026-12-19T06:04:42+00:00"
-  },
-  {
-   "title": "Artificial intelligence breaks into the treasures of Arab heritage.. Can algorithms unlock the secrets of history?",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOXzVaVXlqOU9DWTZmUm5vQjZWWjZYeWhFWkY5dmwwMzhFVTFjVW5PLUJBOHpybkd2UTlFZW13SGlCRGZYS1dHWWpMUTc2RlFfVGhycmlUTGtIQmtXa0RZNkszb3lBSkVObXo5UXctSU41MzY0aTlXb1FIMnRIdVR4WkhHSHRNNXBsbkI2YzBRcktEYlhYZDJFeWVXSkJoOXVEVlJTYUJYWEdXSE9FUzQ0N2s5UXVQMFh5MkdIT2lsWWtLV0VPYjU4dUxHM21aNTkyeDZCM0dIM2Z1bHRkclBRbS1CMjU4TWFVR1NkYU0tMTRXSHJTTE1OLUx4Rkg?oc=5",
-   "source": "صوت الإمارات",
-   "region": "International",
-   "published": "2026-12-19T05:52:48+00:00"
-  },
-  {
-   "title": "A.I. Artificial Intelligence Is Now Available On 4k Blu-ray In SteelBook Edition",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNemJFUEdNOGNkODBJb1JtdU9NSjZIMUJ1R2xTZV85VkkxT2hDbFR0YTBsVlR5R296cGRfVzRsaU82S29vM2lMZEcyMS0tRnIxdm5MTjQ5RDBzV0o2UVgxN2UyeldsRXJRNXlnWnZVcnZHYkpPbmZfRkxwelM5MFpULXdwWXRRaXBWTG5RS3Q4cEpOYVAzbXBlQnN4bTBlcTg1MTVBVWJ5UlJobWJib2NnVXJKYw?oc=5",
-   "source": "HD Report",
-   "region": "International",
-   "published": "2026-12-19T05:25:45+00:00"
-  },
-  {
-   "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
-   "source": "Reuters",
-   "region": "International",
-   "published": "2026-12-19T05:18:58+00:00"
-  },
-  {
-   "title": "Fresno County Sheriff's Office suspect photo was altered with AI, experts warn of legal risks",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTJ4SDluS2ZQVEZJVFNQejhSTUloU3NjazB3TDNaSmFoNzF5anR0YUtyekNGUHFNalRTSmJiSV94N0I1cFZ1c1dJcGdCUExxYXpzLTFEa2dDYXBBQTVIZXd1bmZWU2dZa1dSNFZSbGlYZzhUOGFqbVRVZWF0N3NSckk0OElmZVdFMXM0XzdURzU0MVN5M0VFY3lYeS1GZWNBTGhaa09mbnhOa3FlY2h1M0lzSFo3U3PSAbwBQVVfeXFMTWtSNzFub0NONGhhbHhWRGs4Ql8ycFQzeGRfaUl3dkFpc2wyUzlESXBjc3g2N3prU3Vudkt4akdqOHJ5ek5qSEcxdjFKNko3WC1iczF6akdYeGN2Nmk1a3I5RXJpbWFJQUFsUERKRmZEUnc4WkpDdUYzZlozeG1ueTQtS3VOMXJFYllPV1pibGd4b2dNT0pCMUxkc2FSZzNHSkhfSlNWb2theGY2ZzJLQlB6eUd2VFRfaHNfWlc?oc=5",
-   "source": "ABC30 Fresno",
-   "region": "International",
-   "published": "2026-12-19T05:15:51+00:00"
-  },
-  {
-   "title": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5",
-   "source": "Nature",
-   "region": "International",
-   "published": "2026-12-19T04:38:57+00:00"
-  },
-  {
-   "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5",
-   "source": "Gizmodo",
-   "region": "International",
-   "published": "2026-12-19T04:02:57+00:00"
-  },
-  {
-   "title": "FILE PHOTO: Illustration shows AI (Artificial Intelligence) letters and robot miniature",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaXlhc2VfOUcyWWdlQ204YlkzM2gtQUhyWmJMQTdXZEhpY0Y0cjlYZVBrS1VhN2ttV0JQZ0E0Yk0wbXBWVHJMaTlSMjdvcm94ckpPcFRfLXRfX0dyQ1JCOWVWUzQtdzNRNlZ0RVh0SzBKMzhtaGl0QVRnX21aRkdkYkhVSFRqZ3hlTGhqT3JSM3BIREYwNjU5amdwZG9FdDMzQWQ5cWdCUk53d0tXaWJ4bzhZdXBGOG8xMUtETkJCRUtyWnBTdDdZZTZsN1IyeTlOZjlqN2V4T2tUdF9NZjdSOF9hY3NVZUM2M0lTZWk2NnBnTUhhYUdUMGY3VFRkT1NkbU9QeFdxQWc0eGY1Mmlj?oc=5",
-   "source": "The Lufkin Daily News",
-   "region": "International",
-   "published": "2026-12-19T03:42:33+00:00"
-  },
-  {
-   "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXZ5ZnJWMFBrTHlsZzZOTFdhcUpmM19WZV9TUzdTNmdJZEJvZDJMMS1IMjRjZGtPdnhFYzFBbkNuS0p6M0lDTk5ZeEJoajIzVk9Penp5Y191M2x1R0tCMGJYckdTZGFaVWZUTzdvdV93dW1LWkhJWXN5MHBTamFib3pWcFdyTHNmb3lGTEtR?oc=5",
-   "source": "Yahoo",
-   "region": "International",
-   "published": "2026-12-19T03:42:00+00:00"
-  },
-  {
-   "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
-   "source": "The New York Times",
-   "region": "International",
-   "published": "2026-12-19T03:21:01+00:00"
-  },
-  {
-   "title": "Texas Lawmaker Proposes Department of Artificial Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWVpakpZRWl5SEF3NXNBa3VncVNFUWtVNUJUcWpvTDl1M1dsVWR2eEd2ZWJqQ0FHeXhwUjFfUWlaeGpUX2VQSE01TE8tS2hNZUQxakszaC1wY2RiODNjSXd6eng3YjlhVkJLaDJVWFpHSm9kamZjRUVJSjJ2NXFtRGFLLVhvem1BZU9nM0dIcndoSlBFT2NJUTc1dUFkanNiUWZXYzFVQTM?oc=5",
-   "source": "Hoodline",
-   "region": "International",
-   "published": "2026-12-19T02:33:18+00:00"
-  },
-  {
-   "title": "Re The Tech Topic Index: \"Artificial Intelligence\" Falls 37% as \"AI Coding Agents\" Jumps 448%",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5",
-   "source": "HackerNoon",
-   "region": "International",
-   "published": "2026-12-19T02:00:49+00:00"
-  },
-  {
-   "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
-   "source": "South China Morning Post",
-   "region": "Hong Kong",
-   "published": "2026-12-19T02:00:13+00:00"
-  },
-  {
-   "title": "New Jersey governor proposes artificial intelligence safety framework",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejZfSGtPd1lXYjRWRkVTOWo1OWNtOHB2TEM1RnlpZ05rQ3ptQ0tLZ0pXbHcyY0FqZVduS1o4MEZVYi1PZng2WFlyNmJNUzM0aE9ucXhWSWdIaVF6V1pwQWMwSFpSaHFMcEk0bFJIVjFydlF5M1lMb1JlTzRmdXZjck1XZXl4UVlodGpmRVFtU0E4VlZWamMyeTJDWWxKUXFh?oc=5",
-   "source": "SC Media",
-   "region": "International",
-   "published": "2026-12-19T01:41:52+00:00"
-  },
-  {
-   "title": "Is artificial intelligence TRACKING you at work? And what makes someone a better boss?",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81OHduRWN3TjU2akdwdHpFU0duTF9kNkl1NWc1bWNPWFdncEpFRk84Z3dLSUk0a0EwSEl5R3lJMmRvQUFWYVVPdmlTd1RwcUdwak5Cb3lnTVpwS0poSzJJ0gFcQVVfeXFMTkJFQVVJbGpCOG1FaVNUMmdEcUNOYjJHTTFfeUVaMEpOZlA0dVotUk1EaGRXMDU3MWExZEVXaWpIWG0zRjVhdFpocVMzc2JTUlpQSk8yM1A3dXd6aGk?oc=5",
-   "source": "Modern Ghana",
-   "region": "International",
-   "published": "2026-12-19T01:00:00+00:00"
-  },
-  {
-   "title": "Sparta Board Approves New AI Policy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0lFUl9NaVk0dVBmakdORVI3YmljYTBrbDlOWDhPWmNoT1E2bkhqRXc2SlRHN1dMRDM5cGVoUkdLS3lCNVB2U2IzbWZSdzVUYUg4UlFOai14a0RsVXlEQV9MbC0tY1MxNHJ2NldwLXIxeXRIQnk2RjNxRDNuMFpBbV9CVlJfSktBYllyczI1a2U?oc=5",
-   "source": "The UC Now",
-   "region": "International",
-   "published": "2026-12-19T00:39:14+00:00"
-  },
-  {
-   "title": "Diocese of the West Awarded $2.5 Million Grant for Artificial Intelligence Initiative",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHJSSnBYYnB3bjFvTEJtWlI1Sk1ubW1USEhSUDJBckh1dnZFc0VRZFVBVzhNWE1XQ0JiZ2cyTEo0YndfR1FkQ0VqcGk3RVlzZ0Y0YTlzUE1lUGRPV1MtMDlnb1BtdnNQQS1Jd2J5VmhrbHVFVUhHZDQ4amlqMDhzNUpTWHFRLTFuTTFwODNGZlc4TmZHRUhuTmFtdnpOdzh3UGxra1V0SVBIYTJDdDI3Vkdn?oc=5",
-   "source": "Orthodox Church in America (OCA)",
-   "region": "International",
-   "published": "2026-12-19T00:07:47+00:00"
-  },
-  {
-   "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
-   "source": "USA Today",
-   "region": "International",
-   "published": "2026-12-18T23:57:00+00:00"
-  },
-  {
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-18T23:43:27+00:00"
-  },
-  {
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-12-18T23:04:08+00:00"
-  },
-  {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge",
-   "region": "US",
-   "published": "2026-12-18T22:37:33+00:00"
-  },
-  {
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-18T22:19:44+00:00"
-  },
-  {
-   "title": "York Students Explore Readiness for Artificial Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-   "source": "York College",
-   "region": "International",
-   "published": "2026-12-18T22:15:44+00:00"
-  },
-  {
-   "title": "Artificial intelligence is learning to communicate without us, but at what cost?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU0zQVhZUzhLVzY5Q3RGTmNBNmpUeklrR200cHVfVWdFOTBPY1p0RHVtYmw1d2JFclZrbVNKUXR3UkQwS0ZjcU5ZMkhJVnBrUU5MX2VYbFVsazRoazJ1NVQ4cUlNWEF0ODYtb2lxSmUzaEhYWDA0MzJtT18yd1ZqWUtOOVB0Z3M0RXRfUW9iNmZKaE9NbXJjMHdXSmEzaENaak1kTFdVUVZMVXR3YnEw?oc=5",
-   "source": "Herald.co.zw",
-   "region": "International",
-   "published": "2026-12-18T22:03:39+00:00"
   }
  ]
 }

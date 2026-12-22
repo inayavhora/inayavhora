@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:50:06+00:00",
+ "updated": "2026-12-22T22:00:17+00:00",
  "sources_reached": 14,
  "sources": [
   {
@@ -24,7 +24,7 @@
    "name": "DW",
    "set": "General",
    "ok": true,
-   "ai_stories": 10
+   "ai_stories": 9
   },
   {
    "name": "ABC News",
@@ -72,7 +72,7 @@
    "name": "Google News (world)",
    "set": "General",
    "ok": true,
-   "ai_stories": 102
+   "ai_stories": 106
   },
   {
    "name": "The New Humanitarian",
@@ -84,25 +84,25 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 94
+   "ai_stories": 95
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 55
+   "ai_stories": 52
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 81
+   "ai_stories": 80
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 88
   },
   {
    "name": "Google News: health",
@@ -114,19 +114,19 @@
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 68
+   "ai_stories": 69
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 86
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 84
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -173,14 +173,14 @@
   {
    "name": "Google News: architecture",
    "set": "Data centres",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "stories": 94
   },
   {
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 8
+   "stories": 6
   },
   {
    "name": "Google News: India",
@@ -204,22 +204,58 @@
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 61
+   "stories": 60
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 49
+   "stories": 50
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
-   "ok": true,
-   "stories": 97
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "title": "Servers at nat’l data centre were at attackers’ crosshairs",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFpWcUw4a2U0OWtZLWxEbGF2SDVlM1QwbGcwVWtlRkVOeDFHSlNJRl9wYk0yS2pKQ0hyYTllTHNZWEFfZmdWdVQ0RmpqSTNjbk1NNUVnc1JpbFBiTjI0b1dfYVJXb3ptSC1TVHo5RDRPejYyVXdpOXoybkRVMF85RHN6SFRjVjdMZ2NWdE5DWmZ6akdLV0Z6cGFEYkZvRUJkT1NkQkFUdnFhdWtRbmM4Rw?oc=5",
+   "source": "The Daily Star",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-22T19:28:31+00:00",
+   "places": []
+  },
+  {
+   "title": "Otech launches 'Farq' data centre in Nizwa",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRUpBdjFZMmRsdzZYS19HcVNNNkdDQ1gxQk5lRWFQS0NFZHltZ3h0d1pHUlVLN2xrYldQUHlaZlVKLW9Tbko1eXdINl9hRVRXV1BVQTI2OV92VWNvbHkyRXVaTnlycGxxUkNoSm1BNm9OWXF1WHFLUzlnaGxKdl9IM1R0bUo4bEtfaUd6UE5vaFhLWnfSAVpBVV95cUxON0JxVWY3Z1Rfc1paRjF0VGFoSTZWdXZlN2UyYTFFT2dhTlA0NGllU3dvYUdnZjdfOGs0N2xWOXJZWV9sRHFlVDlqWlpjWWhXM0NOQjZOZkxySEE?oc=5",
+   "source": "Oman Observer",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-22T18:30:07+00:00",
+   "places": []
+  },
+  {
+   "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+   "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+   "source": "DatacenterDynamics",
+   "kind": "industry",
+   "image": "https://media.datacenterdynamics.com/media/images/GettyImages-844334040.2e16d0ba.fill-750x500.jpg",
+   "published": "2026-12-22T17:10:32+00:00",
+   "places": []
+  },
+  {
+   "title": "Behind telecom gear maker Parks' new data center project in Brazil",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZXFvY0FvM2taS3JMSjJocDUwbk9WNU52TWFCZzNUWVREckJ3X0Y1UGZtOUM2SzdYZTVyeFZKVFE4eG8yY1hNakg1LWs3SDRWZW00dllxRmpwcU80cEFpblBnMFJBUTI2TDNOQ1l3YXNlU0wyUDZGdDQ4OFhOODlfdllIZTY3a2lyWWtTZk5ZLThfVjdRNVBLd3ZndHUxN0RVVDh6ZkFLOA?oc=5",
+   "source": "BNamericas",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-22T16:53:52+00:00",
+   "places": []
+  },
   {
    "title": "Khazna Lands $1.33B to Fund Its AI Data Centres in Ajman and Abu Dhabi",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWG5mY2RlVUtXN2V0X1J6dHBld3NCdExIQXRPdC14c0dZZlBuQmxMa1pEUTRId0NQSTZib2NCcDQ1VmRLNm9zVTlWR2ZwcTFZTlZ6cjYxSGRveVJmRnNhWHk4clYxSWRVWGE3aElrU1hfbW5XdWxmRlM1alB0N0JjbDg5MzhabFlEQmJJb3dHMW4tZG1iUkFMeERuV0o?oc=5",
@@ -344,7 +380,7 @@
    "source": "electronics.economictimes.indiatimes.com",
    "kind": "industry",
    "image": "",
-   "published": "2026-12-22T11:03:45+00:00",
+   "published": "2026-12-22T11:10:49+00:00",
    "places": []
   },
   {
@@ -717,7 +753,7 @@
    "source": "Mumbai Mirror",
    "kind": "industry",
    "image": "",
-   "published": "2026-12-21T22:44:07+00:00",
+   "published": "2026-12-21T22:05:18+00:00",
    "places": []
   },
   {
@@ -1793,7 +1829,7 @@
    "source": "Financial Times",
    "kind": "industry",
    "image": "",
-   "published": "2026-12-20T05:00:02+00:00",
+   "published": "2026-12-20T05:00:45+00:00",
    "places": []
   },
   {
@@ -3282,7 +3318,7 @@
   {
    "title": "Khazna Closes $1.33B Financing for Abu Dhabi and Ajman Data Centers",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDAzYjFyWFJXeUM0em0zcS1abjlQVnFuVG1RczJZRWN6d1Q5R3FuRGFkSEN1R1ZXRWRNS09qc2Z0MU5nOUlHdDY4RWtYR1FTSXY2QTRzak1TMFI0cjhhUUhzbF9vRWVPYnBfZU96QXk1Mm1zX2g5Q29GN0F4bTliNzl6ZlZmemwxRTVwTmgyZzVqU2JSenAzeUdvejhOOWN4Sl9IeGM5UEY?oc=5",
-   "source": "SaudiGulf Projects",
+   "source": "Saudi Gulf Projects",
    "kind": "industry",
    "image": "",
    "published": "2026-12-17T15:02:51+00:00",
@@ -4173,7 +4209,7 @@
    "source": "Natural Gas Intelligence",
    "kind": "industry",
    "image": "",
-   "published": "2026-12-16T15:25:40+00:00",
+   "published": "2026-12-16T15:25:00+00:00",
    "places": []
   },
   {
@@ -4454,42 +4490,6 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-16T06:30:17+00:00",
-   "places": []
-  },
-  {
-   "title": "Bankers Who Rode Asia Data Center Boom Brace for Sharp Slowdown",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjJhdUhzcmlOOFJYejFlMUgtYmdDVG5nRTI1SVdjUFgzekd4Tmx6NVg4cFZJVllwTklwZW1NWTB4OUNzOGxHR0ZKWnVEOGdyMVloemlPRXAySk9LSk01cUtjcTdsVndYZzBkTWZsYzJMVEFsRXpQSGpPcTdHM1MyWHg2VmNrQk4tS0FIaUl5eHNWNmxieGdmNThDdVM5ZzJuTmdjQm96eUQxX1Y5NTJHeVJoVkw?oc=5",
-   "source": "Bloomberg.com",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T06:22:00+00:00",
-   "places": []
-  },
-  {
-   "title": "'Significant tax breaks' OK'd for $43B data center over cries of 'shame'",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVG41RGRxc096aVh6bnR5WnRqajl5R3F0VEF4ZXR4RW9lbGlZclZmYm9JUzhFVGlBWUFLWUtDYUgtR1FNVGoyYmE3c2hVQ2pfS0dBbzVoWVpCeUVtbjFKR0Q2eTU3aFBQRk8yY0dLaGpRWkdXNlZzWWoyRUNpazEzSS1WOFh6cThOQmdrcHV0YUVIR21mR05RSkZqbHkta3hjaUc0cVpIZmRldXptcmxDMnJITjdzalFhTDlEVlM2RjZ5andZYkNscQ?oc=5",
-   "source": "The Detroit News",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T05:05:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Waukee advances Apple data center expansion as Ames drafts new rules",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOekt3enROS2s0M3JfX2p2R1QxbUhoMWx0QWh2SGg0Sm9yU3lTUkt1aXFPSU95dzJ2VnVhX0NFYzRwOFdZVVktM0cxTFhBLV80Qk95Y3JsMllNQ2pWTEF4VW5ld2hUbnhob29pamNlQ1FZbVY1cURkeTZPQ1BibHVrc1lJMWdHN19vdVB4blRXYXhad0YyeEUtVkdobEJYVHBESGNJQzdBLTZadw?oc=5",
-   "source": "KCCI",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T04:36:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Peoria City Council approves new data center zoning rules",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDltOGRubFhmY0szSUMzM2ZFcGtZQ09TR3MwTzdrM3BPZHNQZ3BQMkt0NmVTdnUxS1pOSFhjMkJPeFRNcnhtOHN4TFdfRFBtS2ZGM1JIc3ltS3RJTDBXZ0RDUU1EUnVaQUdacVZ0Z19zMFM1SFFtcEVyendYeGtjYmRMWjFDN3AzT1hKeG1rdWMtcVpzM01lV3V2NlhKd05BdVZaT2ZJdTJmcV9sb05F?oc=5",
-   "source": "ABC15 Arizona",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T04:18:00+00:00",
    "places": []
   }
  ]

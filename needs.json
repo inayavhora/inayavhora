@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T16:50:06+00:00",
- "sources_reached": 9,
+ "updated": "2026-12-22T22:00:17+00:00",
+ "sources_reached": 8,
  "sources": [
   {
    "name": "The Guardian",
@@ -24,7 +24,7 @@
    "name": "DW",
    "set": "General",
    "ok": true,
-   "ai_stories": 10
+   "ai_stories": 9
   },
   {
    "name": "ABC News",
@@ -72,7 +72,7 @@
    "name": "Google News (world)",
    "set": "General",
    "ok": true,
-   "ai_stories": 102
+   "ai_stories": 106
   },
   {
    "name": "The New Humanitarian",
@@ -84,25 +84,25 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 94
+   "ai_stories": 95
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 55
+   "ai_stories": 52
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 81
+   "ai_stories": 80
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 88
   },
   {
    "name": "Google News: health",
@@ -114,19 +114,19 @@
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 68
+   "ai_stories": 69
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 86
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 84
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -173,14 +173,14 @@
   {
    "name": "Google News: architecture",
    "set": "Data centres",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "stories": 94
   },
   {
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 8
+   "stories": 6
   },
   {
    "name": "Google News: India",
@@ -204,19 +204,19 @@
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 61
+   "stories": 60
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 49
+   "stories": 50
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
-   "ok": true,
-   "stories": 97
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -286,6 +286,25 @@
     }
    ],
    "stage": "critique"
+  },
+  {
+   "title": "India expands AI-driven cancer screening, diagnosis; CATCH 2.0 offers grant up to Rs 1 crore",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUg4cUYzdUNSYm1Db0tMY1d4bnlSMElPZFNsbTlYMEJzeUdteUhqckQtdnhONmN5ajdZRE9FZzZqRUc1dUl3T0RIcmNSSXhWZ3Jyc2FkMklidGhNX1VPa3JUd3ljX2xiMHNGeGRNRzZnSGFYUjE3M2hhNlc4SWVDbFcycEtlTldzb0FOTC1jUEs4eFF1ZGFJWGdoSGJVSnNVN1c0VGFkM0JCbDQxNDJuYkZYdkRfTE05NjNnVmRB?oc=5",
+   "source": "MorungExpress",
+   "region": "International",
+   "published": "2026-12-22T10:52:36+00:00",
+   "needs": [
+    "health"
+   ],
+   "places": [
+    {
+     "name": "India",
+     "lon": 78.9,
+     "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
   },
   {
    "title": "India Steps Up AI Push in Cancer Diagnosis, CATCH 2.0 Offers Funding Up to ₹1 Crore",
@@ -668,10 +687,10 @@
   },
   {
    "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzVjUm05eUJ0WWxRNWktak0xaWZBdGk4bmJoaWVSZWhHRFZZVDZmWjB6czE3VDNpR2tseUpid1pfZFRoektKZ3ZudEF5RVlMWUlWeFc1akVEdWdnZm1rVkFqYmM4YUdYS0pwcm92dG9OUmpSM2trY3JlNEZ0bmhacnYzVVF0TW1CRnA3YzVBT2Z4VXNwX1dEM2Y3QjhHanpZbW9CempSWWJJYThBMEtPQWdydmJkYUxx?oc=5",
-   "source": "ABC30 Fresno",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk03NFljcTROMmZaN0hqbVhPbEN5UGhSM1hpNFU3aVBOeW50V3dKQ1Q2RzhHWWtJaHBkRmxqVDd5YzdDQXNZZWNVRDItN3FWRUstVW5qM3pleFFsTklieUVWdVpLeVhiMnMwZXp0RkYxVUt4ekRYZGtaQTIxYmVaTHNIU3BWUE5rajZ6QW9xbVZOdmg4a3dtX3J1SUgxY1lic3dVWF9wQ1VaNXpkelZ3TWk4QlFFS2ttT2dGNQ?oc=5",
+   "source": "ABC7 Bay Area",
    "region": "International",
-   "published": "2026-12-15T17:35:03+00:00",
+   "published": "2026-12-15T17:29:53+00:00",
    "needs": [
     "food"
    ],
@@ -1691,25 +1710,6 @@
    "stage": "proposed"
   },
   {
-   "title": "Nigeria deploys AI-powered agricultural intelligence system in Jigawa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkZTb3A0T1pTQTFSRFZkTEMwSTdIOHV2ZXJTaTFBYkdRaDFfdjRyU2hGNXRMRk9uT3hfdExSVndsTy0taU1pZEt0LVFrOExlQm5PYVN1dlJuaEF1XzNqYU9HcThzOXF3RGl0cU11WHBLMnR0WUZzc0xWVldybWtHazlscExOSHVVUHRtbVVod2hvaGV1X29hRHRZSy1hSGp1dDFrNk9DUGNNRllrSkdPLU5RdFgya1hFdHc?oc=5",
-   "source": "The Guardian Nigeria News",
-   "region": "International",
-   "published": "2026-11-22T08:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [
-    {
-     "name": "Nigeria",
-     "lon": 8.7,
-     "lat": 9.1,
-     "precision": "country"
-    }
-   ],
-   "stage": "pilot"
-  },
-  {
    "title": "India and Korea's non-techs may offer shelter from AI volatility: Santa Lucia AM",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE9iVjY4SHZDcGVYYm1xZWdmUkpYbE1CMDl4WFVWbndpTlBpSmFnOGZ5LUhkakVmVVdhdHhpdnVlNG1qamFyRkpjdmlIdWU0cUxveWFfeHBSSHlabkYzWXJsTERUdHNLU1ZNa1FBcTFYZF96Mm5fOHhlOUh6VnZuVFV5TjBVcEdfdUFBelJBTEV6SDU4QzIzMXRJNVRFdm5nWVM3cDk3bDBDOUo5Q0hr?oc=5",
    "source": "CNBC",
@@ -1727,6 +1727,25 @@
     }
    ],
    "stage": "proposed"
+  },
+  {
+   "title": "Nigeria deploys AI-powered agricultural intelligence system in Jigawa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkZTb3A0T1pTQTFSRFZkTEMwSTdIOHV2ZXJTaTFBYkdRaDFfdjRyU2hGNXRMRk9uT3hfdExSVndsTy0taU1pZEt0LVFrOExlQm5PYVN1dlJuaEF1XzNqYU9HcThzOXF3RGl0cU11WHBLMnR0WUZzc0xWVldybWtHazlscExOSHVVUHRtbVVod2hvaGV1X29hRHRZSy1hSGp1dDFrNk9DUGNNRllrSkdPLU5RdFgya1hFdHc?oc=5",
+   "source": "The Guardian Nigeria News",
+   "region": "International",
+   "published": "2026-11-22T08:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [
+    {
+     "name": "Nigeria",
+     "lon": 8.7,
+     "lat": 9.1,
+     "precision": "country"
+    }
+   ],
+   "stage": "pilot"
   },
   {
    "title": "How AI could change way India manages drug-resistant TB",
@@ -1924,25 +1943,6 @@
    "stage": "reported"
   },
   {
-   "title": "OPINION | Indian equities provide shelter from an AI rout but other risks haven’t disappeared",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOODI1U3BoaHJyWTRjNkFkRjVRMENtdjFyYktNZU1MS0RvZWNab3N6NGkyVkk1U1RBcldnYXN2M3Z6azlPRWZEYWlhYnlDVDNqUHBtUDREVkg2OGMzUVRrSU5CSk9NZUhMQ0gyX1ZsbEMxbWFnMks0Wi1EbVIzbFVRaUhzTXEyNmJqaWprM3Z6UUZiT2NqYzNRZEQyOXo2V01Wb19JdjhjUVBwMkNfNkdQSXR2ZTZZbVdpdjRQU2Q1dlNpaDZ3eERYdWZtcmpjZWxlUXV4Z3FR0gHbAUFVX3lxTE5PQTl6RkM2WjJTYng0UEFMT29LYUhFaU9rMkRwS1V4UVAwREpWWkpsVlplVXMzMlRvUHBjWkZ1azJ5aFAyVzQzckszdWJiX1ZJYnQwUzRYUzJzZkVDdVRTNG1WSGI1TDBZUWIzUXlKWl9EWEJ2NVlOMmZTSU81Z2RKV2piWVVSRFd2Q1lsZkhOM01BazU4T0oyYm9xRlduSG16d0F2WFoyLWFyMmltb2RQRzZNamdUeThKUm5fQXNMejJaaVdlamxUOUVRZmNWczJ0NmdwR1VNRWliOA?oc=5",
-   "source": "Moneycontrol.com",
-   "region": "International",
-   "published": "2026-11-17T08:00:00+00:00",
-   "needs": [
-    "water"
-   ],
-   "places": [
-    {
-     "name": "India",
-     "lon": 78.9,
-     "lat": 21.0,
-     "precision": "country"
-    }
-   ],
-   "stage": "critique"
-  },
-  {
    "title": "AI is rewriting the rules of work. Is India's university classroom keeping up?",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbW5ndkhSTElfS1lGMDI4LThFZ1hYMlBrcWFrRjdiSzE2dzdXdGp4R1V0M0VZWHhPdHBrUUo5UFNycDA4eVRyRC0temprRTJhVU9tX19GenhsWW9LX2FZYzFfOXpIbUljemNiR1JxVWlVMzFyRk9NTjVfM0pvTEo5Y0ZvYUlBZUN6WG84R1NhYkpSMUQxM1g1V1U3Nm9pSlBPbmFaX1Jab0hrc2JJMDZqRWFsaTZKZWdTam1FQkZ3LWJuRldMamZEVDN6SFZWTnNmVmdUUkVxODBYSHFGODVRRDEtd0NvZGJHclHSAe8BQVVfeXFMTmx1VWhzQktnMDY2c1FrV1U5cXdHcjZmMGUwdVFuTW14Rm44UkxLVkVSYTYyU2I2TEx0bVozbnFiaE54azlBSGtCWTF3MU81T0w5YzV1d0lzOHZoazJZWlZvWFJPTVZOclp1WlYtRGF1TWdaM1hGRnFZdXhlcVJBZzdwOThQYTZmVWMwNVNsMWdwdVBFWm5yREhqUFdHTFNuSnZaSjEwZ1M5RUpHVG9aUVpUbDZWQm1mcTVLckVHVkNKWjRQa1FEanF1UXo4VXFMRGxxblE1X083Z01GdFdQdm1qcDNDMFh4alIzWHRoMXM?oc=5",
    "source": "ET Education",
@@ -1960,6 +1960,25 @@
     }
    ],
    "stage": "reported"
+  },
+  {
+   "title": "OPINION | Indian equities provide shelter from an AI rout but other risks haven’t disappeared",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOODI1U3BoaHJyWTRjNkFkRjVRMENtdjFyYktNZU1MS0RvZWNab3N6NGkyVkk1U1RBcldnYXN2M3Z6azlPRWZEYWlhYnlDVDNqUHBtUDREVkg2OGMzUVRrSU5CSk9NZUhMQ0gyX1ZsbEMxbWFnMks0Wi1EbVIzbFVRaUhzTXEyNmJqaWprM3Z6UUZiT2NqYzNRZEQyOXo2V01Wb19JdjhjUVBwMkNfNkdQSXR2ZTZZbVdpdjRQU2Q1dlNpaDZ3eERYdWZtcmpjZWxlUXV4Z3FR0gHbAUFVX3lxTE5PQTl6RkM2WjJTYng0UEFMT29LYUhFaU9rMkRwS1V4UVAwREpWWkpsVlplVXMzMlRvUHBjWkZ1azJ5aFAyVzQzckszdWJiX1ZJYnQwUzRYUzJzZkVDdVRTNG1WSGI1TDBZUWIzUXlKWl9EWEJ2NVlOMmZTSU81Z2RKV2piWVVSRFd2Q1lsZkhOM01BazU4T0oyYm9xRlduSG16d0F2WFoyLWFyMmltb2RQRzZNamdUeThKUm5fQXNMejJaaVdlamxUOUVRZmNWczJ0NmdwR1VNRWliOA?oc=5",
+   "source": "Moneycontrol.com",
+   "region": "International",
+   "published": "2026-11-17T08:00:00+00:00",
+   "needs": [
+    "water"
+   ],
+   "places": [
+    {
+     "name": "India",
+     "lon": 78.9,
+     "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "critique"
   },
   {
    "title": "India launches Khushi AI chatbot to aid tuberculosis patients",
@@ -2388,25 +2407,6 @@
    "stage": "critique"
   },
   {
-   "title": "IIT Kharagpur to set up India’s first dedicated School of Physical AI",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1F0WFlWM2VhQ1BWNVllN3F2SmRZMW8wbk5YS2Z0cHRpTF9ydVdORUU5Y3lvSVplYzJwRFFjVzhwRzZlLVVvVExUdUlDSXF0Ql9YNFFMS3VwcnRyQmxRcHAtS3JHclJnZ2Y2aHFjcktPT0JVcExaa09jQ1pLck9RcUd3ckV6ZVk5YlpzdENZalJDVmxyY1hSY0o0djNtSmRNMTBkZlg0SXdhWXhEMTVpOXNn0gG3AUFVX3lxTE5tLVFublMxcW9TLUNqM284eEFISHpRckhuWEZsdDlZR1RGenIxSWJ1d2VBekU3YTlUa0RYeHZiTkZjRGpWRWVVa1JESkIxYW0xNDlKQTNZNHVqNXN2QVY4ZWVlQU5oaW94ZGhMUW9mV2JEQURvSmhlM25IcHNXWXdZZWUzYzNZOEtHM0pTWWVCNDE3aWNNWHR2WFpvUmRnRXBLdWlfSE1xem5JZmVRVXo0VjBnRkdvQQ?oc=5",
-   "source": "MillenniumPost",
-   "region": "International",
-   "published": "2026-10-28T18:27:13+00:00",
-   "needs": [
-    "education"
-   ],
-   "places": [
-    {
-     "name": "Kharagpur, India",
-     "lon": 87.325,
-     "lat": 22.3397,
-     "precision": "town"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "AgriFin seeks affordable AI tools to reach smallholder farmers",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUU9xZS01T0gxelExSVlhekhia0RiZ29xZ1NFdk9nbDFsVnE0OUVCN0g3NC00VTZJbFIwOVg3a0oxaDJfMjBBaHNZdmR6bzVEYmFuRklfWWo4MzhJT3ljTjExVjg5U3I5T0R1NUxJaFhkZ1ZPcThzTmZ6V0J3WXlXclJ1bHlDWUZlRXUweFBCMnJ5dldjQVlrSQ?oc=5",
    "source": "Kenya News Agency",
@@ -2500,9 +2500,9 @@
    "stage": "reported"
   },
   {
-   "title": "IIT Kharagpur to Build India’s First Physical AI School: What Makes It Different?",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGFYMHhGS0hHN0hVN0ljXy1uamktZjlHU0o0TFl4VUROR0hycmJaNHg2a1pPbVN2TXlRQTR4eGF3R2xTbWpXZUlKTXdkNC1xMi1NUXlnb3UyNHpfSXVMaklfVWNEZlM1bE5FOGFZRmhzdTBqMkE0VHJvdDRkV294REVOZDVXdk9hVEN2SkxPc1ByREpIM1E?oc=5",
-   "source": "APAC Media",
+   "title": "IIT-Kharagpur inks deal with alumni to set up India’s first Physical AI school",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWY5R0liRmNTdVh1ZG5GQzlneVd1eTkwcFM4em1nOEk5M2xvVEhMcHJ4R09YY1pJdjNHVDNrb0JfaXpsaTRVUHdMQzh0Ty1LQm0xUWI1a1J2Zmd3eEJlZm9oVkdaQ2l2bHFQdjZhTTBiekFDV0NoZlc3eU1mdm9HMkQyX2h1MlZUeHAyRGNpQzM1emI2bWpRTUZ1aEZvc3NHNkNvVW5wdHFDQVNHbFRQckNnLXdPRUwteFpZSG9pYl9vOFlkRW1jU1AyNExEWVRWSW1WTXp3bEpzLUHSAeABQVVfeXFMT1F0NlBiUHQ0MmUzZkRGU2s1QzlHT1FOWFgwRmRrOTd4T1EzUEtlcVAyTlluUGo3RnFlSlMxZGdzazdFWkc3ZG95SFhlemZsWG5lendLYnVWSkJWNFBmdWRfcEIxbWJhdVFDbWFFcGkwTzY0RXRKZ2hRaXQzNGtRRXVsWXlobmZwcjhhcnVxc1lkVG9WTXFjcWZZMjY1a1Ytb0l5b01uNjBFLWFoalc3OEQ2dWZZMi1fVV9jT3R3MGpUZUg4eFJObG5hblkycjh4VGJKbWdCQ2F6UzFnQU53eGo?oc=5",
+   "source": "The Times of India",
    "region": "International",
    "published": "2026-10-27T07:00:00+00:00",
    "needs": [
@@ -2519,9 +2519,9 @@
    "stage": "reported"
   },
   {
-   "title": "IIT-Kharagpur inks deal with alumni to set up India’s first Physical AI school",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWY5R0liRmNTdVh1ZG5GQzlneVd1eTkwcFM4em1nOEk5M2xvVEhMcHJ4R09YY1pJdjNHVDNrb0JfaXpsaTRVUHdMQzh0Ty1LQm0xUWI1a1J2Zmd3eEJlZm9oVkdaQ2l2bHFQdjZhTTBiekFDV0NoZlc3eU1mdm9HMkQyX2h1MlZUeHAyRGNpQzM1emI2bWpRTUZ1aEZvc3NHNkNvVW5wdHFDQVNHbFRQckNnLXdPRUwteFpZSG9pYl9vOFlkRW1jU1AyNExEWVRWSW1WTXp3bEpzLUHSAeABQVVfeXFMT1F0NlBiUHQ0MmUzZkRGU2s1QzlHT1FOWFgwRmRrOTd4T1EzUEtlcVAyTlluUGo3RnFlSlMxZGdzazdFWkc3ZG95SFhlemZsWG5lendLYnVWSkJWNFBmdWRfcEIxbWJhdVFDbWFFcGkwTzY0RXRKZ2hRaXQzNGtRRXVsWXlobmZwcjhhcnVxc1lkVG9WTXFjcWZZMjY1a1Ytb0l5b01uNjBFLWFoalc3OEQ2dWZZMi1fVV9jT3R3MGpUZUg4eFJObG5hblkycjh4VGJKbWdCQ2F6UzFnQU53eGo?oc=5",
-   "source": "The Times of India",
+   "title": "IIT Kharagpur to Build India’s First Physical AI School: What Makes It Different?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGFYMHhGS0hHN0hVN0ljXy1uamktZjlHU0o0TFl4VUROR0hycmJaNHg2a1pPbVN2TXlRQTR4eGF3R2xTbWpXZUlKTXdkNC1xMi1NUXlnb3UyNHpfSXVMaklfVWNEZlM1bE5FOGFZRmhzdTBqMkE0VHJvdDRkV294REVOZDVXdk9hVEN2SkxPc1ByREpIM1E?oc=5",
+   "source": "APAC Media",
    "region": "International",
    "published": "2026-10-27T07:00:00+00:00",
    "needs": [
@@ -2629,6 +2629,25 @@
    "title": "IIT Kharagpur to set up India's first dedicated academic school focused on Physical AI",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUFPMFQ4Mm9KUTlQZWRua2hodkdnNmVoR21ibElhRkJNbkF6MVVXTHFKeUd5eHpPWEpHdUhFcFNCNzlFcEZWc2Fib25RMUJoZ1Y0bFNvTmNhZlZmeXhUdzFfcmF5cHMyMG5hVkhtUVJxQ1FpWklxRVhBcmlwZDNOUzB2LTcxb3RWa0J1ZFMyLWlZeFNlZmZrRnY2cGFocUJtaGZrWl9tNnJ1MVZ2VGdFUzNFOU5TWUp2b1Y3YjlNT3o4MWhQTVVKOUR0TGc5cjJMN1lBMW5SOEXSAd4BQVVfeXFMTzYxdzNFV2J3S2VWNVJTVTRCV2pXYUVRN1IyYlJ0VktxT1ViaDY1MVdJQmplQURLMm9KcWhaSGNIUks4Mm0yd2x3akVBaHY3WGNPUW9KXzJERVlfamJMY2RneXpaSFNrRDhIY1NpMnZ1Tk1pb1dqYkpDZXpiVURoYjdzODFwUHlPaGRYYTctbFlucnZWWlpOaTZwV200ZG10c3RSaU56OHRiVTdYQmRNV0R2ZEJaSzkxNlVCZVVPSV9JRWo1bE5wbExSaFJsLUtBUlYzdm9XZHZCUlJWQl9R?oc=5",
    "source": "Telegraph India",
+   "region": "International",
+   "published": "2026-10-26T07:00:00+00:00",
+   "needs": [
+    "education"
+   ],
+   "places": [
+    {
+     "name": "Kharagpur, India",
+     "lon": 87.325,
+     "lat": 22.3397,
+     "precision": "town"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
+   "title": "IIT-Kharagpur to set up India's first dedicated school of Physical AI",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcktVSWdqWW5JV0NwREFLNlhFdEthYldtLThtbmNNalNMWWRPTExPa2h5dTVZR3VHQUVjZVpKc1BuZWVkZlhBLXB0YVNwX3pmWXBwZXMxNWc4LVpMUTFuMk41NU1JU2ZBeEp6S09jSFZwbDB4c1A0X1ZWX2dkcUhsbVFkS0YxbXdoaEFIUEN1NDhuYV9Va050SDZ0TEtwM2Y3STdyM0Vmb205MFZoNk5ZSUdrY2N1SWY3UU1xbFlyODJ0cTJkdVVpWlZTeVNEM0JEZEtiLdIB2gFBVV95cUxPYnMxN0hnMXVlY2stSDRHSjRaT1A4WFZoOG5XTms0WjU2UTFUeGF2TTlYSDJCNGhzQTdySDlrSEZjeTliQmVrTE1oV3Q4Z0RJd3c0N21ia0NMc21OZ3RSdXdraW0tUENQVk02LUFwNUowa3F0b0g1WWRFYUREMkpFeVpvMFNsRC1veWlEWXQwOVVMNzhBYW5ldFNtQld0VXIycDBPWkZWMG9hbzRwNHQ5bmxBWFkxdGFGb1FQdE5YM3BfTENnMmczY2ZtTE5mTVpOZVVsX0ZFQUx3dw?oc=5",
+   "source": "Business Standard",
    "region": "International",
    "published": "2026-10-26T07:00:00+00:00",
    "needs": [
@@ -2897,8 +2916,8 @@
   },
   {
    "title": "New lawsuits: OpenAI's 'insatiable hunger to win AI race' led to people getting hurt",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMm9SMUtDbVVSMnFKVW8tY25NTkpWblhVQ2E3Z3hSYi03bkxfRFZKelZ2VHpfejlhOFNUR251bTlXbTVCQ3puR1NMLW9tZWN6cDNBMlhyNmtWS3FpQlNwWE1fSzBpYWFrVHBOQW81V3Y5VXVkeXpVMGVETTRIdVhweE5hXzVZYXVUU0J6M2Vqb3pmaW56ZksyZmZCQ2x0RHcwUXJFcXZSa3NaeER5d0E3aGgtUHl1MGJjZkVYcmhvZVc4UGxfbnF5N0w3YS1vLVZKaFlpb2hHSVh1bmlTekE2VGZFTXUtN3BjQjE5T3d3?oc=5",
-   "source": "The National News Desk",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTXJCRDRNbHBUYWtEdW85aTc4Y0laTXZKUlhFM2NrRUNCRVNKWE92Z2doRUhWcFBrOFBZUzdmMXVIS05lUlFXZ1VIYWVGeHQ4VEpPRVVaazQxdmN3Rk1weDc2dDRoRlFOTDlIVjVjamRkUmYzTGN6WjBwSXpVLTN1Z3dwVmREdjRJQmxHWjFNdy1lZkUwNkFjYzJKU1hhWTlUTEhNanJhd3QyTkhTT2NkMDNTend1T0hpVzFxTnJCMVRBTWZCUF9IWmJCVGtLbDRIeGhPNEZ4NExsZUtoMWlLODYxRkdpdmdBU1c1NkFPb080UkU?oc=5",
+   "source": "WBFF",
    "region": "International",
    "published": "2026-10-15T07:00:00+00:00",
    "needs": [
@@ -2908,13 +2927,13 @@
    "stage": "reported"
   },
   {
-   "title": "Google Brings AI-Powered Crop Research & Business Tools To India",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX29KcEFIdnBObXFTNldPTWRzdnhnSXVPWHBKaDdZSDRRcW5saC1nRUVvNzg1MzlaNE5hQTdHbU83cG5kSDB4T1pxTC16emZkUzdhWWxZTUxNc3RSWWZQOW1ZY1g3M1pBQ0MxcUMxeHNhWl9SWVg3dUhXYlhDWGFxTkpKRC1xeF9xcHdydksxNEhPQlJBcDloRE5wY2x0aGtDZWc?oc=5",
-   "source": "Analytics India Magazine",
+   "title": "Google expands free AI training for teachers nationwide; deepens educational and research ties in India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZENocnNhZzUzODlvVElSUVFyeWVsUEZCc2dHek0xZnhOZDJLeTNpWVhZX2pWR3p6Wl9lbzFicHVyZkNsYWhPVnJGaGh0RUJrSkRTaS0xZm5kT1ZiblhCYmV1WEdGaFNjLTVsTGZDUUh1aVJ2ajRGU3RVajJaX2xPRlpldkRXRkV5ck9hY3NUai1PamtaSmJEd1hQamloejZFOXhwekk5Z2JxZ2FKOE9OOGNzdVBoWkpWZ0wtTDZfN2NYLWJrQnZQV0VHaGtGamRoR0lMLXNUNEJSbmU5b1BCQTdQSmxkUExXTnRnZHExSnJ4dndKbkpV0gH8AUFVX3lxTE9BNXNDazVSMjZTb1ZuR0Z5WHVUdHhZa2NOZEYtMEctc2VmYjBLRVhfTFBmcmhSOHVxQXJGWmtOc0pRYVZBQmNSR05wTktiWEtfemFISERrWWc5ZmRCWFVrRHNJSzBUWGw2UUdWUXRuSC01RDVZS3ZJU3p4X3NnZXN6cF80Qm11VW1EZHg2NW45VWxBUnFZRWNDWFdnakRkajY1NWNkNUlYdTMxa2dZWVBPZ1F0ZWgtTWh6SDVmSEdraFByZ3U1V3VGRFBJQ1FDSF9RWW0xV0xsendkY1MyczJwQko5QnN6RzFkdGxzTzJfUC1tbVV3dnQ2WVBGMw?oc=5",
+   "source": "Education Times",
    "region": "International",
    "published": "2026-10-15T07:00:00+00:00",
    "needs": [
-    "food"
+    "education"
    ],
    "places": [
     {
@@ -2927,13 +2946,13 @@
    "stage": "reported"
   },
   {
-   "title": "Google expands free AI training for teachers nationwide; deepens educational and research ties in India",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZENocnNhZzUzODlvVElSUVFyeWVsUEZCc2dHek0xZnhOZDJLeTNpWVhZX2pWR3p6Wl9lbzFicHVyZkNsYWhPVnJGaGh0RUJrSkRTaS0xZm5kT1ZiblhCYmV1WEdGaFNjLTVsTGZDUUh1aVJ2ajRGU3RVajJaX2xPRlpldkRXRkV5ck9hY3NUai1PamtaSmJEd1hQamloejZFOXhwekk5Z2JxZ2FKOE9OOGNzdVBoWkpWZ0wtTDZfN2NYLWJrQnZQV0VHaGtGamRoR0lMLXNUNEJSbmU5b1BCQTdQSmxkUExXTnRnZHExSnJ4dndKbkpV0gH8AUFVX3lxTE9BNXNDazVSMjZTb1ZuR0Z5WHVUdHhZa2NOZEYtMEctc2VmYjBLRVhfTFBmcmhSOHVxQXJGWmtOc0pRYVZBQmNSR05wTktiWEtfemFISERrWWc5ZmRCWFVrRHNJSzBUWGw2UUdWUXRuSC01RDVZS3ZJU3p4X3NnZXN6cF80Qm11VW1EZHg2NW45VWxBUnFZRWNDWFdnakRkajY1NWNkNUlYdTMxa2dZWVBPZ1F0ZWgtTWh6SDVmSEdraFByZ3U1V3VGRFBJQ1FDSF9RWW0xV0xsendkY1MyczJwQko5QnN6RzFkdGxzTzJfUC1tbVV3dnQ2WVBGMw?oc=5",
-   "source": "Education Times",
+   "title": "Google Brings AI-Powered Crop Research & Business Tools To India",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX29KcEFIdnBObXFTNldPTWRzdnhnSXVPWHBKaDdZSDRRcW5saC1nRUVvNzg1MzlaNE5hQTdHbU83cG5kSDB4T1pxTC16emZkUzdhWWxZTUxNc3RSWWZQOW1ZY1g3M1pBQ0MxcUMxeHNhWl9SWVg3dUhXYlhDWGFxTkpKRC1xeF9xcHdydksxNEhPQlJBcDloRE5wY2x0aGtDZWc?oc=5",
+   "source": "Analytics India Magazine",
    "region": "International",
    "published": "2026-10-15T07:00:00+00:00",
    "needs": [
-    "education"
+    "food"
    ],
    "places": [
     {
@@ -3313,25 +3332,6 @@
    "stage": "reported"
   },
   {
-   "title": "How AI's memory hunger is creeping into India's inflation and import bill",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWhIdk5Eb1lxMjBTNGh2OE4zM2t2Z2R1YVpRb2xsTFA1bHhoNkotVlJVY1VSamRRN2QwSndMZUNFd0ZySTJncl92bkhMQjFmeVh5bEthVjVvVzR3a0NrTlc1YTBRSTVhQ2VzSlYwaHU1WnV5cVZKVHZSX2NmektiaUtrdk93M21maEYwcUdfWGRwR3JJb1dRUHh0QkktMWc0aWw2aFJjaE1sSHdIZ2hDbFNOSkxtU0NBZFduYUhZNWVXYVZiRTVMeml3?oc=5",
-   "source": "TradingView",
-   "region": "International",
-   "published": "2026-09-29T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [
-    {
-     "name": "India",
-     "lon": 78.9,
-     "lat": 21.0,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "AI tool for mapping smallholder crops proves itself in Senegal",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzFoOHJDcnV1V3NHazFESDROSVlWdjVsTkgwcXpwbFFMaTVzdTE1UDZLbDU1YjdjSk5aWUx0dWlfVlphaEFzT1BwVkVXUEw3U3A2bzVWeEw5cmhveHJseDloZHoxRV9iWTNvTlYwOVQtcnprR2g1YnFXS3FNWE1NSHU3Z2hNLWtxQmlLcG9RS3cxS2laTEpONmlQWUktc1E?oc=5",
    "source": "University of Cambridge",
@@ -3359,6 +3359,25 @@
    "needs": [
     "food",
     "water"
+   ],
+   "places": [
+    {
+     "name": "India",
+     "lon": 78.9,
+     "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
+   "title": "How AI's memory hunger is creeping into India's inflation and import bill",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWhIdk5Eb1lxMjBTNGh2OE4zM2t2Z2R1YVpRb2xsTFA1bHhoNkotVlJVY1VSamRRN2QwSndMZUNFd0ZySTJncl92bkhMQjFmeVh5bEthVjVvVzR3a0NrTlc1YTBRSTVhQ2VzSlYwaHU1WnV5cVZKVHZSX2NmektiaUtrdk93M21maEYwcUdfWGRwR3JJb1dRUHh0QkktMWc0aWw2aFJjaE1sSHdIZ2hDbFNOSkxtU0NBZFduYUhZNWVXYVZiRTVMeml3?oc=5",
+   "source": "TradingView",
+   "region": "International",
+   "published": "2026-09-29T07:00:00+00:00",
+   "needs": [
+    "food"
    ],
    "places": [
     {
@@ -3421,18 +3440,6 @@
    "stage": "reported"
   },
   {
-   "title": "MTN, Gates Foundation launch AI maternal health platform",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcFlvU0lCN1pCLUF1OWtobmZqNHc1WVNKWUtQS1pkaG9DU0dCdFJHM1Y4UkZpdDFrUUpoU0FBUHhra2t6VEJsb2dzbjZ0cUFJMU95dnpmdDBxZ09BUHktdEFBQW1ROVRqWTR2TDlIN3BHamVNVkd0b180UktMOGFzTTdRT1ZMMzRPVjZtLVhobVduVWtWZWFv?oc=5",
-   "source": "Extensia-LTD",
-   "region": "International",
-   "published": "2026-09-24T07:00:00+00:00",
-   "needs": [
-    "health"
-   ],
-   "places": [],
-   "stage": "pilot"
-  },
-  {
    "title": "\"MTN, Gates Foundation launch $25m AI maternal health platform for 500,000 Nigerian women\"",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZGo4OHNCd2JsVTNVRXJzRmpFWm1yTVNnb3Jiczl2OU1ONk1qMnhFekdQbFBLSlpPNEdFelhmS3RUcC1xTmFmNHNCWTEyLVhKeGt2dmxIQjhiejRxa3BTV2pSajR4LUV3bU9uc0NlWTBtWXhNTXM1WHZxRGlsZ3c?oc=5",
    "source": "Technext24.com",
@@ -3449,6 +3456,18 @@
      "precision": "country"
     }
    ],
+   "stage": "pilot"
+  },
+  {
+   "title": "MTN, Gates Foundation launch AI maternal health platform",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTg4R1NrWWpSbjVDcDBpbjJLdU9xcUoxZHNVMk0ySmVGYkJPb21JbnMzV3pTcnZuSGFhODU1REtNWG9WSURmdGtaRHpsb0p0V2wtOGFmMTFKNU1qLUZpeUZnaVlndEV6SG50N0k1bzhaeXNvdkxkWGJ1NHlsVXZkeHRubkp4TzIycFVPTlZVeVNzT3hVcDZST2hSVVhXNVFzTk5V?oc=5",
+   "source": "ITWeb Africa",
+   "region": "International",
+   "published": "2026-09-23T07:00:00+00:00",
+   "needs": [
+    "health"
+   ],
+   "places": [],
    "stage": "pilot"
   },
   {
@@ -4744,18 +4763,6 @@
    "stage": "reported"
   },
   {
-   "title": "AI’s hunger for power sparks US private gas plant boom",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0ZRLTJONWxlSjVvMlZNenNVaFFwMTRHZjBSdWp1YV9GMG5iN1NWaTk0U0dPc0tubGkyUjIySl8ycURrLS1MLTdoV21GYjctYS03VjQ5Rm5ETDBrX2VQY1Y3MlBuMFhBdFpVV2RPNHljSy11bHY2dFV0QXEtN0wxRUNBeFdPSU5Lbmx0RHhvdU56SDNRUWNBLQ?oc=5",
-   "source": "Digital Journal",
-   "region": "International",
-   "published": "2026-08-10T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
-   "stage": "reported"
-  },
-  {
    "title": "Agriculture to health, India reaps AI gains: World Bank",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFprNHlVLUJqZ0FGWF82SFJGSkl0bHBwamI1UHprQnFNcTN6M0VER0Nma1NObFVYeHQ5aWlNT1RlNTUzd1AxTDRxSkU3OVZZazJDNDI3ZXJJT1VvRkV5TUFncXRCZm1LUE5sV2ZzeFdEYXl4ZHAyZFRTWmpERUdkUVJmREhVbWhGOU5iRzQ0M1dkMlh4WU9vODVuWWRhcnpjb0N4Nl9vT3poY2J3eEFLVGFfTGHSAboBQVVfeXFMTXFta01FY3IxVDBuOGdlSGM5Q0hWQTA4WHZzYkh0Z0JfWW9HSFJ3UVVUOG8yYmI0c2hYaXAzNG5zNTdWU2FoTktTUUI1NllyeVB1eC11d3hBMm5QZHh5R1lGN05tQ1g0TUhHakpQVTZ6VW9zZTc0SmdMQkQ2ckItMlczQXY5R3VFZXBxUy1oS2JvRThGb0I3S1M5ODItbWRQOEpVQzdtWEtCNW1NUGhGeElEM3dRaktNZXZR?oc=5",
    "source": "bfsi.economictimes.indiatimes.com",
@@ -4772,6 +4779,18 @@
      "precision": "country"
     }
    ],
+   "stage": "reported"
+  },
+  {
+   "title": "AI’s hunger for power sparks US private gas plant boom",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0ZRLTJONWxlSjVvMlZNenNVaFFwMTRHZjBSdWp1YV9GMG5iN1NWaTk0U0dPc0tubGkyUjIySl8ycURrLS1MLTdoV21GYjctYS03VjQ5Rm5ETDBrX2VQY1Y3MlBuMFhBdFpVV2RPNHljSy11bHY2dFV0QXEtN0wxRUNBeFdPSU5Lbmx0RHhvdU56SDNRUWNBLQ?oc=5",
+   "source": "Digital Journal",
+   "region": "International",
+   "published": "2026-08-10T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
    "stage": "reported"
   },
   {
@@ -6119,25 +6138,6 @@
    "stage": "proposed"
   },
   {
-   "title": "Signals from the Field #2: No campus, no classroom: Afghanistan's first AI cohort",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmtBMGlDeG5obDNrckMzbHItdzdzRUVqcWNvTXJRNjFLSkJ4R3d1ZU1zUjFTYmNxR2ZzUzNMZkJvOXBwa1Q2TVJVMEZrNjEzWUtPV0R3R1FPUDByVGVDbzFSc1FuNnVMVl9IMHF6eWE3bUdpYmNWTkRnYU1TTkZCQVAwWjhyRm1QX21PV2gzQVhsX2h2TEJ0RHEyT2pOaUlwREJ4TVJMbi1QZnVVSWttQWo0YUhESGs?oc=5",
-   "source": "United Nations Development Programme",
-   "region": "International",
-   "published": "2026-06-18T07:00:00+00:00",
-   "needs": [
-    "education"
-   ],
-   "places": [
-    {
-     "name": "Afghanistan",
-     "lon": 66.0,
-     "lat": 33.9,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "Syngenta joins India's Annam.AI agriculture initiative",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONHZMS2wtZjB4a09zSWJXZFZqSkJybGxwWkpRSldxb056SmY1WTZlSlhpaHRMOE5wS2FLdm1nTnBtb2hxOEpzeENmX2JxUE9Ec050bkVVLXBoelluUHZZWjJjWDVGV0VDSU00ZEp2aFE1LVU1ZUxKa3RHUGRvcHFyeUVfbEFHLVl2c1ZPR1JUUHJBamZEZ0JUbVlaWTFtYXM?oc=5",
    "source": "Hortidaily",
@@ -6151,6 +6151,25 @@
      "name": "India",
      "lon": 78.9,
      "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
+   "title": "Signals from the Field #2: No campus, no classroom: Afghanistan's first AI cohort",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmtBMGlDeG5obDNrckMzbHItdzdzRUVqcWNvTXJRNjFLSkJ4R3d1ZU1zUjFTYmNxR2ZzUzNMZkJvOXBwa1Q2TVJVMEZrNjEzWUtPV0R3R1FPUDByVGVDbzFSc1FuNnVMVl9IMHF6eWE3bUdpYmNWTkRnYU1TTkZCQVAwWjhyRm1QX21PV2gzQVhsX2h2TEJ0RHEyT2pOaUlwREJ4TVJMbi1QZnVVSWttQWo0YUhESGs?oc=5",
+   "source": "United Nations Development Programme",
+   "region": "International",
+   "published": "2026-06-18T07:00:00+00:00",
+   "needs": [
+    "education"
+   ],
+   "places": [
+    {
+     "name": "Afghanistan",
+     "lon": 66.0,
+     "lat": 33.9,
      "precision": "country"
     }
    ],
@@ -6779,25 +6798,6 @@
    "stage": "pilot"
   },
   {
-   "title": "Eros Wellness Launches India’s First Sovereign AI-Powered Preventive Primary Healthcare Clinic in Gandhinagar",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTXRRMm91SXFNRFBOakdnMmFGVVk2dUVsWndoNnROckFRTUlwOEt4T3pNY0xqVF9mV1FkUTlvdnVfaE5GaFFzSjhZTHVUZ3Rpd2VWV3N1by01MkVMcnFNRkdTaUJ6alFZUktKeFkzQmpWNmRLMUNSU3N4UXpnVC1Gd3VpcS03cm9odU5hanZ2VmJFS0hGT0VyU0hoeUFlbzFQWjNkQjhfTDRvaXE4WHI5UEFIdFQtMVFzUmg4VHp2cV9xUUZkQ3JvY2lLdjF6bWVnejdBT0hvbGhYRERFOXc3QlRDY0NHcmNmQTZLSg?oc=5",
-   "source": "EIN Presswire",
-   "region": "International",
-   "published": "2026-05-01T07:00:00+00:00",
-   "needs": [
-    "health"
-   ],
-   "places": [
-    {
-     "name": "Gandhinagar, India",
-     "lon": 72.6833,
-     "lat": 23.2167,
-     "precision": "town"
-    }
-   ],
-   "stage": "pilot"
-  },
-  {
    "title": "OpenAI taps WPL, regional creators and farmers to mainstream AI in India: Sheeladitya Mohanty",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUEdzNHRFNk5Rbmt1MnIxbmZSVVZpTFNNQlA4RnNxcGs5MUc5NExCNXUtZl96RHF2V2YyQ0JmMTY4anRHUk43Y2lyRi1WM18zdUlUTnVNaklpbVpXS1h5RVlvb2ZFVXNQTWJJdlVQOExLMFR0eVRRYXh3NXBLT3R2eWNwZE9qWExRVVNvZVZLRnF6Nm9QNnZuc0tYRG8zOFNRWlJ3SE5kUGo2TkU1d2p5aV9QYzdzb2tJMmZlLUdFNjPSAcYBQVVfeXFMT054R1hYR0NBTlVVdnlQbEdKYVNZWUY0dzRrMHdjUTc5R1FtamFkQ01pejk5R2tzOFI0ejI1eE9XT0REVUtQc0dQUjZfUFVlWTRycXFsYlRPaHVJTFA3S1hiOUdCN1NPTWRFQmYyalBzNTZkSnZOZlpwdmd6aUQ3TXBPcTg3bVZLX0t1akxHemhNYWhvR0N3U0J3RFFQbXlSaUtoV0NkUTB1dGRVRUZaZUlkLXpvdEYzdjFqaDRzX1EyM1NackxR?oc=5",
    "source": "Storyboard18",
@@ -6815,6 +6815,25 @@
     }
    ],
    "stage": "reported"
+  },
+  {
+   "title": "Eros Wellness Launches India’s First Sovereign AI-Powered Preventive Primary Healthcare Clinic in Gandhinagar",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTXRRMm91SXFNRFBOakdnMmFGVVk2dUVsWndoNnROckFRTUlwOEt4T3pNY0xqVF9mV1FkUTlvdnVfaE5GaFFzSjhZTHVUZ3Rpd2VWV3N1by01MkVMcnFNRkdTaUJ6alFZUktKeFkzQmpWNmRLMUNSU3N4UXpnVC1Gd3VpcS03cm9odU5hanZ2VmJFS0hGT0VyU0hoeUFlbzFQWjNkQjhfTDRvaXE4WHI5UEFIdFQtMVFzUmg4VHp2cV9xUUZkQ3JvY2lLdjF6bWVnejdBT0hvbGhYRERFOXc3QlRDY0NHcmNmQTZLSg?oc=5",
+   "source": "EIN Presswire",
+   "region": "International",
+   "published": "2026-05-01T07:00:00+00:00",
+   "needs": [
+    "health"
+   ],
+   "places": [
+    {
+     "name": "Gandhinagar, India",
+     "lon": 72.6833,
+     "lat": 23.2167,
+     "precision": "town"
+    }
+   ],
+   "stage": "pilot"
   },
   {
    "title": "The US rubber famine, demographics, and AI",
@@ -7162,18 +7181,6 @@
    "stage": "reported"
   },
   {
-   "title": "Joseph Stiglitz warns AI’s hunger for internet comments could degrade our ‘information ecosystem’",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWxOTnNPRFI4dXpzWXl3VDAycy0yeVhBSEdPOXRpU3p2bm1sMFN1WG4xcDI5MjlVeUdvcmxzRTA3aGY5LTF2UUpLZmlxVjZRTXVqMjJ2a2xpTndxTm93R3p0SnBCUjJ1cy11XzM2VER1UmM2UEF1NWZmSGdTekV4NXhyZzRQVnJHX1JnWUZySnpvS0dqOTFHUHlnZDZkcTF4UzdZdkhURDJ6SWRFNGc?oc=5",
-   "source": "Fortune",
-   "region": "International",
-   "published": "2026-03-09T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
-   "stage": "critique"
-  },
-  {
    "title": "Digital technologies and AI can strengthen agricultural systems and improve climate resilience for smallholder farmers",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzlJbWRVUmg0U0FmbkItNTRTTmdMY1lMT3hpclIwY0tmdFpBaGIxYmNsQmtjR3ViUnJBSy1Kd3d6YTNYRF9GaEZ3UVd3UExheGVNNV9ISzV2WDdCRDJXLUM0YS1JdmJ4OVlFb3hPUGpWaGVOaTBUTDU5SF83eU9HajdHSDYxSVpTRHkyeUtRVnRON2tVT01CVTlNaDducGozQ1AxX29LaENGZXdSS2w0?oc=5",
    "source": "UNU | United Nations University",
@@ -7184,6 +7191,18 @@
    ],
    "places": [],
    "stage": "reported"
+  },
+  {
+   "title": "Joseph Stiglitz warns AI’s hunger for internet comments could degrade our ‘information ecosystem’",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWxOTnNPRFI4dXpzWXl3VDAycy0yeVhBSEdPOXRpU3p2bm1sMFN1WG4xcDI5MjlVeUdvcmxzRTA3aGY5LTF2UUpLZmlxVjZRTXVqMjJ2a2xpTndxTm93R3p0SnBCUjJ1cy11XzM2VER1UmM2UEF1NWZmSGdTekV4NXhyZzRQVnJHX1JnWUZySnpvS0dqOTFHUHlnZDZkcTF4UzdZdkhURDJ6SWRFNGc?oc=5",
+   "source": "Fortune",
+   "region": "International",
+   "published": "2026-03-09T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "critique"
   },
   {
    "title": "Big tech ‘leave poor farmers sidelined’ in AI revolution",
@@ -7493,13 +7512,13 @@
    "stage": "reported"
   },
   {
-   "title": "AI walks into a crowded clinic. Can it keep up with India’s doctors?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPazFvaVhwQWREb2txcTJPdWJ3QVJON2NYUGNRTmZSWWZ3Rmhtc1FRLTkzQzVlM2pmR3k2UGxINXhzYm1TRVpZZUVBU1BzMEhWYnI0aHRJTnBwd0ZmVGJfU3AyUFZoc0tWMmxtZU85T3pEWGRBaXdIOFgwZWJYNThYRlRxX2d6ekJWQmRXQnFFU21oTUw0VnU0?oc=5",
-   "source": "The Ken",
+   "title": "How Can AI in Agriculture Drive Crop Diversification in India?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm9USDBjNVZweVhYNVdoVHgzbk9tU0F4VjkzNG1CMTl5aXV3MHFDLXYzUk5LWFljYl9GNzUyaHFOUC1EYnREWlh3Wk9tT20tYVEwZkRFbllMdW05eFV0dXhobDg5WmxkQkR2VHNuTGM5VGRBMFdFbmNvRm5GTzBldnJ1VlVORTJIZVlPRjg0dXVBaG5jNFhUY19B?oc=5",
+   "source": "CEEW",
    "region": "International",
    "published": "2026-02-17T08:00:00+00:00",
    "needs": [
-    "health"
+    "food"
    ],
    "places": [
     {
@@ -7512,13 +7531,13 @@
    "stage": "reported"
   },
   {
-   "title": "How Can AI in Agriculture Drive Crop Diversification in India?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm9USDBjNVZweVhYNVdoVHgzbk9tU0F4VjkzNG1CMTl5aXV3MHFDLXYzUk5LWFljYl9GNzUyaHFOUC1EYnREWlh3Wk9tT20tYVEwZkRFbllMdW05eFV0dXhobDg5WmxkQkR2VHNuTGM5VGRBMFdFbmNvRm5GTzBldnJ1VlVORTJIZVlPRjg0dXVBaG5jNFhUY19B?oc=5",
-   "source": "CEEW",
+   "title": "AI walks into a crowded clinic. Can it keep up with India’s doctors?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPazFvaVhwQWREb2txcTJPdWJ3QVJON2NYUGNRTmZSWWZ3Rmhtc1FRLTkzQzVlM2pmR3k2UGxINXhzYm1TRVpZZUVBU1BzMEhWYnI0aHRJTnBwd0ZmVGJfU3AyUFZoc0tWMmxtZU85T3pEWGRBaXdIOFgwZWJYNThYRlRxX2d6ekJWQmRXQnFFU21oTUw0VnU0?oc=5",
+   "source": "The Ken",
    "region": "International",
    "published": "2026-02-17T08:00:00+00:00",
    "needs": [
-    "food"
+    "health"
    ],
    "places": [
     {
