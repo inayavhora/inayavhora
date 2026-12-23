@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T17:22:09+00:00",
- "sources_reached": 15,
+ "updated": "2026-12-23T23:00:08+00:00",
+ "sources_reached": 13,
  "sources": [
   {
    "name": "The Guardian",
@@ -18,7 +18,7 @@
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 0
+   "ai_stories": 1
   },
   {
    "name": "DW",
@@ -42,13 +42,13 @@
    "name": "The New York Times",
    "set": "General",
    "ok": true,
-   "ai_stories": 6
+   "ai_stories": 7
   },
   {
    "name": "NPR",
    "set": "General",
    "ok": true,
-   "ai_stories": 7
+   "ai_stories": 6
   },
   {
    "name": "MIT Technology Review",
@@ -84,7 +84,7 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 93
+   "ai_stories": 96
   },
   {
    "name": "Specialist sites (2)",
@@ -102,7 +102,7 @@
    "name": "Google News: farmers",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 89
+   "ai_stories": 84
   },
   {
    "name": "Google News: health",
@@ -114,19 +114,19 @@
    "name": "Google News: water",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 65
+   "ai_stories": 66
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 89
+   "ai_stories": 87
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 84
+   "ai_stories": 82
   },
   {
    "name": "Dezeen: data centres",
@@ -174,7 +174,7 @@
    "name": "Google News: architecture",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 93
   },
   {
    "name": "DatacenterDynamics",
@@ -186,40 +186,58 @@
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 53
+   "stories": 52
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 92
   },
   {
    "name": "Google News: Asia",
    "set": "Data centres",
    "ok": true,
-   "stories": 95
+   "stories": 93
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 59
+   "stories": 60
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
-   "ok": true,
-   "stories": 45
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
-   "ok": true,
-   "stories": 97
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "title": "Digital Realty Strengthens Nigeria’s Digital Sovereignty Drive, Welcomes CBN, NITDA, and NIBSS to Its Data Centre",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TWlljaWVaWkVjUmF2ZjZ5M2RhYWllbmUzNmI5aVZ1STdWUUtldUtIa0d0SEtzc3VrU1ZiRnF5bjd1aE1HSWdQQmhGMjh6T2JLOGF0Wmp5alRweDEzb0dtNDVyRERoSDMzRGRCbEY3TXF2WERpS2ctUjF0ODNudw?oc=5",
+   "source": "Tech Build Africa",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-23T18:43:10+00:00",
+   "places": []
+  },
+  {
+   "title": "Malaysia reviews power demand from data centre projects",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUXl6V1hQdi1MeTV6azhROFB1X255ZEZMajRlQ3R3NXA2WkFiWm1IZWt4MFE1RUFJTkpuREE4Tk5VS2lCT1cwMlRhRmdqelhNeGVXVmwxT1dIT2c2ckxHLXVLSkJFNXRyMlhLTlNUNWRzZw?oc=5",
+   "source": "Digital Watch Observatory",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-23T18:21:32+00:00",
+   "places": []
+  },
   {
    "title": "$13 billion data center campus proposed in St. Joseph County",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWtLYXd3VHc2cW0wc3lkeDlpUU05TmN0ZzFkdDk4NEFacGZKY1AtZU42MGFJRjZmRFo0MTdFYUpFc1lSUWVTOEpZZWJHcmJtQWRjQlN5TnYyTEZ3anVocXBBX3pMUmtPbG1FOTRVU2F5bEs1QWw2OWdWQTB4dW1SaG85ODBhak82eWg4enZQeWRiQQ?oc=5",
@@ -257,15 +275,6 @@
    "places": []
   },
   {
-   "title": "DHL Spotlights Supply Chains As Deciding Factor In Asia's Data Center Race",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkdpdXI0OTBGYkphUVUxMHRTamkzbXZaR0ZuTU5Hcy1IUUUycFpmU00yb1FuZTZENFdoVXVaeE5SZ2FYeWQ3STY3cWxHNTBHbVZLcWUwMGd2dkc2c1ZCWld5VGZFUlg3M3Y5NUNRd0ZOd3FMQ0FzcXJPVEhzb0hTWERDTDNYLXkxVkVJdVNycFlWVGZXQm1rM0Yzc0VadWgwQjNoNGxJcXhTX3FPSW00?oc=5",
-   "source": "KSL News",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-23T15:52:56+00:00",
-   "places": []
-  },
-  {
    "title": "8 data center projects with milestones in 2027",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVAweXZOUmFVU3ZWdkhzdi0tVGt1b2hNSzh6UXZ6X2FTSVBJYnloMmpkcWtmYWtNVG1fNU1sc1dENk10TXlyMTlhSmg2Y2NVc1YtcUl6bzgyMXRJVFhoNFI4WE5PNzFxdVJvTkFWeHVPTTBjQmFacXI2RDNuQXlNdmxqUkNSSUpPOEZHZzI3ZU1DV0hwa2s0?oc=5",
    "source": "Construction Dive",
@@ -275,7 +284,7 @@
    "places": []
   },
   {
-   "title": "Nigeria’s data sovereignty drive accelerates data centre modernisatio The recently released directive from the",
+   "title": "Nigeria’s data sovereignty drive accelerates data centre modernisation",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPal95ZWUtcHlQQmJaOVRXaUt1TzFoOEhnTnUwY29wZDRRTERjOTBLOXBlXzZNc081aV9PZXhRa3Rod2JhOFc5dFhtdWpHWVFhLWZJQk9qdDRUTXo1aGJpTHItd0xCQ241emsyU2VCNF95V0xCVjlYLTZ5ZlNzRjVuNW9mbFZ1LUJ0LUt4WnB1RXFJZTk3MnBoUDdKUjQtQ3o1cTZXNktuRzVQY1N2SUdHMW8tQnhMSGxCWnA0RjZRWHlQVFVqYlJvM241VS1uYk1MM3ZXeExNZGlYSV9YbnpyVU1kRG4?oc=5",
    "source": "Business News Nigeria",
    "kind": "industry",
@@ -512,6 +521,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-23T09:54:55+00:00",
+   "places": []
+  },
+  {
+   "title": "DHL Spotlights Supply Chains As Deciding Factor In Asia’s Data Center Race",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbFk4LVFfV08ta1Q4MDVYMGZMaUt3a01VX0hWV1hZTzhIOUZlSTdfUWZZYTg1TUtXdFpTelJoM09pTE9HUTByNjR1TjJNaTVNcWNrVTRYenRhT294Y1JFM0JjMC11d2tVWGhhYmlYRU1XZGE1R3p4NWNiN0RaNFBObzM3b3c2TXByWWhtYjh6c1QwUm16NF9GZDZ6bDFmbG52Y216cUI1SzBBNGJ4c01TRE5n?oc=5",
+   "source": "Pan African Visions",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-23T09:35:00+00:00",
    "places": []
   },
   {
@@ -976,6 +994,15 @@
    "places": []
   },
   {
+   "title": "Adani Group to set up Vizag data centre in JV with EdgeConneX",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMVN2Y08xOXVZTzhVQXEySkFrQWFhNDRqc2xHLWc1VzhLMVJ4Y3NkdzRUdzF2OHV6SUVKc3ZGT0lQOWh2VUVqUXh0TUZyLVdBQXpVbE42MDY2WWJCbmF2Yi1JYTNvd29nbktrdktheXVLcjgxbnhxenJnemd2VFl3Q3ViMURqMEhSYm42bzY0WQ?oc=5",
+   "source": "Yo Vizag",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-22T10:57:31+00:00",
+   "places": []
+  },
+  {
    "title": "Energy storage strategies for the data center power chain",
    "url": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/",
    "source": "DatacenterDynamics",
@@ -1077,6 +1104,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-22T07:36:54+00:00",
+   "places": []
+  },
+  {
+   "title": "BGRIM and KMITL Forge Three-Year Partnership to Equip Thailand’s Future Engineers for Data Center Boom",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93QjVLbk1rRXVGSHZpVFlCUkFRQURwSE1oS2p2N3VmS1g4ZkM4bU9UUFJvQXBPSzZzNmdXVGxTNlUxRXBqVHV5eW9xbDJpdXB5T01kS29YRjRGbEZvSDU0Nw?oc=5",
+   "source": "kaohoon international",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-22T07:29:20+00:00",
    "places": []
   },
   {
@@ -1267,6 +1303,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-22T02:05:36+00:00",
+   "places": []
+  },
+  {
+   "title": "Miti urges data centres to screen customers after US blacklists nine more Malaysia-linked entities",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaGZwVnl1QjF3UzdYX0NjMkg5SENJVVpsb0hjRW9EaEtodXVCZ0xVZlFzclZDNzM4UEE2eXdVdkpqTHMyY1czZHNNWTRoMWlheHhPZmx3bzgxQ1RYYkpGdG1saXd3aFB0aHZZRmpSajJWMUgyY0V5Q0JSNmV3QktwNnJxZzV1aDI4UGxtbTYwM0UwS250Umk4dmhkSjFBMzlrNVl3emJCeVF3TTVCLUNpaThvLWNBNmQ3dkxJRjg4NUNzeURpbmdXTDRSWWVQSkNvSlVfX3RPSk1JbXNjRkVVNV9KS29HUk1Mbk5xMtIB8gFBVV95cUxQNFFVSHlOYXNaM1lySTZkSks1WXBwQzVDTFhlTnZUUmJ3c3pVSnU4SkZmVG4yb1ZRNXRsMHYtTDNsQ1RZUF9ibmlSaDJBczZQVVo4a3NvV2pidmJ5ZTV2UmRFU0hPNEFTTnkwT2pXZE1hVUlhanU2RFc5N2xZMG9SbFNjVkVVaTFsZXFNaEc4bTA5OHZhNVBvcUw2ZWJjSTd6VE1LaE9LMngwUG9pMHFoWFMyb1NWRjRJN1UzOTl0bkpQZk5iTmI2anJ5VTZhaGlOVjkzeElwSTNtQmlaUGs5TWVaWmJkOWk2RFVxSFhNOXd0UQ?oc=5",
+   "source": "Malay Mail",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-22T01:26:06+00:00",
    "places": []
   },
   {
@@ -2601,6 +2646,15 @@
    "kind": "industry",
    "image": "https://media.datacenterdynamics.com/media/images/GettyImages-2228802358.2e16d0ba.fill-750x500.jpg",
    "published": "2026-12-19T09:00:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Microsoft & Amazon Reaffirm $68.5B Bet on India AI & Data Centres",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNsU3dIajhSN0NzTE5haGx0MXhzNWtYUG4tQ3VWVXdZWFdfdExiRHJ3RU9tWEpqT0lkWUprS3N4eDdzRFk4bXpLTGYwNDJUUUpvRW1qS2NCOFV6NHhjeWNHRTNMTFpER3ZmUUlNYXJzUTEtZ1ViQ2o5WE1PSHBhTFF1LU11NmpUdWswdExJSWd6RWY1RjBxNzNldWF5QXg2LXR0S3h3?oc=5",
+   "source": "Portal ERP",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-19T08:00:00+00:00",
    "places": []
   },
   {
@@ -4423,81 +4477,6 @@
      "precision": "region"
     }
    ]
-  },
-  {
-   "title": "Meta wins Louisiana approval to power its biggest data centre",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tbDNXMmQtR0xTajdhVWxCeGlQbEd2R0FjSFBuak40MnFIRlM1dk5tcEljNV8xSTFLdDduYXZYYkZPTnhsQVYxSmdENFMtYkVq?oc=5",
-   "source": "The Edge Malaysia",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-17T02:46:40+00:00",
-   "places": [
-    {
-     "name": "Louisiana, US",
-     "lon": -92.0,
-     "lat": 31.1,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaTBLQjlzZW4zb3RWZTJmTjM5ZWNWMXVWRnA1cG5PalhHSWJKZHZ0TlFzOEtzRHBldU05WmMyMkZ5RHJiNXlBS0lwX0lja0t2QnFOZ3ViVFhaMjh1WnhYTl9oYUQxU0V0d2d0amFkUEJUYkdPSnYtTF9sZnNoZVpnNlFnX1daalZxZUVJVklndHZ6SGlRd2FDc3M2ZzdVMDE4RHowclNrbHkzY3dfTExIcmE2UlVURXh5d0o3MVJ0eGJqRGxWcnZ6anNYQUJPOTcxY3dhRlM4eG1Namw3ZFRReWRvY0ZQQmVZQzlpYkJvdFl0cXVzWW9LRWhTeXVpUVNpVlUyMFltNWQyUQ?oc=5",
-   "source": "Entergy",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-17T02:45:38+00:00",
-   "places": [
-    {
-     "name": "Louisiana, US",
-     "lon": -92.0,
-     "lat": 31.1,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Appomattox County approves $50 million data center agreement despite residents' concerns",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNy1HRnd2R3ZnNEh5a1BLV1E0d0JBbjRWRmhETGxBREJyWXpKNnQ4QWVGbnIyX3lDMERDbVU2NXB3Q2VrRmY3eHRjV0IzNnJQOGtjQnNYSnZUMzhXcDZkMno2NE5mVHpGWm5oZE9OUDZmd0xCQ3l2T0JDRlRpOHVjMnV4NzhOdHBkSTFrTGF1c3hjXzZWbWMtNlc1Z1pyalJHZFh4YkhKd1BaalBlNjNZWWVZQk1zdkw3ZTV6SFZDUlpzekRqZjNz?oc=5",
-   "source": "WSET",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T23:51:19+00:00",
-   "places": []
-  },
-  {
-   "title": "Saline Township residents frustrated after state approves major tax break for $43 billion data center",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0tmMGMxTWNVUXpFSG5BeFIzZUJiYUhzdHAtLTIyclFHaWYtWk45WEJqU0Q1aTZnOFg4MFh4ZjRGNTB0ZDc3QWdNUFh2eVBHTzF4bTNpdUF4czVKS2xacHJJN1ZQUHRDZjRadVBBM3htTjFzTkE2UXBCMlYyNHhSQTJpT0NDbXVOeGpJc1dlUmxLbFJ4cmlrdjRWc2RBNDhIblBpdEhhTXRUdmZsbUlHa3o3VjFRSE52X0haX05LeUo0TzNK?oc=5",
-   "source": "WXYZ 7 News Detroit",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T23:50:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Meta Wins Louisiana Approval to Power Its Biggest Data Center",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHhmUUl4a3oyMkJfRWF3WGFrTkI2SlRRZ3ppNlBOUXJYQnBibW1ZdW80OWpOMzVYQlhlNmFnNzNjZUk0RW5wRmZrdW5WZ1oyZmhwVUh0X2JOT25FdFotWGl4MjZxNWt3NHo5ZkktTFBONUNFSXljRDdWeGhNQ2VwZTRGZ1ZnTS1tVmZhRUdNNkNKajh4RHZsLWxlUThwblFUZjJhRGNUT0VwdmY2ZmwwZDZ3?oc=5",
-   "source": "Bloomberg",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T23:26:14+00:00",
-   "places": [
-    {
-     "name": "Louisiana, US",
-     "lon": -92.0,
-     "lat": 31.1,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Bernstein family proposes data center campus in Strasburg",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTN6M2dCdGNWb0N5RGZ0VUxtUVkwN0s2U2RIeVZXZUhwbWtpOFUtNkFRSXpfMENZbWwtTTZCLVJPZFNYUVQ5d3lUdFZTYVZ2MUxLRzRyNW5ILWZLUXBnUExydGlaVGFxLWZJdjR5NWdHOFkyeXdyUTJHb1RvZXF1dGMxTmcxS201Ym9VQW9GRnV5djdTWHNyZGNhM3o4UFhQaDdIQjlNLXRrLWNldkwtQ3FhNmt3SUMtNGNoOWs2c0JaSWs2U2VlLVItUDNuR0hGd29NNXhfZGNUVlNBMGoyWVl3UUpRVmtYUkE?oc=5",
-   "source": "The Winchester Star",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-16T23:00:00+00:00",
-   "places": []
   }
  ]
 }
