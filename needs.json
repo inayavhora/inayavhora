@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T03:18:59+00:00",
- "sources_reached": 9,
+ "updated": "2026-12-24T11:31:21+00:00",
+ "sources_reached": 4,
  "sources": [
   {
    "name": "The Guardian",
@@ -24,31 +24,31 @@
    "name": "DW",
    "set": "General",
    "ok": true,
-   "ai_stories": 8
+   "ai_stories": 9
   },
   {
    "name": "ABC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 1
+   "ai_stories": 0
   },
   {
    "name": "South China Morning Post",
    "set": "General",
    "ok": true,
-   "ai_stories": 32
+   "ai_stories": 31
   },
   {
    "name": "The New York Times",
    "set": "General",
    "ok": true,
-   "ai_stories": 7
+   "ai_stories": 6
   },
   {
    "name": "NPR",
    "set": "General",
    "ok": true,
-   "ai_stories": 6
+   "ai_stories": 7
   },
   {
    "name": "MIT Technology Review",
@@ -84,49 +84,49 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 96
+   "ai_stories": 94
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 56
+   "ai_stories": 58
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 80
+   "ai_stories": 83
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 83
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: health",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 87
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: water",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 65
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 86
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 84
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -168,31 +168,31 @@
    "name": "Google News: design press",
    "set": "Data centres",
    "ok": true,
-   "stories": 91
+   "stories": 92
   },
   {
    "name": "Google News: architecture",
    "set": "Data centres",
-   "ok": true,
-   "stories": 98
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "DatacenterDynamics",
    "set": "Data centres",
    "ok": true,
-   "stories": 11
+   "stories": 12
   },
   {
    "name": "Google News: India",
    "set": "Data centres",
-   "ok": true,
-   "stories": 54
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 93
   },
   {
    "name": "Google News: Asia",
@@ -204,13 +204,13 @@
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 60
+   "stories": 57
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 47
+   "stories": 45
   },
   {
    "name": "Google News: new builds",
@@ -1698,6 +1698,18 @@
    "stage": "reported"
   },
   {
+   "title": "AI’s hunger for turbines is sending shockwaves through seemingly unrelated industries",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkZYTjhLb01lT09PblA0QnI1OHNTeENOMXJrODVUc2JYOHlTWS1KLUNkOG5McVVFYUZTcGhSTjY1Y01UVXVQSEd4dURFdDljVHhYUS03d1Ywb2VKY1I4a3NwOUVMN1ZsTjBENENyN1QxVXByQk1Va0dkLVhrcHpQWWs0LWZPVU1wZzR5ZmtJc3JwbW1BUW5xTmhRUVloQmx3dmpLdkt2akoyUVhQV0ljVmtUcko5bmk5c0d30gHAAUFVX3lxTE5UNFhYaWx4bllIY1dBWkxXWW12WmJEaTZzcF9tdzBQX0NIRnIwZ2E0ZlpGLVJOOUZ5YldFVGxaenVlRktZUFY5elFrMjZ1Zl96cV93SWluUDFwODI3SnU5ekV5cTZaaTFiNUJnOFFVcWRTUXNJQ1piYTYzcFNqaHdsWnJ0dmpmUnMwOHNNeW1pVHlaSXpfMEp2QjVzTGROSVdoeEdCNzQ1MVBCakNQQVdOZkVkVVpaVk1NM2d4bllWNA?oc=5",
+   "source": "ThePrint",
+   "region": "International",
+   "published": "2026-11-23T08:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "reported"
+  },
+  {
    "title": "Sowing the future: Can Artificial Intelligence transform Pakistani farming?",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemp3QzE3SjJWd2p5bWQ2dTFzWVJzX3l3dGRnUnpzc0xCQjJZSkRHeEVQbGNBVkZqWmt3V3JMUTZHVzFiMVZDNXpwMnJySDR4MWY5M0NaenNlaTBOYThFdGhvdUttemQ4enBwV01mMkY4OTBRazBTLUhVREkzbktibksyczBXNmdZbks2ZHg4WkFmdmkyQnJQNDkzOTd4b1V6c1RYVkVzZkRhUnc?oc=5",
    "source": "The Nation (Pakistan )",
@@ -1715,18 +1727,6 @@
     }
    ],
    "stage": "proposed"
-  },
-  {
-   "title": "AI’s hunger for turbines is sending shockwaves through seemingly unrelated industries",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkZYTjhLb01lT09PblA0QnI1OHNTeENOMXJrODVUc2JYOHlTWS1KLUNkOG5McVVFYUZTcGhSTjY1Y01UVXVQSEd4dURFdDljVHhYUS03d1Ywb2VKY1I4a3NwOUVMN1ZsTjBENENyN1QxVXByQk1Va0dkLVhrcHpQWWs0LWZPVU1wZzR5ZmtJc3JwbW1BUW5xTmhRUVloQmx3dmpLdkt2akoyUVhQV0ljVmtUcko5bmk5c0d30gHAAUFVX3lxTE5UNFhYaWx4bllIY1dBWkxXWW12WmJEaTZzcF9tdzBQX0NIRnIwZ2E0ZlpGLVJOOUZ5YldFVGxaenVlRktZUFY5elFrMjZ1Zl96cV93SWluUDFwODI3SnU5ekV5cTZaaTFiNUJnOFFVcWRTUXNJQ1piYTYzcFNqaHdsWnJ0dmpmUnMwOHNNeW1pVHlaSXpfMEp2QjVzTGROSVdoeEdCNzQ1MVBCakNQQVdOZkVkVVpaVk1NM2d4bllWNA?oc=5",
-   "source": "ThePrint",
-   "region": "International",
-   "published": "2026-11-23T08:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
-   "stage": "reported"
   },
   {
    "title": "Atiku urges Nigeria to harness AI, automation, digital networks to transform agriculture, other sectors",
@@ -3389,6 +3389,25 @@
    "stage": "reported"
   },
   {
+   "title": "How AI's memory hunger is creeping into India's inflation and import bill",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWhIdk5Eb1lxMjBTNGh2OE4zM2t2Z2R1YVpRb2xsTFA1bHhoNkotVlJVY1VSamRRN2QwSndMZUNFd0ZySTJncl92bkhMQjFmeVh5bEthVjVvVzR3a0NrTlc1YTBRSTVhQ2VzSlYwaHU1WnV5cVZKVHZSX2NmektiaUtrdk93M21maEYwcUdfWGRwR3JJb1dRUHh0QkktMWc0aWw2aFJjaE1sSHdIZ2hDbFNOSkxtU0NBZFduYUhZNWVXYVZiRTVMeml3?oc=5",
+   "source": "TradingView",
+   "region": "International",
+   "published": "2026-09-29T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [
+    {
+     "name": "India",
+     "lon": 78.9,
+     "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
    "title": "AI tool for mapping smallholder crops proves itself in Senegal",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzFoOHJDcnV1V3NHazFESDROSVlWdjVsTkgwcXpwbFFMaTVzdTE1UDZLbDU1YjdjSk5aWUx0dWlfVlphaEFzT1BwVkVXUEw3U3A2bzVWeEw5cmhveHJseDloZHoxRV9iWTNvTlYwOVQtcnprR2g1YnFXS3FNWE1NSHU3Z2hNLWtxQmlLcG9RS3cxS2laTEpONmlQWUktc1E?oc=5",
    "source": "University of Cambridge",
@@ -3416,25 +3435,6 @@
    "needs": [
     "food",
     "water"
-   ],
-   "places": [
-    {
-     "name": "India",
-     "lon": 78.9,
-     "lat": 21.0,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
-   "title": "How AI's memory hunger is creeping into India's inflation and import bill",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWhIdk5Eb1lxMjBTNGh2OE4zM2t2Z2R1YVpRb2xsTFA1bHhoNkotVlJVY1VSamRRN2QwSndMZUNFd0ZySTJncl92bkhMQjFmeVh5bEthVjVvVzR3a0NrTlc1YTBRSTVhQ2VzSlYwaHU1WnV5cVZKVHZSX2NmektiaUtrdk93M21maEYwcUdfWGRwR3JJb1dRUHh0QkktMWc0aWw2aFJjaE1sSHdIZ2hDbFNOSkxtU0NBZFduYUhZNWVXYVZiRTVMeml3?oc=5",
-   "source": "TradingView",
-   "region": "International",
-   "published": "2026-09-29T07:00:00+00:00",
-   "needs": [
-    "food"
    ],
    "places": [
     {
