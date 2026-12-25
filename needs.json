@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:53:30+00:00",
+ "updated": "2026-12-25T19:52:23+00:00",
  "sources_reached": 9,
  "sources": [
   {
@@ -18,7 +18,7 @@
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 1
+   "ai_stories": 2
   },
   {
    "name": "DW",
@@ -84,13 +84,13 @@
    "name": "Specialist sites (1)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 94
+   "ai_stories": 95
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 59
+   "ai_stories": 58
   },
   {
    "name": "Google News: famine",
@@ -120,7 +120,7 @@
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 91
+   "ai_stories": 90
   },
   {
    "name": "Google News: Gates",
@@ -168,7 +168,7 @@
    "name": "Google News: design press",
    "set": "Data centres",
    "ok": true,
-   "stories": 90
+   "stories": 91
   },
   {
    "name": "Google News: architecture",
@@ -186,25 +186,25 @@
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 43
+   "stories": 46
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 95
   },
   {
    "name": "Google News: Asia",
    "set": "Data centres",
    "ok": true,
-   "stories": 94
+   "stories": 91
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 48
+   "stories": 49
   },
   {
    "name": "Google News: Latin America",
@@ -216,7 +216,7 @@
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 97
+   "stories": 96
   }
  ],
  "items": [
@@ -3434,6 +3434,25 @@
    "stage": "reported"
   },
   {
+   "title": "How AI's memory hunger is creeping into India's inflation and import bill",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWhIdk5Eb1lxMjBTNGh2OE4zM2t2Z2R1YVpRb2xsTFA1bHhoNkotVlJVY1VSamRRN2QwSndMZUNFd0ZySTJncl92bkhMQjFmeVh5bEthVjVvVzR3a0NrTlc1YTBRSTVhQ2VzSlYwaHU1WnV5cVZKVHZSX2NmektiaUtrdk93M21maEYwcUdfWGRwR3JJb1dRUHh0QkktMWc0aWw2aFJjaE1sSHdIZ2hDbFNOSkxtU0NBZFduYUhZNWVXYVZiRTVMeml3?oc=5",
+   "source": "TradingView",
+   "region": "International",
+   "published": "2026-09-29T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [
+    {
+     "name": "India",
+     "lon": 78.9,
+     "lat": 21.0,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
    "title": "AI tool for mapping smallholder crops proves itself in Senegal",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzFoOHJDcnV1V3NHazFESDROSVlWdjVsTkgwcXpwbFFMaTVzdTE1UDZLbDU1YjdjSk5aWUx0dWlfVlphaEFzT1BwVkVXUEw3U3A2bzVWeEw5cmhveHJseDloZHoxRV9iWTNvTlYwOVQtcnprR2g1YnFXS3FNWE1NSHU3Z2hNLWtxQmlLcG9RS3cxS2laTEpONmlQWUktc1E?oc=5",
    "source": "University of Cambridge",
@@ -3461,25 +3480,6 @@
    "needs": [
     "food",
     "water"
-   ],
-   "places": [
-    {
-     "name": "India",
-     "lon": 78.9,
-     "lat": 21.0,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
-   "title": "How AI's memory hunger is creeping into India's inflation and import bill",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWhIdk5Eb1lxMjBTNGh2OE4zM2t2Z2R1YVpRb2xsTFA1bHhoNkotVlJVY1VSamRRN2QwSndMZUNFd0ZySTJncl92bkhMQjFmeVh5bEthVjVvVzR3a0NrTlc1YTBRSTVhQ2VzSlYwaHU1WnV5cVZKVHZSX2NmektiaUtrdk93M21maEYwcUdfWGRwR3JJb1dRUHh0QkktMWc0aWw2aFJjaE1sSHdIZ2hDbFNOSkxtU0NBZFduYUhZNWVXYVZiRTVMeml3?oc=5",
-   "source": "TradingView",
-   "region": "International",
-   "published": "2026-09-29T07:00:00+00:00",
-   "needs": [
-    "food"
    ],
    "places": [
     {
@@ -3732,7 +3732,7 @@
   {
    "title": "Gates Foundation commits $1 billion to deliver equitable AI for health, farming, and education in developing regions",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM2owR2QxY28wdHg0cnd1S252N2RpMF8wT1l4dGZFaS16dnVKNGVqYkdFYWZXSzEzYTM1a0ZlSnJrTkNfZGl6cy1lYmVMNDJyOEd2eFN1MVNpVlltc0g4aXduSmREdFRsNjdNX18tUWlpYldXWHZOV0hWdE5WNFBwTGp6bFM0QXU3UFZwa0IwcHoxTThCRkJWank1T3FuNkNHYW5QU1lacjFHbjNSZ1U2RURRQTVCQ3F4WWw5aWFOVl9JWHJzOXRGc0Z4aURUZUxUb19XNTd0WF9rSXAwcXVBNjlrX2Y4OERD?oc=5",
-   "source": "Capital Newspaper",
+   "source": "CapitalEthiopia",
    "region": "International",
    "published": "2026-09-20T07:00:00+00:00",
    "needs": [
@@ -4002,7 +4002,7 @@
   {
    "title": "India’s Public School Teachers are Adopting AI—and Outrunning Rules",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2tuZnZON0RJQWhDUGNuakc1dzJYMkEwdEltTHVuQVUzZF9VQlNlX1puNTNxcFJPcDVzLUhYMm9PUW15eTVERjJYclhfSDhvc0hPb25DMHp3djJNbnd1djdHS1BIZ3JYdW9ueHVLTnZuS0lzWHVXR0RWRmVDZklXQ2hlVmVCRVJGNTBfbVNyS0wxNjdKcTlPWXR6ZVRsZ3lza1dWQzRuSm1wRzA?oc=5",
-   "source": "analyticsindiamag.com",
+   "source": "Analytics India Magazine",
    "region": "International",
    "published": "2026-09-10T07:00:00+00:00",
    "needs": [
