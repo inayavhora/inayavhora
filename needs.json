@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T19:06:14+00:00",
- "sources_reached": 7,
+ "updated": "2026-12-29T02:26:45+00:00",
+ "sources_reached": 9,
  "sources": [
   {
    "name": "The Guardian",
@@ -12,7 +12,7 @@
    "name": "BBC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 9
+   "ai_stories": 8
   },
   {
    "name": "Al Jazeera",
@@ -30,7 +30,7 @@
    "name": "ABC News",
    "set": "General",
    "ok": true,
-   "ai_stories": 1
+   "ai_stories": 0
   },
   {
    "name": "South China Morning Post",
@@ -89,14 +89,14 @@
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "ai_stories": 62
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 79
+   "ai_stories": 80
   },
   {
    "name": "Google News: farmers",
@@ -125,8 +125,8 @@
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "ai_stories": 84
   },
   {
    "name": "Dezeen: data centres",
@@ -168,13 +168,13 @@
    "name": "Google News: design press",
    "set": "Data centres",
    "ok": true,
-   "stories": 88
+   "stories": 89
   },
   {
    "name": "Google News: architecture",
    "set": "Data centres",
    "ok": true,
-   "stories": 93
+   "stories": 92
   },
   {
    "name": "DatacenterDynamics",
@@ -186,7 +186,7 @@
    "name": "Google News: India",
    "set": "Data centres",
    "ok": true,
-   "stories": 50
+   "stories": 49
   },
   {
    "name": "Google News: Africa",
@@ -204,19 +204,19 @@
    "name": "Google News: Gulf",
    "set": "Data centres",
    "ok": true,
-   "stories": 47
+   "stories": 50
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 48
+   "stories": 46
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 96
+   "stories": 95
   }
  ],
  "items": [
@@ -237,18 +237,6 @@
      "precision": "country"
     }
    ],
-   "stage": "reported"
-  },
-  {
-   "title": "Bloomberg: AI’s power hunger puts energy traders on tech’s hiring list",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbGh4ZHdveVZHUW9jYmppbHJlcU1sS2dNX1FTSS1aVmIxUjkxYzI4NnlTemQ0WmRYLWNzX3VneTU0UQ?oc=5",
-   "source": "Digg",
-   "region": "International",
-   "published": "2026-12-27T17:49:36+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
    "stage": "reported"
   },
   {
@@ -553,6 +541,18 @@
    "stage": "reported"
   },
   {
+   "title": "Bloomberg: AI’s power hunger puts energy traders on tech’s hiring list",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbGh4ZHdveVZHUW9jYmppbHJlcU1sS2dNX1FTSS1aVmIxUjkxYzI4NnlTemQ0WmRYLWNzX3VneTU0UQ?oc=5",
+   "source": "Digg",
+   "region": "International",
+   "published": "2026-12-21T11:33:03+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "reported"
+  },
+  {
    "title": "UTA to lead AI project for smallholder farmers in eight countries",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkdoSXVwdmJFTzVrczNtTXRHaDhLdDU0MXV5bFNJMW9wRWVjZWJzTTJ3dEtDZjk4bUJVYUFldG9YY1ZmbEJuSTJLWm9XcmpBMzd0dkhiSldNRGUycHpBaXZwUmRQT3BaLUs3QkgwdlZGT1BaMmEtNldjcUN3NkdZaG9HZ3BER29fbjhiMzVXaTBjcWI2SXJhclhQMk44OG8?oc=5",
    "source": "Denkstrom",
@@ -589,11 +589,11 @@
    "stage": "reported"
   },
   {
-   "title": "Anthropic hunger striker nears four weeks without food in San Francisco",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd296d1BiaVVtem91c1A0TmtnUFdrR0dHODBPRzlnQ2xYdmJKWmRuU00zX3l5YU1NUHlTeVhqdUljekE1QXhfRU1hYXl3SklmWDV6UnlSTkxDU3ZyWUMzbVpJa0JKanRVdkhZdUtta0lHejU5dXk2Q0NzUXEza05abWktSWFVYTdnTGozeGZBM00xTWVEWEI4?oc=5",
-   "source": "MLQ.ai",
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNGZ2WjBqLVBNcmhjTG1iU1hzdTdjY3JUSDBVanV5b01sMmVELXZkNjdQcnJfNWxobDNIa2tielA2WTZCTWhIOGVuc3U5MXFaTWpBOXltUEF4MmhIVVhyMTdVTUZQMEJ6X2ZVRXZJcTg3ZXFlbWhaSVRzSXo5UHZONkRaT25zakRJTUdISTNVUQ?oc=5",
+   "source": "The Guardian",
    "region": "International",
-   "published": "2026-12-19T14:18:53+00:00",
+   "published": "2026-12-19T08:00:00+00:00",
    "needs": [
     "food"
    ],
@@ -601,9 +601,9 @@
    "stage": "reported"
   },
   {
-   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNGZ2WjBqLVBNcmhjTG1iU1hzdTdjY3JUSDBVanV5b01sMmVELXZkNjdQcnJfNWxobDNIa2tielA2WTZCTWhIOGVuc3U5MXFaTWpBOXltUEF4MmhIVVhyMTdVTUZQMEJ6X2ZVRXZJcTg3ZXFlbWhaSVRzSXo5UHZONkRaT25zakRJTUdISTNVUQ?oc=5",
-   "source": "The Guardian",
+   "title": "Anthropic hunger striker nears four weeks without food in San Francisco",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd296d1BiaVVtem91c1A0TmtnUFdrR0dHODBPRzlnQ2xYdmJKWmRuU00zX3l5YU1NUHlTeVhqdUljekE1QXhfRU1hYXl3SklmWDV6UnlSTkxDU3ZyWUMzbVpJa0JKanRVdkhZdUtta0lHejU5dXk2Q0NzUXEza05abWktSWFVYTdnTGozeGZBM00xTWVEWEI4?oc=5",
+   "source": "MLQ.ai",
    "region": "International",
    "published": "2026-12-19T08:00:00+00:00",
    "needs": [
@@ -964,8 +964,8 @@
   },
   {
    "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk03NFljcTROMmZaN0hqbVhPbEN5UGhSM1hpNFU3aVBOeW50V3dKQ1Q2RzhHWWtJaHBkRmxqVDd5YzdDQXNZZWNVRDItN3FWRUstVW5qM3pleFFsTklieUVWdVpLeVhiMnMwZXp0RkYxVUt4ekRYZGtaQTIxYmVaTHNIU3BWUE5rajZ6QW9xbVZOdmg4a3dtX3J1SUgxY1lic3dVWF9wQ1VaNXpkelZ3TWk4QlFFS2ttT2dGNQ?oc=5",
-   "source": "ABC7 Bay Area",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzVjUm05eUJ0WWxRNWktak0xaWZBdGk4bmJoaWVSZWhHRFZZVDZmWjB6czE3VDNpR2tseUpid1pfZFRoektKZ3ZudEF5RVlMWUlWeFc1akVEdWdnZm1rVkFqYmM4YUdYS0pwcm92dG9OUmpSM2trY3JlNEZ0bmhacnYzVVF0TW1CRnA3YzVBT2Z4VXNwX1dEM2Y3QjhHanpZbW9CempSWWJJYThBMEtPQWdydmJkYUxx?oc=5",
+   "source": "ABC30 Fresno",
    "region": "International",
    "published": "2026-12-15T08:00:00+00:00",
    "needs": [
@@ -1186,6 +1186,18 @@
    "stage": "reported"
   },
   {
+   "title": "UNICEF Global Webinar: Teacher Agency in the Age of AI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG84emE1emZ2WkY1UDlFRDQzVmRFV09Mb0ZUd0ZiTXFjc2l3RXU5QXo1dklTOVhSMlZrRk84QjlJc1F3N0F1dnJsS3ZtSlRZX0x1T2NObmRXNnRnVXVGbDdWVW9XV1d6TWVYamVDRk9kcHdPV2hiZ0o0N0dVZzdwMTFSajJfTDBUTEpGUlFKU3lIOVYxX0E?oc=5",
+   "source": "Unicef",
+   "region": "International",
+   "published": "2026-12-09T08:00:00+00:00",
+   "needs": [
+    "education"
+   ],
+   "places": [],
+   "stage": "reported"
+  },
+  {
    "title": "Georgia man goes on hunger strike for AI safety",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXlmY3h3SDFzcDdhbjdBTlFORnBGRVdCU2lRSUtwRFFLQ0poZGx5WFBGNW9Ed00yWHRYbEZDZjcyUURqMjZGUE1KM05raHZ5NS1nbm9uOEtIamRmUFBiYkJiNDE2cHBpczQ2M3dIZzVhSC1pdzhvM096NEEzUUNvRjFEME1lbmdvSk5ybUhRbTFpdzhVOFk4NkJhNkpsQnNCd2Voa3QxTUVLRXFnOFBEdWloNzNCRmZ6LVNHdm9lSQ?oc=5",
    "source": "11Alive.com",
@@ -1208,18 +1220,6 @@
    ],
    "places": [],
    "stage": "critique"
-  },
-  {
-   "title": "UNICEF Global Webinar: Teacher Agency in the Age of AI",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG84emE1emZ2WkY1UDlFRDQzVmRFV09Mb0ZUd0ZiTXFjc2l3RXU5QXo1dklTOVhSMlZrRk84QjlJc1F3N0F1dnJsS3ZtSlRZX0x1T2NObmRXNnRnVXVGbDdWVW9XV1d6TWVYamVDRk9kcHdPV2hiZ0o0N0dVZzdwMTFSajJfTDBUTEpGUlFKU3lIOVYxX0E?oc=5",
-   "source": "Unicef",
-   "region": "International",
-   "published": "2026-12-09T08:00:00+00:00",
-   "needs": [
-    "education"
-   ],
-   "places": [],
-   "stage": "reported"
   },
   {
    "title": "How AI is helping India's teachers to focus on every child",
@@ -1253,18 +1253,6 @@
    "stage": "reported"
   },
   {
-   "title": "'I could go into heart failure' | Milledgeville native goes on hunger strike to protest AI safety",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlNfUVhIMWxxREpvUUNkekU2VGQ5bDhSUXJmRUJ6bngyYXRFazZQSlRCRnVMSFRtZEJGSWlfYmtfazZQLVlFU0lJbXB6RXowcjBNNVZIbW05Mk5iTEM4SGdvM2NQOThKelQtMXlHWklPSUJad2ctTnkxcS1GaVRVNFR3bVUxaHJGM2o0QUk5RmtRNUExaVZDNjdfOENta1FTZUd0UDJhd3pvQTBEdU9ORkw0RHVTMUgxQmlEV3F1THhYOGxmbDZPWTR0Z2RsQjg3VDQ0LXA0bTNwSU5acS1BQWVvZlV5WUFMYkFpSDdoRHMxSGFORTBpRmtNaW9GZ3NRY3A3ZlctbnpCMnM?oc=5",
-   "source": "13WMAZ",
-   "region": "International",
-   "published": "2026-12-07T08:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
-   "stage": "critique"
-  },
-  {
    "title": "Meet hunger striker protesting AI and Anthropic at the California Capitol (Video)",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nR3AteUFlVEtiZmtSOTZwZ1EwRzF6MnlBeC1hZXl1bEVoRm9DcWlnMm5VbERvN3RvWnBxd1o5d0RBaHJqZDBycFBzeEFGWXByekRrb1QtUUZNakFJY1JFNFEtWDhua3JZYm14Y044Y1BhYzV5TWZjdg?oc=5",
    "source": "Sacramento Bee",
@@ -1275,6 +1263,18 @@
    ],
    "places": [],
    "stage": "reported"
+  },
+  {
+   "title": "'I could go into heart failure' | Milledgeville native goes on hunger strike to protest AI safety",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlNfUVhIMWxxREpvUUNkekU2VGQ5bDhSUXJmRUJ6bngyYXRFazZQSlRCRnVMSFRtZEJGSWlfYmtfazZQLVlFU0lJbXB6RXowcjBNNVZIbW05Mk5iTEM4SGdvM2NQOThKelQtMXlHWklPSUJad2ctTnkxcS1GaVRVNFR3bVUxaHJGM2o0QUk5RmtRNUExaVZDNjdfOENta1FTZUd0UDJhd3pvQTBEdU9ORkw0RHVTMUgxQmlEV3F1THhYOGxmbDZPWTR0Z2RsQjg3VDQ0LXA0bTNwSU5acS1BQWVvZlV5WUFMYkFpSDdoRHMxSGFORTBpRmtNaW9GZ3NRY3A3ZlctbnpCMnM?oc=5",
+   "source": "13WMAZ",
+   "region": "International",
+   "published": "2026-12-07T08:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "critique"
   },
   {
    "title": "Pakistan, Türkiye explore cooperation in AI, satellite technology, smart agriculture",
@@ -2815,25 +2815,6 @@
    "stage": "reported"
   },
   {
-   "title": "IIT Kharagpur Announces India's First School for Physical AI - Check Courses, Curriculum Details",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa2pmTGNTUHYwY3piX1N2a0xRYmVpM1ZxVDBPM2VxRFk0bHdxbE9JOHd0Y1AwdU1LR3l2MFh4SndFVHBuaU5LUlhRRWNsaUlyVUtTck50bnRmandXcVUxLWZ4MWlVUnJYRXh1Y1JCVHFXQy1kVncwRUEtQzBBSTFPVHVUX1c2VmJuRjQ5MEZBR21CQmlOSzBJQlVqVW9PT2pUdFVvRl93NFB5OWowaTdpLWdzUmstaFNmSzdod0g1cS03elFBU1FpaXdrSWJPa3FVemk2YndyUkNGQ3RhcVFIZNIB5gFBVV95cUxPb0llTjA3SV9RU0JLNGpUc0JwMWs2Y3pLMmdaVEFfcC1YRmZUUDk0MHd4cVZMWXJwd1AzUHdEUG9DMy14UW1lTEg5NkJqZ1Z0NjU4V3N5c2x3M1BNbWQ4dVlCU3pBSWdaLVFoRTJZVE5iMzNvcFZVREFYTWFBVGVVZ0NHMDd5LWZmVUd6N3pLQkJuaGNvQjF0bE5jYzlQdlFWcWluUTFKQUZxWXpJWW56Q29RcTN4aXZ6Z2ZqOWV1TFlfeHRIdnVvbm80LVcwM01ibGkzRy1Ga0NSdXVKOGdDMzY2Zmg3QQ?oc=5",
-   "source": "Telegraph India",
-   "region": "International",
-   "published": "2026-10-27T07:00:00+00:00",
-   "needs": [
-    "education"
-   ],
-   "places": [
-    {
-     "name": "Kharagpur, India",
-     "lon": 87.325,
-     "lat": 22.3397,
-     "precision": "town"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "IIT-Kharagpur inks deal with alumni to set up India’s first Physical AI school",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWY5R0liRmNTdVh1ZG5GQzlneVd1eTkwcFM4em1nOEk5M2xvVEhMcHJ4R09YY1pJdjNHVDNrb0JfaXpsaTRVUHdMQzh0Ty1LQm0xUWI1a1J2Zmd3eEJlZm9oVkdaQ2l2bHFQdjZhTTBiekFDV0NoZlc3eU1mdm9HMkQyX2h1MlZUeHAyRGNpQzM1emI2bWpRTUZ1aEZvc3NHNkNvVW5wdHFDQVNHbFRQckNnLXdPRUwteFpZSG9pYl9vOFlkRW1jU1AyNExEWVRWSW1WTXp3bEpzLUHSAeABQVVfeXFMT1F0NlBiUHQ0MmUzZkRGU2s1QzlHT1FOWFgwRmRrOTd4T1EzUEtlcVAyTlluUGo3RnFlSlMxZGdzazdFWkc3ZG95SFhlemZsWG5lendLYnVWSkJWNFBmdWRfcEIxbWJhdVFDbWFFcGkwTzY0RXRKZ2hRaXQzNGtRRXVsWXlobmZwcjhhcnVxc1lkVG9WTXFjcWZZMjY1a1Ytb0l5b01uNjBFLWFoalc3OEQ2dWZZMi1fVV9jT3R3MGpUZUg4eFJObG5hblkycjh4VGJKbWdCQ2F6UzFnQU53eGo?oc=5",
    "source": "The Times of India",
@@ -2875,6 +2856,25 @@
    "title": "IIT Kharagpur To Set Up India’s First Physical AI School With Focus On Robotics, Computational Engineering",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWC05SWVPbHk3Mk5mYU9NeWg1ZWNvS2VueEljSEZsX2l2Tzh4cWhwdURxSW5SaEFUWDExMHdMSHRJZVhjMXg1Z3d5R3dDUmRvNzFuNkxQOXB5WVF5amFLdDM5elh1bmZ3RjZ3dDVNV0FlcGQ1NXQ3eDVRb3NRZkdMakhablBmd3k4cHd5dXFlQlRtM1ZkcFgwaTZJYTJqTkRfb3ZjYUdDbm1qUGw4TjJHbkZWb2NONFZWd29oM2NnZUhGZUhRcUNXTVE3c2JoRG51NXpwWWNxSHBEbmVyd3MxZnZEYzdMRFZXVDNpckR1c9IB9AFBVV95cUxQUU5IQTJoRUJHckNOQ0Z1WXVtSnhNTWVtcjd0dVFkQ0lFQ2FVT1VMWTdlVWpkQmlKcFZDSGxQTG41VXBGT2VldDQ3Mzd0WGR3dlUwQTFXaUVsSTJRVHpMWTVlTWs3b1ItQzV0WUVEUHJtZDUzellWRXduSm8tSXhOOThtaEE5YmZGQVYyUklud3AwTUlZajNrUXViM2k3cjY2ZW1Hd09yMVhuclFuUVF1VVNhd3R3Mzg4aWZ2WG9aWXBrV3o1anNvMXFtckFSbnVib2diajdrMXN4ZkR2U2Y5RUNGZXVNSURDSDZRYVNtU2pDSFps?oc=5",
    "source": "News18",
+   "region": "International",
+   "published": "2026-10-27T07:00:00+00:00",
+   "needs": [
+    "education"
+   ],
+   "places": [
+    {
+     "name": "Kharagpur, India",
+     "lon": 87.325,
+     "lat": 22.3397,
+     "precision": "town"
+    }
+   ],
+   "stage": "reported"
+  },
+  {
+   "title": "IIT Kharagpur Announces India's First School for Physical AI - Check Courses, Curriculum Details",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa2pmTGNTUHYwY3piX1N2a0xRYmVpM1ZxVDBPM2VxRFk0bHdxbE9JOHd0Y1AwdU1LR3l2MFh4SndFVHBuaU5LUlhRRWNsaUlyVUtTck50bnRmandXcVUxLWZ4MWlVUnJYRXh1Y1JCVHFXQy1kVncwRUEtQzBBSTFPVHVUX1c2VmJuRjQ5MEZBR21CQmlOSzBJQlVqVW9PT2pUdFVvRl93NFB5OWowaTdpLWdzUmstaFNmSzdod0g1cS03elFBU1FpaXdrSWJPa3FVemk2YndyUkNGQ3RhcVFIZNIB5gFBVV95cUxPb0llTjA3SV9RU0JLNGpUc0JwMWs2Y3pLMmdaVEFfcC1YRmZUUDk0MHd4cVZMWXJwd1AzUHdEUG9DMy14UW1lTEg5NkJqZ1Z0NjU4V3N5c2x3M1BNbWQ4dVlCU3pBSWdaLVFoRTJZVE5iMzNvcFZVREFYTWFBVGVVZ0NHMDd5LWZmVUd6N3pLQkJuaGNvQjF0bE5jYzlQdlFWcWluUTFKQUZxWXpJWW56Q29RcTN4aXZ6Z2ZqOWV1TFlfeHRIdnVvbm80LVcwM01ibGkzRy1Ga0NSdXVKOGdDMzY2Zmg3QQ?oc=5",
+   "source": "Telegraph India",
    "region": "International",
    "published": "2026-10-27T07:00:00+00:00",
    "needs": [
@@ -4764,25 +4764,6 @@
    "stage": "proposed"
   },
   {
-   "title": "AI cooperation with China brings hope to Pakistan's small farmers",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hOEZUM0JwVHFvZHhET3pHUFBQemd1NHdfMFBCR3VQdnZPNTZneHVTeDFyV0o0ZTdfR2Nfa0hFR1h1RG96NGQzNXBFTFRpai16U08zUWpyVS1IME9SZ2R2QkNwd2dNMW5lX1lsbFFiZmhYMy1Fek9LcERUMDZtXzQ?oc=5",
-   "source": "State Council Information Office",
-   "region": "International",
-   "published": "2026-08-31T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [
-    {
-     "name": "Pakistan",
-     "lon": 69.3,
-     "lat": 30.4,
-     "precision": "country"
-    }
-   ],
-   "stage": "reported"
-  },
-  {
    "title": "Nepal disaster: Fake and AI images flood social media as deaths mount - Truth or Fake",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHgyRDhnYXJGZm45YVR6YkhfX0p1LUpJSmlVdnFla0VWN1ZVMFB4dHk2TEx6cWxUaDBPdHdpWTJSeHFNeTU0bzFhUGJKcnU1TGR4ZE5KelF1YjV3MUFRQkJOT3FvYXNtNTV3X3hScGRRVGlWT2Y4OWV6dHRiQXVpLXl5ekh0eWtLNDBxbVVWRlRRdlI1MkN3WXpQUW0?oc=5",
    "source": "France 24",
@@ -4819,6 +4800,25 @@
     }
    ],
    "stage": "critique"
+  },
+  {
+   "title": "AI cooperation with China brings hope to Pakistan's small farmers",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hOEZUM0JwVHFvZHhET3pHUFBQemd1NHdfMFBCR3VQdnZPNTZneHVTeDFyV0o0ZTdfR2Nfa0hFR1h1RG96NGQzNXBFTFRpai16U08zUWpyVS1IME9SZ2R2QkNwd2dNMW5lX1lsbFFiZmhYMy1Fek9LcERUMDZtXzQ?oc=5",
+   "source": "State Council Information Office",
+   "region": "International",
+   "published": "2026-08-31T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [
+    {
+     "name": "Pakistan",
+     "lon": 69.3,
+     "lat": 30.4,
+     "precision": "country"
+    }
+   ],
+   "stage": "reported"
   },
   {
    "title": "GiveDirectly’s AI experiment left vulnerable flood victims behind in Nigeria",
@@ -7762,18 +7762,6 @@
    "stage": "reported"
   },
   {
-   "title": "Joseph Stiglitz warns AI’s hunger for internet comments could degrade our ‘information ecosystem’",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWxOTnNPRFI4dXpzWXl3VDAycy0yeVhBSEdPOXRpU3p2bm1sMFN1WG4xcDI5MjlVeUdvcmxzRTA3aGY5LTF2UUpLZmlxVjZRTXVqMjJ2a2xpTndxTm93R3p0SnBCUjJ1cy11XzM2VER1UmM2UEF1NWZmSGdTekV4NXhyZzRQVnJHX1JnWUZySnpvS0dqOTFHUHlnZDZkcTF4UzdZdkhURDJ6SWRFNGc?oc=5",
-   "source": "Fortune",
-   "region": "International",
-   "published": "2026-03-09T07:00:00+00:00",
-   "needs": [
-    "food"
-   ],
-   "places": [],
-   "stage": "critique"
-  },
-  {
    "title": "Digital technologies and AI can strengthen agricultural systems and improve climate resilience for smallholder farmers",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzlJbWRVUmg0U0FmbkItNTRTTmdMY1lMT3hpclIwY0tmdFpBaGIxYmNsQmtjR3ViUnJBSy1Kd3d6YTNYRF9GaEZ3UVd3UExheGVNNV9ISzV2WDdCRDJXLUM0YS1JdmJ4OVlFb3hPUGpWaGVOaTBUTDU5SF83eU9HajdHSDYxSVpTRHkyeUtRVnRON2tVT01CVTlNaDducGozQ1AxX29LaENGZXdSS2w0?oc=5",
    "source": "UNU | United Nations University",
@@ -7784,6 +7772,18 @@
    ],
    "places": [],
    "stage": "reported"
+  },
+  {
+   "title": "Joseph Stiglitz warns AI’s hunger for internet comments could degrade our ‘information ecosystem’",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWxOTnNPRFI4dXpzWXl3VDAycy0yeVhBSEdPOXRpU3p2bm1sMFN1WG4xcDI5MjlVeUdvcmxzRTA3aGY5LTF2UUpLZmlxVjZRTXVqMjJ2a2xpTndxTm93R3p0SnBCUjJ1cy11XzM2VER1UmM2UEF1NWZmSGdTekV4NXhyZzRQVnJHX1JnWUZySnpvS0dqOTFHUHlnZDZkcTF4UzdZdkhURDJ6SWRFNGc?oc=5",
+   "source": "Fortune",
+   "region": "International",
+   "published": "2026-03-09T07:00:00+00:00",
+   "needs": [
+    "food"
+   ],
+   "places": [],
+   "stage": "critique"
   },
   {
    "title": "Big tech ‘leave poor farmers sidelined’ in AI revolution",
@@ -9046,10 +9046,10 @@
   },
   {
    "title": "AI revolutionizes weather prediction to help farmers in India",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmNUaUN3SW8yd0Q4Mkkxc0dEVVU3and4emxIUkVsYUNKRVBlZTBlcUxaSlJIbDVhY2drbE5TS2RVV3NhZ0RPY3BKdUU5bXVmdXA1NklEWTFBY19GWXpRQTU2VG5WaTR6TGQtdEd6aGdQcEdiVlpXY3Nib3A4S2J5bGxtbUFvUEx5eEhSVA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0Z1VGFVb1YwUmdyTWIzYml3bWJhTy1YTW40aDJLUURQVUhFbER5ZE83d0dua0wxdlJKQkFBYUhSWXRYOXBJNjBVREZRQVJKTWZ2WmI4NWw5RVhNQ3pGZGMtVmNPSDNta2RvTUxEbFZXQVNGSG80U1M3amFYRDQxanpKMjQtZks2Nm1GWnZoWGxjOTRMZlhHcmJPNHhCRzBI?oc=5",
    "source": "University of California, Berkeley",
    "region": "International",
-   "published": "2025-09-17T07:00:00+00:00",
+   "published": "2025-09-16T07:00:00+00:00",
    "needs": [
     "food"
    ],
