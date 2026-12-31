@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T02:45:35+00:00",
- "sources_reached": 15,
+ "updated": "2026-12-31T11:01:23+00:00",
+ "sources_reached": 10,
  "sources": [
   {
    "name": "The Guardian",
@@ -18,13 +18,13 @@
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 0
+   "ai_stories": 2
   },
   {
    "name": "DW",
    "set": "General",
    "ok": true,
-   "ai_stories": 10
+   "ai_stories": 8
   },
   {
    "name": "ABC News",
@@ -36,7 +36,7 @@
    "name": "South China Morning Post",
    "set": "General",
    "ok": true,
-   "ai_stories": 33
+   "ai_stories": 32
   },
   {
    "name": "The New York Times",
@@ -71,8 +71,8 @@
   {
    "name": "Google News (world)",
    "set": "General",
-   "ok": true,
-   "ai_stories": 102
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The New Humanitarian",
@@ -83,26 +83,26 @@
   {
    "name": "Specialist sites (1)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 97
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 60
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 86
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 86
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: health",
@@ -113,20 +113,20 @@
   {
    "name": "Google News: water",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 65
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 88
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 85
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -167,8 +167,8 @@
   {
    "name": "Google News: design press",
    "set": "Data centres",
-   "ok": true,
-   "stories": 88
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: architecture",
@@ -185,41 +185,91 @@
   {
    "name": "Google News: India",
    "set": "Data centres",
-   "ok": true,
-   "stories": 48
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
-   "ok": true,
-   "stories": 95
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Asia",
    "set": "Data centres",
-   "ok": true,
-   "stories": 91
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
-   "ok": true,
-   "stories": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 43
+   "stories": 40
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 96
+   "stories": 95
   }
  ],
  "items": [
+  {
+   "title": "Data center plans boomed in Kentucky in 2026. So did the backlash | Exclusive",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaDlqcFBGMEthZW94R2N6UXg4ZGtaak1JUG1iTWZ6TndfVnY4emFjLWJfMWxNckU4eUxXalVVUlhfQUZ3U0JkdUZYTFQwd3hILW01bGJ3NEFGbEVacUZxanhOc1JqZ01QektoaERUbGtMeG1VcEhJMGFsWXdxNFpCN0IzRjk5RHpiSGJuaEp6TDNZcDRldjdBYm81Y0ZQUzdmb0MxNmlCaTVnRXk5TWZBX09BU1Jwa2FSejZWMy1oVTVjNmJuQ3pfclA1RkJranFGOXhjaElPbXVnRC1MM1FF?oc=5",
+   "source": "The Courier-Journal",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-31T10:01:00+00:00",
+   "places": [
+    {
+     "name": "Kentucky, US",
+     "lon": -85.3,
+     "lat": 37.5,
+     "precision": "region"
+    }
+   ]
+  },
+  {
+   "title": "The Great Data Center Divergence: 8 Trends That Will Determine Which AI Infrastructure Projects Succeed in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkI5VmxPM3dHcmpiSllZTmoxc3dmbjdiYThTdHRKWXlqai1HMnNMZG82eGp2cmhtR1Ntc2ZHdWw3VFZxeDFIZ3JjYnFiRzczTzRKdFI4MkVTMEFUQjMwWFBrVnF4RHp5U0szbHRNY3cySXk4LW9GcEhlYTNaN1BjZFFHUVZ3d0U5MU9FV3lqcHJfTFlVZFdQVFotOWthSUpoa29tc2NvNHFfQnBvYjV3TVpfakw0TE1rVEtXUFFRQ0NWbUV4UVdDSnFDYkxDVG1HY09xVFBfMmZES3FpNWNGZ2NQYUFxLTY5VTR4ejNTdGpvZ2RRblFWM1JFclVncTduSUpoWVpZelBSQk0?oc=5",
+   "source": "Data Center Frontier",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-31T05:09:36+00:00",
+   "places": []
+  },
+  {
+   "title": "Pantech Undervalued As Exposure To Data Centre Projects Could Drive Growth",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNmZ4YllEV2s2azJPN2tqQUZVamZRVTZfdHJlWks3U0xMNVpwYk9pVlpqMEM0RktLR2VzcGtadDF5OU9rTkxqMEliNnE0ZWFpY2lXWnFSMDhZZk5xTDZ3NjVkU2dOdDI3VS03R2Z2Zk1SLU1pWTFpMUJ0eTRPOXFZYmxHbVRVQ1FYaE9fRkgtTGhmN0h5SjlQSlNZdVVFNm9UZnVnREZrbVpEckswREJjRHIweEVfVDdra284?oc=5",
+   "source": "BusinessToday Malaysia",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-31T04:18:34+00:00",
+   "places": []
+  },
+  {
+   "title": "News | NRG strikes major power deal for Texas data center campus",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmhJUEhRLVY4NGJubFQtZFRQWUVKMWFHRVVvMTdWNWVkZWNocHpISENmUWp2b216Y182cW90ZlcwLWxsUjRNWTFtaWlDcHhldVJwTllabXVsTHFLa3NpYUV6N0xkdHllVXdwZmhfRzFzR2dITTdMal9RTFQxN2RBSzBPREhuSE1NclY4OUJSVnlLWUlmX3FpX2ExLVpzQQ?oc=5",
+   "source": "CoStar",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-31T01:30:38+00:00",
+   "places": [
+    {
+     "name": "Texas, US",
+     "lon": -99.3,
+     "lat": 31.5,
+     "precision": "region"
+    }
+   ]
+  },
   {
    "title": "Nigeria Attracts FDI As Firm Begins 100MW Data Centre Project",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmZoYVB6M2haWnJiV181MHhZd2dKZXVpcjBOeFRJdTVhVmV4OFpUR2lVOUlrZnhaTUVxc01veHM2Qko0NUtaaGx3VDVZTWtsWGpFOXRwbUZ3YzZJeHNORlgtbnJWNDlTTE5MRkh5SEtMZ2pnRWd4VU9uVHFSSi1ZZWhOYWxJaGxscWQwVQ?oc=5",
@@ -235,7 +285,7 @@
    "source": "KCAW",
    "kind": "industry",
    "image": "",
-   "published": "2026-12-31T00:56:08+00:00",
+   "published": "2026-12-31T00:55:51+00:00",
    "places": []
   },
   {
@@ -334,22 +384,6 @@
    "places": []
   },
   {
-   "title": "News | NRG strikes major power deal for Texas data center campus",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmhJUEhRLVY4NGJubFQtZFRQWUVKMWFHRVVvMTdWNWVkZWNocHpISENmUWp2b216Y182cW90ZlcwLWxsUjRNWTFtaWlDcHhldVJwTllabXVsTHFLa3NpYUV6N0xkdHllVXdwZmhfRzFzR2dITTdMal9RTFQxN2RBSzBPREhuSE1NclY4OUJSVnlLWUlmX3FpX2ExLVpzQQ?oc=5",
-   "source": "CoStar",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-30T20:47:18+00:00",
-   "places": [
-    {
-     "name": "Texas, US",
-     "lon": -99.3,
-     "lat": 31.5,
-     "precision": "region"
-    }
-   ]
-  },
-  {
    "title": "Wayne County lifts stop work order on Google data center project in Van Buren Township",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdi05Sk9tUHd3a29tdEhiVTZyZUVKUjVDRHM4dU0wU2wxdW84bGZsdkx2eDl6X0N6a3hHekpxclVqV1hDSk5abUZuaVlOQjlDcWJGM090QXZNb096Q3pzVmNIVURPQ005UEVLWHc0WVFRQWpCU0JyQmRHWEk0TzhfVXFPUXJBZndoTTBrWkpibFBqRzMzb1M4cHRYQmx5bkdTYjc1aTJfeDNENkg4Y0ZJMkw3bDlQSWE3b2RLbFhVSnRIbWowTjBkY2k2QnBuRFNvRWY1S2ZkUQ?oc=5",
    "source": "The Detroit News",
@@ -415,6 +449,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-30T18:22:32+00:00",
+   "places": []
+  },
+  {
+   "title": "Why a woman fighting a tax break for Oracle, OpenAI data center sued Saline Township",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcmZnbmdzcWt1b1pCRzFjOUp2Wml3WHFScWFrNGx2MG54ME5NM2NEM0dqYzZBUlhWZUU2QXhESUh1T0FHRUJQZWtqdERCckdyV1NoSTdBVGl2elBlTkVzaWRUcWRGQjA4d0NsNWlYdFprelNYV0lkcVNhc1FhdlZRcHktYmFHXzV0RTNNX0JNcl8wWmdMWEtLYmVNaVNGMGhZdU5fRC1QVG5rNjRETk8yRUtqazFvZ0ZHWU1KaDZYc2h2Y2gwRFdZNjFod1psZw?oc=5",
+   "source": "MLive.com",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-30T17:57:00+00:00",
    "places": []
   },
   {
@@ -1020,6 +1063,22 @@
      "lon": 72.8826,
      "lat": 19.0728,
      "precision": "town"
+    }
+   ]
+  },
+  {
+   "title": "New Mexico Supreme Court grants request to halt Lea Co. data center deal",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlM0R1dJZUYxX0tXQ0U0MmItdldwSWc5bElUeGNDVFlVcWFVT2VDUmhMYXFzSmNMQkFERTR5SHJwS0QxbXVpMVRfem1YaXlsN0Zyb1IwUTNqNjduYzZCUE91ZElkM3B5d0gtWFdmdl9hN1JSYlRiZHZ6cTRzSTd2Mk1MLWxrYllS?oc=5",
+   "source": "AOL.co.uk",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-29T23:10:04+00:00",
+   "places": [
+    {
+     "name": "New Mexico, US",
+     "lon": -106.1,
+     "lat": 34.4,
+     "precision": "region"
     }
    ]
   },
@@ -1970,8 +2029,8 @@
   },
   {
    "title": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcEZ6N2ZnMEk4eFY3akVaZmVnTjl0a3dsNTd4NmVYbWJpNjN6NDBDejAySTc1XzUteS1GNVdJS1ZEbUFtaThQcEJuckR2Z3Z1UzVrclBETm5wOEYxanVuLXVET2F3YmthcHkzZnQ1NWV0ajNTakdNNzdXVWV5VEdaSlhTUzlZRVplV1VObkVUOU5XMm5VYTE1UEdxZVIxdldlVjAyVjhVMDZrekVyLXc3MnFfUmQtQWkxMU16SEF1enRHMjFJcUx6Zk5UZDZGZm1L?oc=5",
-   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjZpNmVhSUFTYnlBdHNJVmNvTUE1dHJZRFZWd3l6RnJEU04tdkR2V0NZdVBvWG4xenhVYWU5UVBORXdieTRKMk5OaG9jLTBMbkVEVDI4ZjdXaVA3cmxFMUdWWE9XRi0yX1ZSQlpKY1lqdm40Y1U2RVlCS1VocXpYc3h6Rm9kN0lvWU9FTEJaRUZLTmxSWFgwcWtodWtCVVo1bG1IQXAwY2pNSXFNUmUzZkR6MGhEMEp3X2QxZ2tUdkFoQ1Z2UHJiaU1Sc3Z3SG9ZQzNUSXNNTDdIa2s?oc=5",
+   "source": "Yahoo Finance",
    "kind": "industry",
    "image": "",
    "published": "2026-12-28T16:38:03+00:00",
@@ -2294,6 +2353,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-28T05:16:14+00:00",
+   "places": []
+  },
+  {
+   "title": "Amid opposition on land, tech firms look to build data centers at sea",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMnRFcDNNRmd0TGZtZU05Mk5uMlgwMHhPbUR2d01UNTQ1S2dMeWVrV0g3N19FMTdXQXRpNDd4N2FoY3dac1RFdU5SNjJCRS1XUUFLdDhjTXZ6SkZnRFVzeGMzSWVoZ2J4X29TMGhiM09WZ1N5SkgwYTJSaXIxR3RkTXdB?oc=5",
+   "source": "The Japan Times",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-28T02:56:00+00:00",
    "places": []
   },
   {
@@ -3126,6 +3194,15 @@
    "kind": "industry",
    "image": "",
    "published": "2026-12-24T17:41:00+00:00",
+   "places": []
+  },
+  {
+   "title": "Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOTE3cmsxUVd5MWNqS3lrTTgySlNhTHVGMmpfRHlGUTJ6M05jdnlZblV3WGlfMVF6YWVwU1pOS0dMT2pKZzVMY2hNMTVickdxTG50RnptQWVwd2Y3NkNiakh2azVwcjIydWk1a01TWDlYX0lLelhraFYyUlcyeG5sWDBHWldrMUlVUjZCbGFqNUFEUQ?oc=5",
+   "source": "New York Post",
+   "kind": "industry",
+   "image": "",
+   "published": "2026-12-24T17:37:00+00:00",
    "places": []
   },
   {
@@ -4335,83 +4412,6 @@
      "precision": "town"
     }
    ]
-  },
-  {
-   "title": "Toronto halts large AI and cloud data center projects for two years",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdGdjZ05fNU5IQXBwZnZES0V3eS1XQWY5b2dWRWVzX3JqcGZaR0xyVFBZMVZZMy1scXJyVU1UOXVLc1BXUVNLNHBKN0U4RWphN3lGNFZlbUNpb3FwRXFPSngzWExKaDBWaHd5ODJYbTV2dHZSd0FXWElPRnhucW1VaHdrS004MnZaSUl5S2stbllGZDlYaTh1dmR3MjlRVVdfZjhBVnJ1T045ZVJrWU1LRFFQRy13ZW45LXdrTHlDY1BfUkt4X2JjQk51alZhX2tsY0pLUTBsNmJtMUFBVUdEaDZEaWJpdnA5NlJVVzN0U2FkZ2U3NjFSd0xrZ1VyU0N4cHFOSGNPVmNxRTlXTUU3RmZ3?oc=5",
-   "source": "TechRadar",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-23T00:15:00+00:00",
-   "places": [
-    {
-     "name": "Toronto, Canada",
-     "lon": -79.4163,
-     "lat": 43.7001,
-     "precision": "town"
-    }
-   ]
-  },
-  {
-   "title": "Texas tax breaks for data centers could cost nearly $16B by 2032",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2dqUUlzUEZtTGxTRTlJLXFIUFF0cnM4X2wtblBPd2VwTElYQjNCMXBNVEpqQ2c3RmhLRWQydTQyVDVCdU1ZWWtCZEZoX24tcnRJT1Y4MTd1NmVDc0RFeUk2ODdTTVNjdUZ5ZEczc2wwa0tSTm9EaGRBOXNyTklXWkdSMlZDSHYwQjFkTldTNUctOGRtVnRIOFR0Y3FJWFpsdzFfUVpCZllvMjMyNmhXZjlZbmVUOU1pZ0NDcGpWNDBVUkU?oc=5",
-   "source": "Community Impact",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-23T00:00:00+00:00",
-   "places": [
-    {
-     "name": "Texas, US",
-     "lon": -99.3,
-     "lat": 31.5,
-     "precision": "region"
-    }
-   ]
-  },
-  {
-   "title": "Firm redesigns $250m data centre for AI computing",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aW1RWjBYQWVxYk5fZDVOOEZXdUlpdTFHbkNVQmZWblVoRUxHM2NIVmlsLV9qUU1HOU84SlhHMzhEcEM2dHB5b1YtNlZOY21IbjdqbkZjVEcxUU82RW5xc0ZfZ3Jabi1OTFhYRjZyR3ZHUU1XN3JkaQ?oc=5",
-   "source": "Punch Newspapers",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-22T23:53:09+00:00",
-   "places": []
-  },
-  {
-   "title": "Why Data Center Curtailment Must Be Built into SLAs",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY1o3OV9vQWFLaGM5MXZVVlU4RHpPZXJpN0gyYUYySVo0TzV1VGtuUWJQXzJYMUNrMVlLWkdfWDNYZGdBc1Rha2lJcklPbjdJWnAzNDhoMm1JT0FrYzFzeThScDlidHJTS3VyMzJXeEhEYVRoZkpoN3F3cWRDMjVmR1dWdlc1Y2dxNVdlM0hGNUJkN1pJRS1xQnFxZXVsNVRxOUV0bUhKZGN0cFU?oc=5",
-   "source": "Data Center Knowledge",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-22T23:41:25+00:00",
-   "places": []
-  },
-  {
-   "title": "Cash amassed for data centers makes it harder to build anything else",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVhKMTJUSjJVMF9lc3hITlVWS1BvZWc0eHVHNEY0WHliR2pVdnJDRGFXckFIMXJiMDZUTzJ0TmhZUmJzNmQyR2N0WjFveFBPcWR4VmMwWEx3SEluVWJRZ0tZcUtwU21VTHVqY3M1OUZ1RmNQb3dGS2d1cjVINzhCcjJ4bGd2MC05enhsN2FzMlowcnZsUGNmVy1uZmc1SWk3XzhtLU9KN3U2bW8?oc=5",
-   "source": "The Business Journals",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-22T23:13:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Bernstein family proposes data center campus in Strasburg | Business & Economy | dnronline.com",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZ1NSR3kxTHo3RmhDWUJwTXpwdjh3dkpyOWFCbDMwNDlKOTRueVBqVEJ4c0o3QkJBOHVkSHF1U3lidFM4UllHNlJjUnctU0l6ZmlIVlhsN28xcVhPZVBWRGhtbDJIYTRkVlVKQmoyOFNNaTZzSDNENG1FZWxjTE0zcklkZ1ozOThIUWotcjRyXzU5WktNZVpIXzFTNWZkNDJuQTlveWx2amlSMTFLZmF1NmFwRWVMckEzVURLR3MyNXhwSVBrcklqUkxZMHFzYVhWUTAtMEd3MVktdTd3UC1TT1dZSEV1TGVaWWtGNDRvTFI?oc=5",
-   "source": "Daily News-Record",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-22T23:00:00+00:00",
-   "places": []
-  },
-  {
-   "title": "Behind telecom gear maker Parks' new data center project in Brazil",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZXFvY0FvM2taS3JMSjJocDUwbk9WNU52TWFCZzNUWVREckJ3X0Y1UGZtOUM2SzdYZTVyeFZKVFE4eG8yY1hNakg1LWs3SDRWZW00dllxRmpwcU80cEFpblBnMFJBUTI2TDNOQ1l3YXNlU0wyUDZGdDQ4OFhOODlfdllIZTY3a2lyWWtTZk5ZLThfVjdRNVBLd3ZndHUxN0RVVDh6ZkFLOA?oc=5",
-   "source": "BNamericas",
-   "kind": "industry",
-   "image": "",
-   "published": "2026-12-22T22:31:56+00:00",
-   "places": []
   }
  ]
 }

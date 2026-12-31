@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T02:45:35+00:00",
- "sources_reached": 12,
+ "updated": "2026-12-31T11:01:23+00:00",
+ "sources_reached": 11,
  "sources": [
   {
    "name": "The Guardian",
@@ -18,13 +18,13 @@
    "name": "Al Jazeera",
    "set": "General",
    "ok": true,
-   "ai_stories": 0
+   "ai_stories": 2
   },
   {
    "name": "DW",
    "set": "General",
    "ok": true,
-   "ai_stories": 10
+   "ai_stories": 8
   },
   {
    "name": "ABC News",
@@ -36,7 +36,7 @@
    "name": "South China Morning Post",
    "set": "General",
    "ok": true,
-   "ai_stories": 33
+   "ai_stories": 32
   },
   {
    "name": "The New York Times",
@@ -71,8 +71,8 @@
   {
    "name": "Google News (world)",
    "set": "General",
-   "ok": true,
-   "ai_stories": 102
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The New Humanitarian",
@@ -83,26 +83,26 @@
   {
    "name": "Specialist sites (1)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 97
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Specialist sites (2)",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 60
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: famine",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 86
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: farmers",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 86
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: health",
@@ -113,20 +113,20 @@
   {
    "name": "Google News: water",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 65
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: education",
    "set": "Basic needs",
    "ok": true,
-   "ai_stories": 87
+   "ai_stories": 88
   },
   {
    "name": "Google News: Gates",
    "set": "Basic needs",
-   "ok": true,
-   "ai_stories": 85
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dezeen: data centres",
@@ -167,8 +167,8 @@
   {
    "name": "Google News: design press",
    "set": "Data centres",
-   "ok": true,
-   "stories": 88
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: architecture",
@@ -185,41 +185,111 @@
   {
    "name": "Google News: India",
    "set": "Data centres",
-   "ok": true,
-   "stories": 48
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Africa",
    "set": "Data centres",
-   "ok": true,
-   "stories": 95
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Asia",
    "set": "Data centres",
-   "ok": true,
-   "stories": 91
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Gulf",
    "set": "Data centres",
-   "ok": true,
-   "stories": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: Latin America",
    "set": "Data centres",
    "ok": true,
-   "stories": 43
+   "stories": 40
   },
   {
    "name": "Google News: new builds",
    "set": "Data centres",
    "ok": true,
-   "stories": 96
+   "stories": 95
   }
  ],
  "items": [
+  {
+   "title": "What’s next for the global economy in 2027?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "Qatar",
+   "published": "2026-12-31T09:56:11+00:00"
+  },
+  {
+   "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "Qatar",
+   "published": "2026-12-31T07:55:36+00:00"
+  },
+  {
+   "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-12-31T07:47:37+00:00"
+  },
+  {
+   "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-12-31T07:00:11+00:00"
+  },
+  {
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-31T06:00:42+00:00"
+  },
+  {
+   "title": "Prime minister urges Australians to face 2027 challenges 'united'",
+   "url": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796",
+   "source": "ABC News",
+   "region": "Australia",
+   "published": "2026-12-31T05:02:15+00:00"
+  },
+  {
+   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-31T05:00:44+00:00"
+  },
+  {
+   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+   "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-31T05:00:41+00:00"
+  },
+  {
+   "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+   "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+   "source": "South China Morning Post",
+   "region": "Hong Kong",
+   "published": "2026-12-31T05:00:23+00:00"
+  },
+  {
+   "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
+   "source": "The Guardian",
+   "region": "UK",
+   "published": "2026-12-31T03:00:38+00:00"
+  },
   {
    "title": "Artificial Intelligence On Board: Are Polish And EU Law Ready For Cloud-Free Automotive AI?",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTGZfWXkteUptSEpWSmUxWTJ3SkFQcFJ1LUxzZWxPOEo0WEZBTlg4bUpJNEl6bzdaSFRiNDltSGxQVnJLVV9Va2pqN3Z4SldlU01RYkZVMW1tSVVfVnB1Ny1HTUVmbnlGSjNfSWc3Tml2ZXhXVWRqOUtYMjQ5V0Z1U0JwVHE2LWhTczFhb3RsRDFhdDNucFR1TWg0UkJ5T1JkeFJCaTZ6eFZ4Y09BNjBHMUVFbHZ4NHl1Tlc0NU0tZHlIX1NIRnRPVU9JejNGcEY3ZlBVbXdTUXRzejNTck4wbEpITThaRE1GcWdjSGtSMk1VN2F4SmM4M253?oc=5",
@@ -491,7 +561,7 @@
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "source": "The New York Times",
    "region": "US",
-   "published": "2026-12-30T18:35:08+00:00"
+   "published": "2026-12-30T18:35:09+00:00"
   },
   {
    "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
@@ -2949,76 +3019,6 @@
    "source": "Business Insider",
    "region": "International",
    "published": "2026-12-27T19:34:00+00:00"
-  },
-  {
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-27T19:32:22+00:00"
-  },
-  {
-   "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
-   "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
-   "source": "ABC News",
-   "region": "Australia",
-   "published": "2026-12-27T19:00:19+00:00"
-  },
-  {
-   "title": "Buying a fire extinguisher from the arsonists: To protect us from AI, we have to get more AI",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTS05RnRYd21VOVpmbG5Samd3UUlHVHJKVlREVFZCTnhJaHo0TnBocUZLNUVrdmZmR3VuQTZvckdzZnZqZ0tpZzNBVW5pRHhrMHhvMk0tRjdwaHhPRF9xQnF6cWROeWNRc1RvMWtFNVQtUlppdWp0dUtSMnZJNDNQNEJSYlYxT2ZEZldKU2VxUnUzV0hsT1FqeExaZ21DS0RpLVJmQ3JmbllDdFRzbTIzd2NOZ2g1b2F3ZTJ6VlFOaUtURzVoWndTcmFDQ25rOXlXdXJxbWNJSmZQWlVOaGlSZ0dDOUhRLUhD?oc=5",
-   "source": "SMH.com.au",
-   "region": "International",
-   "published": "2026-12-27T19:00:00+00:00"
-  },
-  {
-   "title": "A Tokyo-based company has banned employees from performing tasks that can be handled by artificial intelligence",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkR0M2oxTFZoZGsxWE8zNjVZdlhyZE8zX19KaGhqTWgxanE4LWI1NVJGWEhhZWROMmdmMF9VcUxUYUVISTRnSEhJRkEyMG1aVnRGVFIwQUdfdUxONzZEeWhrN1c0Z0RZLVNuWjM3OGg2Z2htTW1kSndLX2c2ekV0MW9zZWxkZmJiQVkwSG9zdDE2VERIcVhuNzh2Q1M?oc=5",
-   "source": "www.unian.info",
-   "region": "International",
-   "published": "2026-12-27T18:54:00+00:00"
-  },
-  {
-   "title": "Unravelling the demerit points scam promoted by a non-existent British lawyer",
-   "url": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
-   "source": "ABC News",
-   "region": "Australia",
-   "published": "2026-12-27T18:52:41+00:00"
-  },
-  {
-   "title": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHdkRDZtWTMwakNKV2lDM0hwRG9vMXJiQmY5NE9Yd29YZnRra2czT3dNcUpGZHgwY1ZtV1lzdHVKTzZBQWRiX3V4X0F6RGI0bmhMQjBJUFZFdFY2SXJrTHhZLWhKaHd6UlJKMnpNVFBGQUgxSVlMQVdyV0E4N0R0cEJWQUJCRUZIN3RlX0VoRzR1cGN0Vy1vNWhNVkdjaThDNWg4am1tampIUQ?oc=5",
-   "source": "Gizmodo",
-   "region": "International",
-   "published": "2026-12-27T18:17:46+00:00"
-  },
-  {
-   "title": "The 10 worst buzzwords that defined corporate jargon in 2026",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRm5jN29PTTBYRWVIOEx5ckpLRWxIN3lJQ0hWTEpWcjhnaGl1cDlwc21LQXFLMk5HR0lvbHlhWE5ZdHJfYnpFaXM4eUQtNzIxZGpYc2JQMFV2NlhqWEY2bFpLcTg2THhycm9IYl9OY0x6XzlGMFVzSUVOZkt1LWU2OFJsV0c1dUdmR0VkV203TG41V3JGSVpPSC1yU2RBWGRWMlM0VXhDU0xyOWotZXFGYS1OUFp3MG02SVR4RQ?oc=5",
-   "source": "AFR",
-   "region": "International",
-   "published": "2026-12-27T18:00:00+00:00"
-  },
-  {
-   "title": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVBYdkdGX0V2czNCMFZLajBwVDAzTE5HLXVPd2NheGxxbThBMVVhNEZZbWFFODVIN3hUVTB1Mk9qYllqNDhiWGxFWlhtSWVGSXpBNENwZnZWYnpqZzU3QTZDS1VwaUdVS2xnZ1FIVWlIQk1YV3hHdFI3TzFIQkxtWmhseWNRYURGZnJFV09mSk1JclptYXRNcWFoUUg4ZXZwS0tRVUZwRVcwNm1aazRuMExUdnFMalE5cXR4WU9kRk9PeDAweDVzenlMTUludzQ?oc=5",
-   "source": "ProtoThema English",
-   "region": "International",
-   "published": "2026-12-27T17:37:03+00:00"
-  },
-  {
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "source": "TechCrunch",
-   "region": "US",
-   "published": "2026-12-27T17:00:00+00:00"
-  },
-  {
-   "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
-   "source": "Nikkei Asia",
-   "region": "International",
-   "published": "2026-12-27T16:17:00+00:00"
   }
  ]
 }
